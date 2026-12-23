@@ -63,7 +63,7 @@ module.exports = async ({ app, windows, openApp }) => {
       // holatga emas, natijaga qaraymiz: "ready" rasm navbatga tushmasidan oldin ham ko'rinadi
       const item = async () => (await js(quti, `window.nur.lib.list()`))[0];
       let it = await item();
-      for (let i = 0; i < 100 && !it.ai; i++) { await wait(500); it = await item(); }
+      for (let i = 0; i < 500 && !it.ai; i++) { await wait(500); it = await item(); }
       ai = await js(quti, `window.nur.ai.status()`);
       check("AI tahlil", !!(it.ai && it.ai.v), JSON.stringify(it.ai || ai));
     } else log.push("--   AI sinalmadi (holati: " + ai.state + ")");

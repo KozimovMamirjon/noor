@@ -8,12 +8,14 @@ if (!exe || !fs.existsSync(exe)) { console.error("Ilova topilmadi:", exe); proce
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "noor-packed-"));
 const out = path.join(tmp, "natija.txt");
 const env = { ...process.env, NUR_USERDATA: path.join(tmp, "userdata"), NUR_LIBRARY: path.join(tmp, "library"), NUR_TEST: path.join(__dirname, "packed-smoke.cjs"), NUR_BRIDGE_PORT: "47397", NOOR_SMOKE_OUT: out };
+// Video vositalari kompyuterda bor bo'lsa ham, ilova o'zi yuklab olishini sinaymiz
+if (env.NOOR_SMOKE_TOOLS) for (const k of Object.keys(env)) if (k.toUpperCase() === "PATH") env[k] = path.join(process.env.SystemRoot, "System32");
 const PACKS = path.join(__dirname, "..", "release", "packs");
 const srv = http.createServer((q, s) => fs.createReadStream(path.join(PACKS, path.basename(q.url))).on("error", () => { s.writeHead(404); s.end(); }).pipe(s));
 srv.listen(0, "127.0.0.1", () => {
   env.NOOR_PACKS_BASE = "http://127.0.0.1:" + srv.address().port;
   const p = spawn(path.resolve(exe), [], { env, stdio: "inherit" });
-  const t = setTimeout(() => p.kill(), 170000);
+  const t = setTimeout(() => p.kill(), 400000);
   p.on("exit", (code) => { clearTimeout(t); done(code); });
 });
 function done(code) {

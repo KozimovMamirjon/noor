@@ -23,8 +23,28 @@ jobs:
         run: gh release download ilovalar --repo "${{ github.repository }}" --pattern "*.zip" --dir release/packs
         env: { GH_TOKEN: "${{ github.token }}" }
       - run: node scripts/apps-check.cjs
-      - name: Yig'ilgan ilovani ishga tushirib sinash
-        run: node scripts/run-packed-smoke.cjs release/win-unpacked/noor.exe
+      - name: O'rnatuvchini o'rnatish
+        run: |
+          Start-Process release/noor-Windows.exe -ArgumentList /S -Wait
+          $exe = (Get-ChildItem "$env:LOCALAPPDATA/Programs" -Recurse -Filter noor.exe | Select-Object -First 1).FullName
+          if (-not $exe) { throw "noor o'rnatilmadi" }
+          foreach ($d in 'Desktop', 'Programs') {
+            $lnk = Join-Path ([Environment]::GetFolderPath($d)) 'noor.lnk'
+            if (-not (Test-Path $lnk)) { throw "yorliq yo'q: $lnk" }
+          }
+          "NOOR_EXE=$exe" >> $env:GITHUB_ENV
+          "o'rnatildi: $exe"
+      - name: O'rnatilgan ilovani sinash (AI va video vositalari bilan)
+        run: node scripts/run-packed-smoke.cjs "$env:NOOR_EXE"
+        env: { NOOR_SMOKE_AI: "1", NOOR_SMOKE_TOOLS: "1", NOOR_SMOKE_SHOTS: "${{ runner.temp }}" }
+      - name: O'chirib ko'rish
+        run: |
+          $dir = Split-Path $env:NOOR_EXE
+          Start-Process (Get-ChildItem $dir -Filter 'Uninstall*.exe').FullName -ArgumentList /S -Wait
+          for ($i = 0; $i -lt 30 -and (Test-Path $env:NOOR_EXE); $i++) { Start-Sleep 1 }
+          if (Test-Path $env:NOOR_EXE) { throw "o'chmadi" }
+      - uses: actions/upload-artifact@v4
+        with: { name: rasmlar, path: "${{ runner.temp }}/hub-*.png" }
       - uses: actions/upload-artifact@v4
         with:
           name: noor-windows
