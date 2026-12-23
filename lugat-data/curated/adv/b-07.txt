@@ -1,0 +1,394 @@
+observatory | ? | n: A place where stars, planets and other celestial bodies are  ; A lookout (vantage point with a view of the surrounding area
+heavyweight | ? | n: A very large, heavy, or impressive person. ; The professional boxing weight class for boxers weighing mor
+diplomacy | ? | n: The art and practice of conducting international relations b ; Tact and subtle skill in dealing with people so as to avoid 
+nutty | ? | adj: Containing nuts. ; Resembling or characteristic of nuts.
+extravagant | ? | adj: Exceeding the bounds of something; roving; hence, foreign. ; Extreme; wild; excessive; unrestrained.
+caterpillar | ? | n: The larva of a butterfly or moth; leafworm. ; A vehicle with a caterpillar track; a crawler.
+skeptical | ? | adj: Having, or expressing doubt; questioning. ; Of or relating to philosophical skepticism or the skeptics.
+chainsaw | ? | n: A power saw that has a power-driven and fast-revolving chain
+prudent | ? | adj: Sagacious in adapting means to ends; circumspect in action,  ; Practically wise, judicious, shrewd.
+cutler | ? | n: One whose business is making or dealing in cutlery.
+rudder | ? | n: An underwater vane used to steer a vessel. The rudder is con ; A control surface on the vertical stabilizer of a fixed-wing
+lollipop | ? | n: An item of confectionery consisting of a piece of candy or s ; Something having the shape of a lollipop: a linear stem conn
+blizzard | ? | n: A large snowstorm accompanied by strong winds and greatly re ; A large amount of paperwork.
+administer | ? | v: To apportion out, distribute. ; To manage or supervise the conduct, performance or execution
+fireball | ? | n: A ball of fire, especially one associated with an explosion, ; A feisty, strong-willed person.
+individually | ? | adv: As individuals, separately, independently.
+booster | ? | n: Something that boosts. ; The first stage of a multistage rocket, providing primary or
+erratic | ? | adj: Unsteady, random; prone to unexpected changes; not consisten ; Deviating from normal opinions or actions; eccentric; odd.
+salami | ? | n: A large cured meat sausage of Italian origin, served in slic ; A grand slam.
+ulcer | ? | n: An open sore of the skin, eyes or mucous membrane, often cau ; Peptic ulcer.
+dementia | ? | n: A progressive decline in cognitive function due to damage or ; Madness or insanity.
+arthritis | ? | n: Inflammation of a joint or joints causing pain and/or disabi
+volatile | ? | adj: Evaporating or vaporizing readily under normal conditions. ; Of a substance, explosive.
+seaman | ? | n: Synonym of sailor, particularly on a maritime vessel. ; A person of the lowest rank in the Navy, below able seaman.
+sled | ? | n: A small, light vehicle with runners, used recreationally, mo ; A vehicle on runners, used for conveying loads over the snow
+mortality | ? | n: The state of being susceptible to death. ; Deaths resulting from an event (such as a war, epidemic or d
+beseech | ? | v: To beg or implore something of (a person). ; To beg or request for (something).
+shea | ? | n: A tree (Vitellaria paradoxa) indigenous to Africa, occurring ; The fruit of this tree, having a thin, tart, nutritious pulp
+miscarriage | ? | n: A failure; a mistake or error. ; The spontaneous natural termination of a pregnancy, especial
+racer | ? | n: A person who participates in races, especially an athlete. ; A racehorse.
+hoop | ? | n: A circular band of metal used to bind a barrel. ; Any circular band or ring.
+dojo | ? | n: A training facility, usually led by one or more sensei; a ha ; A room or other facility used for other activities, such as 
+monarchy | ? | n: A government in which sovereignty is embodied within a singl ; The territory ruled over by a monarch; a kingdom.
+soften | ? | v: To make something soft or softer. ; To undermine the morale of someone (often soften up).
+herpes | ? | n: A viral infection, caused by Human alphaherpesvirus 1 and Hu
+specialized | ? | adj: Highly skilled in, or specifically adapted to, a specific fi
+duet | ? | n: A musical composition in two parts, each performed by a sing ; A song composed for and/or performed by a duo.
+nebula | ? | n: A cloud in outer space consisting of gas or dust (e.g. a clo
+fussy | ? | adj: Anxious or particular about petty details; hard to please. ; Having a tendency to fuss, cry, or be bad-tempered/ill-tempe
+collier | ? | n: A person who produces (e.g., digs, mines, gathers) or sells  ; A person in the business or occupation of producing (and sel
+mammoth | ? | n: Any species of the extinct genus Mammuthus, of large, usuall ; Something very large of its kind.
+oppressed | ? | adj: Subject to oppression.
+intoxicated | ? | adj: Stupefied by alcohol, drunk. ; Stupefied by any chemical substance.
+photographic | ? | adj: Pertaining to photographs or photography. ; Synonym of accurate.
+stakeout | ? | n: The act of watching a location or people, generally covertly
+submission | ? | n: The act of submitting or yielding; surrender. ; The act of submitting or giving e.g. a completed piece of wo
+prostate | ? | n: The prostate gland.
+aneurysm | ? | n: An abnormal blood-filled swelling of an artery or vein, resu
+serenity | ? | n: The state of being serene; calmness; peacefulness. ; A lack of agitation or disturbance.
+mixer | ? | n: One who, or a device that, mixes or merges things together. ; One who mixes or socializes.
+commentary | ? | n: A series of comments or annotations; especially, a book of e ; A brief account of transactions or events written hastily, a
+waffle | ? | n: A flat pastry pressed with a grid pattern, often eaten hot w ; In full potato waffle: a savoury flat potato cake with the s / v: To speak or write evasively or vaguely. ; Of a bird: to move in a side-to-side motion while descending
+unnoticed | ? | adj: Not noticed.
+onward | ? | adv: In a forward direction.
+cleanup | ? | n: The act of cleaning or tidying something. ; The act of finishing something off.
+deluxe | ? | adj: Very fine in quality or luxurious.
+aft | ? | adv: At, near, or towards the stern of a vessel (with the frame o
+neurotic | ? | adj: Affected with a neurosis. ; Overly anxious. / n: A person who has a neurosis. ; A crazy person.
+tanker | ? | n: A tankship, a vessel used to transport large quantities of f ; A motor truck (lorry) with a tank to hold bulk liquid (with 
+snowman | ? | n: A humanoid figure made with large snowballs stacked on each  ; A score of eight, especially within one inning (in baseball)
+geisha | ? | n: A Japanese female entertainer skilled in various arts such a
+obsolete | ? | adj: No longer in use or no longer useful; now disused or neglect ; Imperfectly developed; not very distinct.
+impostor | ? | n: Someone who attempts to deceive by using an assumed name or  ; A sprite or animation integrated into a three-dimensional sc
+maturity | ? | n: The state of being mature, ready or ripe; the prime state of ; When bodily growth has completed and/or reproduction can beg
+surfer | ? | n: A person who rides a surfboard. ; A person who surfs the Internet.
+bridegroom | ? | n: A man in the context of his own wedding; one who is going to
+mysteriously | ? | adv: In a mysterious manner.
+defective | ? | adj: Having one or more defects. ; Lacking some forms; e.g., having only one tense or being usa
+tombstone | ? | n: A grave marker, a stone slab or similar object marking a per ; The symbol "∎" marking the end of a proof.
+fig | ? | n: The fruit of the fig tree, pear-shaped and containing many s ; A fruit-bearing tree or shrub of the genus Ficus that is nat
+sha | ? | n: The letter Ш, ш.
+deuce | ? | n: A card with two pips, one of four in a standard deck of play ; A side of a die with two spots. / n: The Devil, used in exclamations of confusion or anger. ; Synonym of devil (“something awkward or difficult”).
+youngster | ? | n: A young person.
+seasoned | ? | adj: Experienced, especially in terms of a profession or a hobby ; Of a food, often a liquid: containing seasonings
+picket | ? | n: A stake driven into the ground. ; A type of punishment by which an offender had to rest his or
+insomnia | ? | n: A sleeping disorder that is known for its symptoms of unrest ; Temporary inability to sleep.
+pendant | ? | n: A supporting post attached to the main rafter. ; A piece of jewellery which hangs down as an ornament, especi
+harmonica | ? | n: A musical wind instrument with a series of holes for the pla ; A musical instrument, consisting of a series of hemispherica
+heartache | ? | n: Emotional distress or pain, often caused by a loved one or t
+proceeds | ? | n: Revenue; gross revenue. ; Profit; net revenue.
+pasture | ? | n: Land, specifically, an open field, on which livestock is kep ; Ground covered with grass or herbage, used or suitable for t / v: To move animals into a pasture. ; To graze.
+democrat | ? | n: A supporter of democracy; an advocate of democratic politics ; Someone who rules a representative democracy.
+rivalry | ? | n: An ongoing relationship between (usually two) rivals who com ; The characteristic of being a rivalrous good, such that it c
+vial | ? | n: A glass or plastic vessel or bottle, especially a small tube
+talisman | ? | n: A magical object providing protection against ill will, or t
+arsenic | ? | n: A toxic grey brittle nonmetallic chemical element (symbol As ; A single atom of this element.
+sheikh | ? | n: The leader of an Arab village, family or small tribe. ; An Islamic religious cleric; the master of a Sufi order.
+takeover | ? | n: The purchase of one company by another; a merger without the ; The acquisition of a public company whose shares are listed 
+foreplay | ? | n: The acts at the beginning of a (usually human) sexual encoun
+pious | ? | adj: Of or pertaining to piety, exhibiting piety, devout, god-fea ; Relating to religion or religious works.
+time-out | ? | n: A short break in the action of a sport, for substitution, co ; A break from a tense, heated or stressful situation (often e
+jacuzzi | ? | n: A hot tub or whirlpool bath with underwater jets that massag
+crossword | ? | n: A word puzzle in which interlocking words are entered usuall ; The grid of such a puzzle.
+undead | ? | n: A creature that is undead; that is, dead but still animate. ; Those who are undead.
+roster | ? | n: A list of individuals or groups, usually for an organization ; A list of the jobs to be performed by members of an organiza
+weber | ? | n: In the International System of Units, the derived unit of ma
+harem | ? | n: The private section of a Muslim household forbidden to male  ; A group of someone's girlfriends, wives and/or concubines in
+proxy | ? | n: An agent or substitute authorized to act for another person. ; The authority to act for another, especially when written.
+mar | ? | v: To spoil; to ruin; to scathe; to damage.
+docking | ? | n: The process of cutting off or trimming the tail or ears of a ; The securing of a vessel to the quayside with cables.
+accelerate | ? | v: To cause to move faster; to quicken the motion of; to add to ; To quicken the natural or ordinary progression or process of
+relive | ? | v: To experience (something) again; to live over again. ; To come back to life.
+steaming | ? | n: The action of steam on something. ; The method of cooking by immersion in steam.
+hemisphere | ? | n: Half of the celestial sphere, as divided by either the eclip ; A realm or domain of activity .
+quaint | ? | adj: Pleasingly unusual; especially, having old-fashioned charm.
+accordion | ? | n: A box-shaped musical instrument played by compressing or exp ; A vertical list of items that can be individually expanded a
+cowardice | ? | n: Lack of courage.
+cramped | ? | adj: Uncomfortably restricted in size or space, or financially. ; Overcrowded or congested.
+curt | ? | adj: Brief or terse, especially to the point of being rude. ; Short or concise.
+cheesecake | ? | n: A pie made of sweetened and flavoured cottage cheese or crea ; Imagery of scantily clad, sexually attractive young women; p
+testosterone | ? | n: A steroid hormone that stimulates development of male second ; Manly behavior, often of an aggressive or foolishly reckless
+lux | ? | n: In the International System of Units, the derived unit of il
+crummy | ? | adj: Bad; poor. ; Full of crumb or crumbs.
+coil | ? | n: Something wound in the form of a helix or spiral. ; Any intrauterine device for contraception (originally coil-s / v: To wind or reel e.g. a wire or rope into regular rings, ofte ; To wind into loops (roughly) around a common center.
+barbaric | ? | adj: of or relating to a barbarian; uncivilized, uncultured or un
+thong | ? | n: A narrow strip of material, typically leather, used to faste ; An item of footwear, usually of rubber, secured by two strap
+trespass | ? | n: An intentional interference with another's property or perso / v: To go too far; to put someone to inconvenience by demand or  ; To enter someone else's property illegally.
+ballerina | ? | n: A ballet flat shoe.
+yak | ? | n: An ox-like mammal native to the Himalayas, Mongolia, Myanmar
+streaming | ? | n: Movement as a stream. ; The transmission of digital audio or video, or the reception
+navigator | ? | n: A person who navigates, especially an officer with that resp ; A sea explorer.
+cleaver | ? | n: A squarish, heavy knife used by butchers for hacking through ; A Paleolithic biface.
+anew | ? | adv: Again, once more; afresh, in a new way, newly.
+odor | ? | n: Any smell, whether fragrant or offensive. ; A strong, pervasive quality.
+great-grandfather | ? | n: The father of one's grandparent.
+crypt | ? | n: An underground vault. ; Especially: one beneath a church that is used as a burial ch
+spam | ? | n: Unsolicited bulk electronic messages. ; Any undesired electronic content automatically generated for / v: To send spam (i.e. unsolicited electronic messages.) ; To send spam (i.e. unsolicited electronic messages) to a per
+twig | ? | n: A small thin branch of a tree or bush. / v: To realise something; to catch on; to recognize someone or s ; To be realized and understood; to click.
+anesthesia | ? | n: An artificial method of preventing sensation, used to elimin ; The loss or prevention of sensation, as caused by anesthesia
+scandalous | ? | adj: Of a thing: causing or having the nature of a scandal; regar ; Of a person: delighted by scandal.
+esteem | ? | n: Assessment, estimation, or regard; especially; favourable es / v: To set a high value on; to regard with respect or reverence. ; To regard something as valuable; to prize.
+carmine | ? | n: A purplish-red pigment, made from dye obtained from the coch ; A purplish-red colour, resembling that pigment. / adj: Of the purplish red colour shade carmine.
+spanking | ? | n: A form of physical punishment in which a beating is applied  ; An incident of such punishment, or such physical act in a no
+trot | ? | n: A gait of a person or animal faster than a walk but slower t ; A brisk journey or progression. / v: To move along briskly; specifically, to move at a pace betwe ; To move at a gait between a walk and a canter.
+selfie | ? | n: A photographic self-portrait, especially one taken manually  / v: To take a selfie.
+indigenous | ? | adj: Native to a land, especially before colonization. ; In particular, of or relating to a people (or their language
+awakening | ? | n: The act of awaking, or ceasing to sleep. ; A revival of religion, or more general attention to religiou
+blinding | ? | adj: Very bright (as if to cause blindness). ; Making blind or as if blind; depriving of sight or of unders
+clang | ? | n: A loud, ringing sound, like that made by free-hanging metal  ; Quality of tone.
+understatement | ? | n: A figure of speech whereby something is made to seem smaller ; An instance of such phrasing or lack of emphasis; an incompl
+meteorite | ? | n: A metallic or stony object or body that is the remains of a 
+reconnaissance | ? | n: The act of scouting or exploring (especially military or med
+leukemia | ? | n: Any of a class of types of cancer affecting the blood cells,
+din | ? | n: A loud noise; a cacophony or loud commotion.
+camper | ? | n: A person who camps, especially in a tent etc. ; A motor vehicle with a rear compartment for living and sleep
+intentional | ? | adj: Intended or planned; done deliberately or voluntarily. ; Reflecting intention; marking an expenditure of will in the 
+icing | ? | n: A sweet, often creamy and thick glaze made primarily of suga ; A minor violation of ice hockey rules, occurring when a play
+fore | ? | adj: Forward; situated towards the front (of something). / n: The front; the forward part of something; the foreground. ; The front part of a vessel.
+vibrant | ? | adj: Pulsing with energy or activity. ; Lively and vigorous.
+smuggler | ? | n: One who smuggles things. ; A vessel employed in smuggling.
+dosage | ? | n: The administration of a medication etc, in a measured amount ; The addition of a small measured amount of a substance to so
+runt | ? | n: The smallest animal of a litter. ; The smallest child in the family.
+intolerable | ? | adj: Not tolerable; not capable of being borne or endured. ; Extremely offensive or insulting.
+pavilion | ? | n: An ornate tent. ; A light roofed structure used as a shelter in a public place
+pretext | ? | n: A false, contrived, or assumed purpose or reason; a pretense
+wail | ? | v: To cry out, as in sorrow or anguish. ; To weep, lament persistently or bitterly. / n: A prolonged cry, usually high-pitched, especially as of grie ; Any similar sound as of lamentation; a howl.
+skid | ? | n: An out-of-control sliding motion as would result from applyi ; A shoe or clog, as of iron, attached to a chain, and placed  / v: (of a wheel, sled runner, or vehicle tracks) To slide along  ; To slide in an uncontrolled manner as in a car with the brak
+typhoon | ? | n: A severe tropical cyclone; an intense, rotating storm. ; A weather phenomenon in the northwestern Pacific that is pre
+perpetual | ? | adj: Lasting forever, or for an indefinitely long time. ; Set up to be in effect or have tenure for an unlimited durat
+lash | ? | n: The thong or braided cord of a whip, with which the blow is  ; A stroke with a whip, or anything pliant and tough, often gi / v: To strike with a lash; to whip or scourge with a lash, or wi ; To strike forcibly and quickly, as with a lash; to beat, or 
+possum | ? | n: A marsupial of the family Didelphidae of the Americas; an op ; A marsupial of several families of the order Diprotodontia, 
+enchanting | ? | adj: Having the ability to enchant; charming, delightful.
+sleazy | ? | adj: Marked by low quality; inferior; inadequate. ; Raunchy or perverted in nature; tastelessly sexual.
+kimono | ? | n: A traditional Japanese T-shaped, wrapped-front garment with  ; A long robe-like garment in Western fashion, which may be op
+firsthand | ? | adj: Direct, without intermediate stages. ; Not previously owned or used; contrasted with secondhand.
+smallpox | ? | n: An acute, highly infectious often fatal disease caused by Va
+accomplishment | ? | n: The act of accomplishing; completion; fulfilment. ; That which completes, perfects, or equips thoroughly; acquir
+voltage | ? | n: The difference in electrostatic potential between two points
+traction | ? | n: The act of pulling something along a surface using motive po ; The condition of being so pulled.
+guillotine | ? | n: A machine used for the application of capital punishment by  ; A device used for cutting the pages of books, stacks of pape / v: To execute (someone) with a guillotine. ; To cut or trim (a body part, a stack of paper, etc.) with a 
+limbo | ? | n: A speculative place or state, thought possibly to be on the  ; Chiefly preceded by in: any in-between place, or condition o / n: A competitive dance originating from Trinidad and Tobago in 
+marketplace | ? | n: An open area in a town housing a public market. ; The space, actual or metaphorical, in which a market operate
+cleansing | ? | adj: That cleanses. / n: The process of removing dirt, toxins etc.
+cholera | ? | n: Any of several acute infectious diseases of humans and domes
+migraine | ? | n: A severe, disabling headache, usually affecting only one sid ; A neurological condition characterised by such headaches.
+cedar | ? | n: A coniferous tree of the genus Cedrus in the family Pinaceae ; A coniferous tree of the family Cupressaceae, especially of 
+fallout | ? | n: The event of small airborne particles falling to the ground  ; The particles themselves.
+casserole | ? | n: A dish of glass or earthenware, with a lid, in which food is ; Food, such as a stew, cooked in such a dish.
+girly | ? | adj: Characteristic of a stereotypical girl, very effeminate, gen
+benefactor | ? | n: Somebody who gives a gift, often money to a charity. ; Someone who performs good or noble deeds.
+vendetta | ? | n: Revenge. ; A bitter, destructive feud, normally between two families, c
+fatherland | ? | n: The country of one's ancestors. ; The country of one's birth, origin.
+boon | ? | n: A good thing; a thing to be thankful for or to appreciate du ; That which is asked or granted as a benefit or favor; a gift / adj: Gay; merry; jovial; convivial.
+disposable | ? | adj: That can be disposed of. ; That is designed to be discarded rather than reused, refille
+sturdy | ? | adj: Of firm build; stiff; stout; strong. ; Solid in structure or person.
+so-so | ? | adj: Neither good nor bad; tolerable, passable, indifferent. / adv: Neither very well nor very poorly.
+abomination | ? | n: An abominable act; a disgusting vice; a despicable habit. ; The feeling of extreme disgust and hatred
+compact | ? | n: An agreement or contract. / adj: Closely packed or densely constituted; having much material  ; Having all necessary features fitting neatly into a small sp
+shredded | ? | adj: Cut or torn into narrow strips or small pieces. ; Having very pronounced muscular definition.
+forsaken | ? | adj: Deserted; abandoned. ; Helpless.
+anus | ? | n: The external orifice of the rectum in most mammals, teleost  ; The anus and rectum, considered as a whole.
+blindfolded | ? | adj: Wearing a blindfold
+battleship | ? | n: A large capital warship displacing thousands to tens of thou ; A starship of comparable role.
+topless | ? | adj: Lacking a top. ; Very high; towering.
+scouting | ? | n: The act of one who scouts. ; The Scout Movement.
+bias | ? | n: Inclination towards something. ; The diagonal line between warp and weft in a woven fabric.
+believable | ? | adj: Capable of being believed; credible.
+widower | ? | n: A man whose spouse has died (and who has not remarried); a m
+drool | ? | v: To secrete saliva, especially in anticipation of food. ; To secrete any substance in a similar way. / n: Saliva trickling from the mouth. ; Stupid talk.
+thank-you | ? | n: An expression of gratitude. ; That expresses thanks.
+faithfully | ? | adv: In a faithful manner. ; A conventional formula for ending a letter, used when the sa
+leech | ? | n: A typically aquatic blood-sucking annelid of the subclass Hi ; A person who derives advantage from others in a parasitic fa / n: The vertical edge of a square sail. ; The aft edge of a triangular sail.
+sassy | ? | adj: Bold and spirited, often towards someone in authority; cheek ; Smart, fashionable; stylish; chic.
+nab | ? | v: To seize, arrest or take into custody (a criminal or fugitiv ; To grab or snatch something.
+scapegoat | ? | n: In the Mosaic Day of Atonement ritual, a goat symbolically i ; Someone unfairly blamed or punished for some failure. / v: To unfairly blame or punish someone for some failure; to mak
+burr | ? | n: A sharp, pointy object, such as a sliver or splinter. ; A small piece of material left on an edge after a cutting op / n: A rough humming sound. ; A uvular "r" sound, or (by extension) an accent characterize / v: To pronounce with a uvular "r". ; To make a rough humming sound.
+regroup | ? | v: To pause and become organized again. ; To group or categorize again.
+heller | ? | n: A German coin equivalent to half a pfennig, later used widel ; A subdivision of the Czech, Slovakian and Czechoslovakian ko
+machete | ? | n: A sword-like tool used for cutting large plants with a chopp ; A small stringed instrument from Madeira, Portugal, having a
+eunuch | ? | n: A castrated man. ; Such a man employed as harem guard or in certain (mainly Eas
+captivity | ? | n: The state of being captive. ; The state or period of being imprisoned, confined, or enslav
+aroma | ? | n: A smell; especially a pleasant, spicy or fragrant one.
+atlas | ? | n: A bound collection of maps often including tables, illustrat ; A bound collection of tables, illustrations, etc. on any giv / n: A rich satin fabric.
+evasive | ? | adj: Tending to avoid speaking openly or making revelations about ; Directed towards avoidance or escape
+riverside | ? | n: A bank or side of a river.
+dismissal | ? | n: The act of sending someone away. ; Deprivation of office; the fact or process of being fired fr
+cheerleading | ? | n: A physical activity and sport in which cheerleaders organize ; Automatic or servile praise.
+haystack | ? | n: A mound, pile, or stack of stored hay. ; A standing wave in a rapid.
+contamination | ? | n: The act or process of contaminating. ; Something which contaminates.
+blurry | ? | adj: Not clear, crisp, or focused; having fuzzy edges. ; Not clear; lacking well-defined boundaries.
+fascism | ? | n: Any right-wing, authoritarian, nationalist ideology characte ; The ideology and practice of the 20th-century Italian moveme
+birch | ? | n: Any of various trees of the genus Betula, native to countrie ; A hard wood taken from the birch tree, typically used to mak / v: To punish with a stick, bundle of twigs, or rod made of birc ; To punish as though one were using a stick, bundle of twigs,
+incompetence | ? | n: An inability to perform; a lack of competence; ineptitude.
+aviation | ? | n: The art or science of making and flying aircraft. ; Flying, operating, or operation of aircraft.
+inferno | ? | n: A place or situation resembling Hell. ; A large fire; a conflagration.
+swoop | ? | v: To fly or glide downwards suddenly; to plunge (in the air) o ; To move swiftly, as if with a sweeping movement, especially  / n: An instance, or the act of suddenly plunging downward. ; A sudden act of seizing.
+linden | ? | n: Any of various deciduous trees of the genus Tilia, having he ; The soft wood of such trees.
+quill | ? | n: The lower shaft of a feather, specifically the region lackin ; A pen made from a feather.
+retaliation | ? | n: Violent or otherwise punitive response to an act of harm or 
+relevance | ? | n: The property or state of being relevant or pertinent.
+mambo | ? | n: A voodoo priestess (in Haiti) ; A Latin-American musical genre, adapted from rumba, originat
+grotesque | ? | adj: Distorted and unnatural in shape or size; abnormal, especial ; Disgusting or otherwise viscerally revolting.
+stewardess | ? | n: A female flight attendant (a member of the crew of an airpla ; A woman who works at housekeeping and passenger service aboa
+jukebox | ? | n: A coin-operated machine that plays recorded music, with push ; A software application capable of replaying tracks from a di
+atheist | ? | n: A person who does not believe in deities or gods. ; A person who is certain that no deities exist or who thinks 
+mouthful | ? | n: The amount that will fit in a mouth. ; Something difficult to pronounce or say.
+algebra | ? | n: Elementary algebra: A system for representing and manipulati ; Abstract algebra: A broad field of study in modern mathemati
+trojan | ? | n: Malware that appears to perform or actually performs a desir
+nevermind | ? | n: Attention, heed. ; Concern, affair.
+headless | ? | adj: Synonym of decapitated. ; Naturally having and needing no head.
+cortex | ? | n: The outer layer of an internal organ or body structure, such ; The tissue of a stem or root that lies inward from the epide
+berserk | ? | n: Synonym of berserker (“a Norse warrior who fought in a frenz / adj: Furiously, injuriously, or maniacally violent or out of cont ; Bizarre; weird.
+adamant | ? | adj: Firm; unshakeable; unyielding; determined. ; Very difficult to break, pierce, or cut. / n: An unspecified mineral or rock of virtually impenetrable har ; In later use: diamond.
+doorknob | ? | n: A circular device attached to a door, the rotation of which 
+celery | ? | n: A European herb (Apium graveolens) of the carrot family. ; The stalks of this herb eaten as a vegetable.
+ranking | ? | n: The placing of something in a list, for comparison with othe ; One’s relative placement in a list, especially to indicate r
+foil | ? | n: A very thin sheet of metal. ; A very thin sheet of plastic. / v: To prevent (something) from being accomplished. ; To prevent (someone) from accomplishing something.
+troublemaker | ? | n: One who causes trouble, especially one who does so deliberat ; A complainer.
+man-made | ? | adj: Created or caused by human beings, as opposed to occurring i
+floss | ? | n: A thread used to clean the gaps between the teeth. ; Raw silk fibres.
+maw | ? | n: The upper digestive tract (where food enters the body), espe ; Any large, insatiable or perilous opening.
+carnage | ? | n: Death and destruction. ; The corpses, gore, etc. that remain after a massacre.
+rapper | ? | n: The knocker of a door. ; A swinging knocker for making signals at the mouth of a shaf
+vogue | ? | n: The prevailing fashion or style. ; Popularity or a current craze.
+undertaker | ? | n: A funeral director; someone whose business is to manage fune ; A person receiving land in Ireland during the Elizabethan er
+compromising | ? | adj: Willing or able to make a compromise. ; That compromises somebody or something, especially someone's
+eureka | ? | intj: An exclamation indicating a sudden discovery.
+privy | ? | adj: Private, exclusive; not public; one's own. ; With knowledge of; party to; let in on.
+encryption | ? | n: The process of obscuring information to make it unreadable w ; A ciphertext, a cryptogram, an encrypted value. Usually used
+retro | ? | adj: Of, or relating to, the past, past times, or the way things  ; Affecting things past; retroactive, ex post facto.
+mainframe | ? | n: A large, powerful computer able to manage very many simultan ; A computer chassis that hosts and interconnects modules that
+sociopath | ? | n: A person with an antisocial personality disorder.
+nighttime | ? | n: The hours of darkness between sunset and sunrise; the night. / adj: Pertaining to nighttime; appropriate to the night. ; Happening during the night.
+namely | ? | adv: Specifically; that is to say.
+cannabis | ? | n: A tall annual dioecious plant (Cannabis, especially Cannabis ; A mildly euphoriant or sedating, intoxicating hallucinogenic
+ballistic | ? | adj: Of or relating to ballistics. ; Of or relating to projectiles moving under their own momentu
+salaam | ? | intj: A respectful ceremonial greeting used mostly by Muslims.
+confederate | ? | n: A member of a confederacy. ; An accomplice in a plot.
+kelvin | ? | n: In the International System of Units, the base unit of therm ; One degree of difference on this scale, as a unit interval.
+ridicule | ? | v: To criticize or disapprove of someone or something through s / n: Derision; mocking or humiliating words or behavior. ; An object of sport or laughter; a laughing stock.
+ringtone | ? | n: The sound made by a telephone when ringing. ; A customizable tone used to indicate an incoming call on a t
+crafty | ? | adj: Skillful at deceiving others. ; Sneaky; surreptitious.
+chronicle | ? | n: A written account of events and when they happened, ordered 
+trademark | ? | n: A word, symbol, or phrase used to identify a particular comp ; Especially, such a term that is registered with a government
+piglet | ? | n: A young pig or swine, one not yet mature.
+band-aid | ? | n: An adhesive bandage, a small piece of fabric or plastic that ; A temporary or makeshift solution to a problem, created ad h / v: To apply an adhesive bandage. ; To apply a makeshift fix; to jury-rig.
+alba | ? | n: A type of lyrical poetry, traditionally Provençal, about lov
+genocide | ? | n: The systematic and deliberate destruction of a group of peop ; The systematic suppression of ideas or practices on the basi
+brilliance | ? | n: The quality of being exceptionally effulgent (giving off lig ; The quality of having extraordinary mental capacity.
+inability | ? | n: Lack of the ability to do something; incapability. ; Lack of the option to do something; powerlessness.
+shalom | ? | intj: A traditional Jewish greeting or farewell.
+orthodox | ? | adj: Conforming to the accepted, established, or traditional doct ; Adhering to whatever is customary, traditional, or generally
+custard | ? | n: A type of sauce made from milk and eggs (and usually sugar,  ; A similar sauce made from milk and cornflour or custard powd
+detonation | ? | n: An explosion or sudden report made by the near-instantaneous ; Any sudden explosion made by an exothermic process (whether 
+bland | ? | adj: Having a soothing effect; not irritating or stimulating. ; Lacking in taste or flavor.
+ancestral | ? | adj: Of, pertaining to, derived from, or possessed by, an ancesto
+relish | ? | n: Enjoyment of flavour or taste; (countable) an instance of th ; Enjoyment of something pleasant; (countable) an instance of  / v: To give (something) (a pleasant) flavour or taste; to make a ; To take delight or pleasure in (someone or oneself, or somet
+toxin | ? | n: A toxic substance, specifically a poison produced by the bio ; Synonym of toxicant: a toxic substance in a body requiring r
+unspeakable | ? | adj: Incapable of being spoken or uttered. ; Impossible to speak about.
+reincarnation | ? | n: A rebirth of a soul, in a physical life form, such as a body ; A fresh embodiment.
+muster | ? | n: An assemblage or display; a gathering, collection of people  ; An assembling or review of troops, as for parade, verificati
+cramps | ? | n: A cramping of muscles, especially in the abdomen or uterus.
+schizophrenic | ? | adj: Of or relating to schizophrenia. ; Afflicted with schizophrenia; having difficulty with percept / n: A person suffering from schizophrenia.
+painfully | ? | adv: In a painful manner; as if in pain. ; Badly; poorly.
+dreary | ? | adj: Drab; dark, colorless, or cheerless.
+viola | ? | n: Any of several flowering plants, of the genus Viola, includi / n: A bowed tenor instrument larger than a violin but smaller th ; An organ stop with a similar tone.
+tragically | ? | adv: In a tragic manner.
+mindless | ? | adj: Showing a lack of forethought or sense. ; Having no sensible meaning or purpose.
+cisco | ? | n: Any North American freshwater fish of certain species of the
+flashy | ? | adj: Showy; visually impressive, attention-getting, or appealing. ; Marked by frequent variations in water amount (compare flash
+cinch | ? | n: A simple saddle girth used in Mexico. ; Something that is very easy to do.
+yawning | ? | adj: That yawns or yawn. ; Wide open.
+mackerel | ? | n: Certain smaller edible fish, principally true mackerel and S ; Typically Scomber scombrus in the British isles.
+descendant | ? | n: One of the progeny of a specified person, at any distance of ; A thing that derives directly from a given precursor or sour
+handyman | ? | n: A person who does small tasks and odd jobs, especially build
+lagoon | ? | n: A shallow body of water separated from deeper sea by a bar.
+merciless | ? | adj: Showing no mercy; cruel and pitiless.
+bouncer | ? | n: A person or thing that bounces something, such as a ball. ; A member of security personnel employed by bars, nightclubs,
+speck | ? | n: A tiny spot or particle, especially of dirt. ; A very small amount; a particle; a whit. / n: Fat; lard; fat meat. ; A juniper-flavoured ham originally from Tyrol.
+anarchist | ? | n: One who believes in or advocates the absence of hierarchy an ; One who disregards laws and social norms as a form of rebell
+pointy | ? | adj: Pointed in shape; having a point or points. ; In the Raku programming language: being a block or subroutin
+fad | ? | n: A phenomenon that becomes popular for a very short time.
+dwelling | ? | n: A house or place in which a person lives; a habitation, a ho
+decipher | ? | v: To convert a code or cipher to plain text. ; To read text that is almost illegible or obscure.
+penetration | ? | n: The act of penetrating something. ; The insertion of the penis (or similar object) during sexual
+chaperone | ? | n: An older person who accompanies other younger people to ensu ; A protein that assists the non-covalent folding/unfolding an
+loathe | ? | v: To detest, hate, or revile (someone or something).
+manipulative | ? | adj: Using manipulation purposefully. ; Tending to manipulate.
+lurch | ? | n: A sudden or unsteady movement. / v: To make such a sudden, unsteady movement.
+ultimatum | ? | n: A final statement of terms or conditions made by one party t ; An intended final statement of terms or conditions made by o
+pedophile | ? | n: An adult or older adolescent who is sexually attracted to pr
+directive | ? | adj: That which directs; serving to direct, indicate, or guide. ; Relating to the directive case. / n: An instruction or guideline that indicates how to perform an ; A construct in source code that indicates how it should be p
+hurtful | ? | adj: Tending to impair or damage; injurious; occasioning loss or  ; Tending to hurt someone's feelings; insulting; lacerating.
+wick | ? | n: A braid or bundle of fibre or other porous material (now gen ; Synonym of wicking (“the material of which wicks (etymology 
+smoothie | ? | n: A smooth-talking person. ; A drink made from whole fruit, thus thicker than fruit juice
+persona | ? | n: A social role. ; A character played by an actor.
+haze | ? | n: Very fine solid particles (smoke, dust) or liquid droplets ( ; A reduction of transparency of a clear gas or liquid.
+bazaar | ? | n: A marketplace, particularly in the Middle East and South Asi ; A shop selling articles that are either exotic or eclectic.
+excite | ? | v: To stir the emotions of; to cause to feel excitement. ; To arouse or bring out (e.g. feelings); to stimulate.
+swallowing | ? | n: The act of swallowing.
+plutonium | ? | n: The transuranic chemical element with atomic number 94 and s ; An atom of this element.
+doomsday | ? | n: The day when God is expected to judge the world; the end tim ; Judgement day; the day of the Final Judgment; any day of dec
+cougar | ? | n: A wild feline, of species Puma concolor, native to the Ameri
+asparagus | ? | n: Any of various perennial plants of the genus Asparagus havin ; The young shoots of Asparagus officinalis eaten as a vegetab
+quagmire | ? | n: A swampy, soggy area of ground. ; A perilous, mixed up and troubled situation; a hopeless tang
+blasphemy | ? | n: An act of irreverence or contempt toward a god or toward som ; An act of irreverence towards anything considered inviolable
+nu | ? | n: The letter of the Greek alphabet Ν (N) and ν (n). ; A measure of constringence in lenses or prisms. / intj: An exclamation of surprise, emphasis, doubt, etc. ; Well? (Used as a question to demand an answer from someone r
+adolescent | ? | adj: Of, relating to, or at the age of adolescence; at the stage  / n: A person who is in adolescence; someone who has reached pube
+crescent | ? | n: The figure of the moon as it appears between its first or la ; A curved pastry. / adj: Marked by an increase; waxing, like the moon. ; Shaped like a crescent.
+loch | ? | n: A lake. ; A bay or arm of the sea.
+turnout | ? | n: The act of coming forth. ; The number or proportion of people who attend or participate
+nudity | ? | n: The state or quality of being without clothing on the body;  ; Something or someone without clothes.
+interstate | ? | adv: Crossing states (usually provincial state, but also e.g. mul / n: A freeway that is part of the Interstate Highway System.
+slipper | ? | n: A low soft shoe that can be slipped on and off easily. ; A low soft shoe intended for indoor use; a bedroom slipper o
+monsoon | ? | n: Any of a number of winds associated with regions where most  ; Tropical rainy season when the rain lasts for several months
+scripture | ? | n: A sacred writing or holy book. ; An authoritative statement.
+pox | ? | n: A disease characterized by skin eruptions (especially purule ; Syphilis.
+rabid | ? | adj: Affected with rabies. ; Of or pertaining to rabies, or hydrophobia.
+lovable | ? | adj: Inspiring or deserving love or affection; adorable or cute.
+termination | ? | n: The process of terminating or the state of being terminated. ; The process of firing an employee; ending one's employment a
+coy | ? | adj: Bashful, shy, retiring. ; Reluctant to give details about something sensitive; notably
+high-speed | ? | adj: That operates, moves or takes place at a greater than normal
+ceremonial | ? | adj: Of, relating to, consisting of, or used in a ceremony. ; Used only for the purpose of ceremony; symbolic.
+malt | ? | n: Malted grain (sprouted grain) (usually barley), used in brew ; Malt liquor, especially malt whisky.
+hectic | ? | adj: Very busy with activity and confusion.
+primal | ? | adj: Being the first in time or in history. ; Of greatest importance; primary.
+dormant | ? | adj: Inactive, sleeping, asleep, suspended. ; In a sleeping posture; distinguished from couchant.
+diagnostic | ? | adj: Of, or relating to diagnosis. ; Characteristic of a particular disease.
+homosexuality | ? | n: The state of being sexually and romantically attracted prima ; Sexual activity with a person of the same sex, sometimes (po
+solace | ? | n: Comfort or consolation in a time of loneliness or distress. ; A source of comfort or consolation. / v: To give solace to; comfort; cheer; console. ; To allay or assuage.
+gladiator | ? | n: A person (professional or slave) who entertained the public  ; A disputant in a public controversy or debate.
+foxy | ? | adj: Having the qualities of a fox. ; Cunning, sly.
+fender | ? | n: panel of a car which encloses the wheel area, especially the ; a shield, usually of plastic or metal, on a bicycle that pro
+damsel | ? | n: A young woman (of noble birth). ; A girl; a maiden (without sexual experience).
+cannibal | ? | n: An organism which eats others of its own species or kind, es
+vandalism | ? | n: Willful damage to or destruction of any property, such as gr
+robotic | ? | adj: Of, relating to, or resembling a robot; mechanical, lacking 
+ragged | ? | adj: In tatters, having the texture broken. ; Having rough edges; jagged or uneven
+surplus | ? | n: That which remains when use or need is satisfied, or when a  ; Specifically, an amount in the public treasury at any time g / adj: Being or constituting a surplus; more than sufficient.
+doctrine | ? | n: A belief or tenet, especially about philosophical or theolog ; The body of teachings of an ideology, most often a religion,
+purposely | ? | adv: On purpose; intentionally.
+sleet | ? | n: Pellets of ice made of mostly-frozen raindrops or refrozen m ; Precipitation in the form of a mixture of rain and snow.
+ostrich | ? | n: A large flightless bird of the order Struthioniformes. ; The most widespread species of that order, known as the comm
+no-no | ? | n: Something that is forbidden, prohibited, discouraged or tabo ; A no-hitter; a game in which no batter on one of the teams g
+landmark | ? | n: An object that marks the boundary of a piece of land (usuall ; A recognizable natural or man-made feature used for navigati
+cheerio | ? | intj: Goodbye, an interjection said upon parting. ; Hello; a greeting.
+surreal | ? | adj: Resembling a dream: fantastic and incongruous.
+sewage | ? | n: A suspension of water and solid waste, transported by sewers
+ante | ? | v: To pay the ante in poker. Often used as ante up. ; To make an investment in money, effort, or time before knowi
+afloat | ? | adj: Floating. ; In, or found while in, a vessel at sea or on another body of
+charisma | ? | n: A gift or power of leadership or authority. ; The capacity to inspire devotion or enthusiasm; personal cha
+sadistic | ? | adj: Delighting in or feeling pleasure from the pain or humiliati ; Of behaviour which takes pleasure in the pain or humiliation
+constructive | ? | adj: Relating to or causing construction. ; Carefully considered and meant to be helpful.
+mast | ? | n: A tall, slim post or tower, usually tapering upward, used to ; A nonjudicial punishment ("NJP"); a disciplinary hearing und
+illustrious | ? | adj: Admired, distinguished, respected, or well-known.
+councillor | ? | n: A member of a council. ; In particular, a representative elected to a local authority
+cowl | ? | n: A monk's hood that can be pulled forward to cover the face;  ; A mask that covers the majority of the head.
+occult | ? | v: To cover or hide from view. ; To dissimulate, conceal, or obfuscate. / adj: Secret; hidden from general knowledge; undetected. ; not visible, but chemically detectable. / n: Supernatural affairs.
+socket | ? | n: An opening into which a plug or other connecting part is des ; A hollow into a bone which a part fits, such as an eye, or a
+shawl | ? | n: A square or rectangular piece of cloth worn as a covering fo ; A fold of wrinkled flesh under the lips and neck of a bloodh
+junkyard | ? | n: A place where rubbish is discarded. ; A business that sells used metal or items.
+satin | ? | n: A cloth woven from silk, nylon or polyester with a glossy su
+bridesmaid | ? | n: A woman who attends a bride during her wedding ceremony, as  ; A person or team that perennially finishes well, but never f
+deployment | ? | n: An arrangement or classification of things. ; An implementation, or putting into use, of something.

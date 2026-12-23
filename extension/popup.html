@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header>
+    <span class="logo"><svg viewBox="0 0 64 64" fill="#fff"><rect x="21" y="15" width="22" height="30" rx="5.5" opacity=".45" transform="rotate(-24 32 52)"/><rect x="21" y="15" width="22" height="30" rx="5.5" opacity=".7" transform="rotate(24 32 52)"/><path fill-rule="evenodd" d="M26.5 13h11a5.5 5.5 0 0 1 5.5 5.5v19a5.5 5.5 0 0 1-5.5 5.5h-11a5.5 5.5 0 0 1-5.5-5.5v-19a5.5 5.5 0 0 1 5.5-5.5ZM32 19.5C32.9 24 34 25.1 39.5 27C34 28.9 32.9 30 32 34.5C31.1 30 30 28.9 24.5 27C30 25.1 31.1 24 32 19.5Z"/></svg></span>
+    <div class="who"><b>toopla</b><span id="status"><i></i>tekshirilmoqda…</span></div>
+    <button id="open" class="icon" title="toopla'ni ochish"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></button>
+  </header>
+  <div class="acts">
+    <button id="shot" class="act"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></span><span class="t"><b>Ekranni saqlash</b><small>Ko'rinib turgan qismni rasmga oladi</small></span></button>
+    <button id="page" class="act"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><span class="t"><b>Sahifani saqlash</b><small>Asosiy rasm yoki videosini oladi</small></span></button>
+  </div>
+  <label class="toggle"><span><b>Rasm ustida tugma</b><small>Kursor borganda saqlash tugmasi chiqadi</small></span><input type="checkbox" id="hover"><i></i></label>
+  <p class="hint">Istalgan rasm ustida <kbd>o'ng tugma</kbd> → <b>toopla'ga saqlash</b></p>
+  <div id="msg" class="msg"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

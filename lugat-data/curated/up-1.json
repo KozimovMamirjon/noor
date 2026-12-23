@@ -1,0 +1,1025 @@
+{
+"know": [
+{"pos":"verb","uz":"bilmoq, xabardor bo'lmoq","up":["be aware of","realize","recognize","be acquainted with"],"ex":"She was fully aware of the risks."},
+{"pos":"verb","uz":"tushunmoq, anglamoq","up":["understand","comprehend","grasp","appreciate"],"ex":"He finally grasped the importance of the issue."}
+],
+"like": [
+{"pos":"verb","uz":"yoqtirmoq","up":["enjoy","be fond of","appreciate","relish","cherish"],"ex":"She relishes a good intellectual challenge."},
+{"pos":"verb","uz":"afzal ko'rmoq","up":["prefer","favour","be keen on"],"ex":"Many students favour online learning."},
+{"pos":"adj","uz":"o'xshash","up":["similar","alike","comparable","akin"],"ex":"Her views are akin to mine."}
+],
+"get": [
+{"pos":"verb","uz":"olmoq, qo'lga kiritmoq","up":["obtain","acquire","receive","gain","secure"],"ex":"She secured a place at a top university."},
+{"pos":"verb","uz":"bo'lib qolmoq (holatga kelmoq)","up":["become","grow","turn"],"ex":"The situation grew increasingly tense."},
+{"pos":"verb","uz":"yetib bormoq","up":["arrive","reach"],"ex":"We reached the city at dawn."},
+{"pos":"verb","uz":"tushunmoq","up":["understand","grasp","comprehend"],"ex":"I fail to grasp his argument."}
+],
+"go": [
+{"pos":"verb","uz":"bormoq, ketmoq","up":["travel","proceed","head","depart"],"ex":"Passengers should proceed to gate 5."},
+{"pos":"verb","uz":"o'tmoq, kechmoq (ish/voqea)","up":["proceed","progress","turn out","unfold"],"ex":"Events unfolded faster than expected."},
+{"pos":"verb","uz":"aylanmoq, bo'lib qolmoq","up":["become","turn","grow"],"ex":"The milk turned sour."}
+],
+"right": [
+{"pos":"adj","uz":"to'g'ri, xatosiz","up":["correct","accurate","precise","valid"],"ex":"Her calculations were entirely accurate."},
+{"pos":"adj","uz":"mos, munosib","up":["suitable","appropriate","proper","fitting"],"ex":"This is not an appropriate moment to complain."},
+{"pos":"adj","uz":"adolatli, axloqan to'g'ri","up":["fair","just","ethical","morally right"],"ex":"It is not ethical to deceive people."},
+{"pos":"noun","uz":"huquq","up":["entitlement","privilege","prerogative"],"ex":"Education is a fundamental entitlement, not a privilege."}
+],
+"come": [
+{"pos":"verb","uz":"kelmoq, yetib kelmoq","up":["arrive","approach","reach","turn up"],"ex":"The guests arrived late."},
+{"pos":"verb","uz":"paydo bo'lmoq, yuzaga kelmoq","up":["appear","emerge","arise","occur"],"ex":"New problems arose during the project."},
+{"pos":"verb","uz":"kelib chiqmoq (…dan)","up":["originate","stem","derive"],"ex":"The word derives from Latin."}
+],
+"want": [
+{"pos":"verb","uz":"xohlamoq, istamoq","up":["wish","desire","long for","aspire to","crave"],"ex":"She aspires to become a diplomat."},
+{"pos":"verb","uz":"muhtoj bo'lmoq","up":["need","require","lack"],"ex":"The plan requires careful thought."}
+],
+"think": [
+{"pos":"verb","uz":"o'ylamoq, fikrga ega bo'lmoq","up":["believe","consider","reckon","maintain","hold"],"ex":"I consider this approach effective."},
+{"pos":"verb","uz":"chuqur o'ylab ko'rmoq","up":["reflect","ponder","contemplate","deliberate"],"ex":"She pondered the question for a while."},
+{"pos":"verb","uz":"taxmin qilmoq","up":["suppose","assume","presume","suspect"],"ex":"I presume you have read the report."}
+],
+"see": [
+{"pos":"verb","uz":"ko'rmoq","up":["notice","observe","spot","witness","glimpse"],"ex":"Thousands witnessed the historic event."},
+{"pos":"verb","uz":"tushunmoq","up":["understand","realize","grasp","appreciate"],"ex":"I now appreciate how difficult it was."},
+{"pos":"verb","uz":"uchrashmoq","up":["meet","visit","consult"],"ex":"You should consult a doctor."},
+{"pos":"verb","uz":"aniqlamoq, bilib olmoq","up":["find out","discover","ascertain","determine"],"ex":"We need to ascertain the facts."}
+],
+"good": [
+{"pos":"adj","uz":"yaxshi, sifatli","up":["excellent","fine","superb","outstanding","exceptional"],"ex":"She gave an outstanding performance."},
+{"pos":"adj","uz":"mohir, uddaburon","up":["skilled","capable","competent","proficient","adept"],"ex":"He is highly proficient in three languages."},
+{"pos":"adj","uz":"mehribon, yaxshi (inson)","up":["kind","generous","virtuous","decent"],"ex":"He was a decent and honest man."},
+{"pos":"adj","uz":"foydali","up":["beneficial","advantageous","favourable","worthwhile"],"ex":"Regular exercise is beneficial to health."}
+],
+"time": [
+{"pos":"noun","uz":"davr, zamon","up":["period","era","age","epoch"],"ex":"We live in the digital era."},
+{"pos":"noun","uz":"payt, lahza","up":["moment","occasion","instance","point"],"ex":"On that occasion, she remained silent."}
+],
+"look": [
+{"pos":"verb","uz":"qaramoq","up":["glance","gaze","stare","observe","examine"],"ex":"She gazed at the stars in silence."},
+{"pos":"verb","uz":"ko'rinmoq, tuyulmoq","up":["seem","appear"],"ex":"The plan appears to be working."},
+{"pos":"verb","uz":"izlamoq (look for)","up":["search for","seek","hunt for"],"ex":"Many young people seek employment abroad."},
+{"pos":"noun","uz":"tashqi ko'rinish","up":["appearance","expression","aspect"],"ex":"Her appearance changed dramatically."}
+],
+"take": [
+{"pos":"verb","uz":"olmoq, qabul qilmoq","up":["accept","receive","adopt"],"ex":"The government adopted a new policy."},
+{"pos":"verb","uz":"olib bormoq","up":["carry","bring","escort","transport"],"ex":"The guide escorted us to the museum."},
+{"pos":"verb","uz":"talab qilmoq (vaqt, kuch)","up":["require","need","demand","involve"],"ex":"The task demands great patience."},
+{"pos":"verb","uz":"tortib olmoq, egallamoq","up":["seize","grab","capture","occupy"],"ex":"The army captured the city."}
+],
+"tell": [
+{"pos":"verb","uz":"aytmoq, xabar bermoq","up":["inform","notify","reveal","disclose"],"ex":"Please inform us of any changes."},
+{"pos":"verb","uz":"hikoya qilmoq","up":["recount","relate","describe","narrate"],"ex":"She recounted her childhood memories."},
+{"pos":"verb","uz":"buyurmoq","up":["instruct","order","direct","command"],"ex":"The teacher instructed us to begin."},
+{"pos":"verb","uz":"farqlamoq (tell apart)","up":["distinguish","differentiate","discern"],"ex":"It is hard to distinguish between the twins."}
+],
+"man": [
+{"pos":"noun","uz":"inson, insoniyat","up":["humanity","humankind","mankind"],"ex":"This discovery benefits all humankind."}
+],
+"say": [
+{"pos":"verb","uz":"aytmoq, gapirmoq","up":["state","mention","remark","declare","assert"],"ex":"The minister declared that taxes would fall."},
+{"pos":"verb","uz":"ta'kidlamoq, da'vo qilmoq","up":["claim","argue","maintain","contend"],"ex":"Critics contend that the law is unfair."},
+{"pos":"verb","uz":"ifodalamoq, bildirmoq","up":["express","indicate","convey"],"ex":"Her silence conveyed her disapproval."}
+],
+"need": [
+{"pos":"verb","uz":"muhtoj bo'lmoq, kerak bo'lmoq","up":["require","demand","call for","necessitate"],"ex":"The situation necessitates urgent action."},
+{"pos":"verb","uz":"…shi shart","up":["have to","be obliged to","be required to"],"ex":"Students are required to wear uniforms."}
+],
+"way": [
+{"pos":"noun","uz":"usul, yo'l","up":["method","approach","means","technique","strategy"],"ex":"We need a new approach to the problem."},
+{"pos":"noun","uz":"tarz, uslub","up":["manner","style","fashion"],"ex":"She spoke in a calm manner."},
+{"pos":"noun","uz":"yo'l, yo'nalish","up":["route","path","direction","course"],"ex":"We took the shortest route."}
+],
+"make": [
+{"pos":"verb","uz":"yasamoq, ishlab chiqarmoq","up":["create","produce","build","manufacture","construct"],"ex":"The factory manufactures car parts."},
+{"pos":"verb","uz":"majbur qilmoq","up":["force","compel","oblige","cause"],"ex":"Poverty compelled him to leave school."},
+{"pos":"verb","uz":"keltirib chiqarmoq","up":["cause","generate","bring about","give rise to"],"ex":"The decision gave rise to protests."},
+{"pos":"verb","uz":"amalga oshirmoq (qaror, harakat)","up":["carry out","perform","undertake","execute"],"ex":"They undertook a detailed study."}
+],
+"people": [
+{"pos":"noun","uz":"odamlar","up":["individuals","the public","citizens","residents"],"ex":"Many individuals struggle to find housing."},
+{"pos":"noun","uz":"xalq, aholi","up":["population","nation","community","society"],"ex":"The entire population was affected."}
+],
+"little": [
+{"pos":"adj","uz":"kichik, mitti","up":["small","tiny","minute","miniature"],"ex":"The changes were minute."},
+{"pos":"adj","uz":"oz, arzimas","up":["slight","minor","limited","negligible","insignificant"],"ex":"The effect was negligible."}
+],
+"love": [
+{"pos":"verb","uz":"sevmoq, qattiq yoqtirmoq","up":["adore","cherish","treasure","be devoted to"],"ex":"She cherishes every moment with her family."},
+{"pos":"noun","uz":"sevgi, mehr","up":["affection","devotion","passion","fondness"],"ex":"He spoke with deep affection about his hometown."}
+],
+"mean": [
+{"pos":"verb","uz":"anglatmoq, ma'nosini bermoq","up":["signify","indicate","imply","denote"],"ex":"A red light signifies danger."},
+{"pos":"verb","uz":"niyat qilmoq","up":["intend","plan","aim"],"ex":"I intended to call you."},
+{"pos":"verb","uz":"olib kelmoq (natija)","up":["involve","entail","result in","lead to"],"ex":"The job entails a lot of travel."},
+{"pos":"adj","uz":"xasis, qattiqqo'l, yomon","up":["unkind","cruel","spiteful","stingy"],"ex":"That was a spiteful remark."}
+],
+"sorry": [
+{"pos":"adj","uz":"afsuslanmoq, pushaymon","up":["regretful","apologetic","remorseful"],"ex":"He felt deeply remorseful for his actions."},
+{"pos":"adj","uz":"achinmoq, hamdard","up":["sympathetic","compassionate"],"ex":"She was sympathetic to their situation."}
+],
+"give": [
+{"pos":"verb","uz":"bermoq","up":["provide","offer","supply","grant","present"],"ex":"The school provides free meals."},
+{"pos":"verb","uz":"hadya qilmoq","up":["donate","contribute","award","bestow"],"ex":"He donated his savings to charity."},
+{"pos":"verb","uz":"keltirib chiqarmoq","up":["cause","produce","generate"],"ex":"The news generated great excitement."}
+],
+"thank": [
+{"pos":"verb","uz":"minnatdorchilik bildirmoq","up":["express gratitude","show appreciation","acknowledge"],"ex":"I would like to express my gratitude to my teachers."}
+],
+"sure": [
+{"pos":"adj","uz":"ishonchli, amin","up":["certain","confident","convinced","positive"],"ex":"I am convinced that she is right."},
+{"pos":"adj","uz":"aniq, shubhasiz","up":["definite","undoubted","guaranteed","inevitable"],"ex":"Success is not guaranteed."}
+],
+"thing": [
+{"pos":"noun","uz":"narsa, buyum","up":["object","item","article"],"ex":"Several valuable items were stolen."},
+{"pos":"noun","uz":"masala, holat","up":["matter","issue","aspect","factor"],"ex":"Cost is an important factor."},
+{"pos":"noun","uz":"voqea, hodisa","up":["event","incident","phenomenon","occurrence"],"ex":"This is a common phenomenon among teenagers."}
+],
+"help": [
+{"pos":"verb","uz":"yordam bermoq","up":["assist","aid","support","facilitate"],"ex":"Technology can facilitate learning."},
+{"pos":"verb","uz":"yaxshilamoq, foyda bermoq","up":["benefit","improve","ease","alleviate"],"ex":"The medicine alleviates pain."},
+{"pos":"noun","uz":"yordam","up":["assistance","support","aid","guidance"],"ex":"Thank you for your assistance."}
+],
+"first": [
+{"pos":"adj","uz":"birinchi, dastlabki","up":["initial","original","earliest","primary"],"ex":"Our initial results were promising."},
+{"pos":"adj","uz":"eng muhim, bosh","up":["main","principal","primary","foremost","paramount"],"ex":"Safety is our foremost concern."},
+{"pos":"adv","uz":"avvalo, birinchidan","up":["firstly","initially","to begin with","first and foremost"],"ex":"First and foremost, we must protect children."}
+],
+"find": [
+{"pos":"verb","uz":"topmoq","up":["discover","locate","come across","uncover","detect"],"ex":"Researchers uncovered new evidence."},
+{"pos":"verb","uz":"aniqlamoq, bilib olmoq","up":["find out","learn","establish","determine","ascertain"],"ex":"The study established a clear link."},
+{"pos":"verb","uz":"hisoblamoq, deb bilmoq","up":["consider","regard","deem"],"ex":"Many people deem the rule unfair."}
+],
+"life": [
+{"pos":"noun","uz":"hayot, umr","up":["existence","lifetime","lifespan"],"ex":"The average lifespan has increased."},
+{"pos":"noun","uz":"hayotiylik, g'ayrat","up":["energy","vitality","liveliness","vigour"],"ex":"The city is full of vitality."},
+{"pos":"noun","uz":"turmush tarzi","up":["lifestyle","way of life","living"],"ex":"A healthy lifestyle prevents disease."}
+],
+"nothing": [
+{"pos":"noun","uz":"hech narsa, arzimas narsa","up":["nil","zero","trifle"],"ex":"It was a mere trifle."}
+],
+"day": [
+{"pos":"noun","uz":"davr, zamon","up":["era","age","period","time"],"ex":"In the modern age, information spreads instantly."}
+],
+"work": [
+{"pos":"noun","uz":"ish, kasb","up":["job","employment","occupation","profession","career"],"ex":"She found employment in a bank."},
+{"pos":"noun","uz":"mehnat, harakat","up":["effort","labour","task","toil"],"ex":"The project required great effort."},
+{"pos":"verb","uz":"ishlamoq, mehnat qilmoq","up":["labour","toil","strive","be employed"],"ex":"They strive to improve conditions."},
+{"pos":"verb","uz":"ishlamoq, natija bermoq","up":["function","operate","succeed","be effective"],"ex":"The new system functions well."}
+],
+"maybe": [
+{"pos":"adv","uz":"balki, ehtimol","up":["perhaps","possibly","conceivably","potentially"],"ex":"Perhaps we should reconsider our options."}
+],
+"wait": [
+{"pos":"verb","uz":"kutmoq","up":["await","stay","remain","hold on"],"ex":"We are awaiting the results."},
+{"pos":"verb","uz":"kechiktirmoq","up":["delay","postpone","put off","defer"],"ex":"They deferred the decision until May."}
+],
+"stop": [
+{"pos":"verb","uz":"to'xtamoq, to'xtatmoq","up":["cease","halt","quit","discontinue","terminate"],"ex":"The company ceased production in 2010."},
+{"pos":"verb","uz":"oldini olmoq, to'smoq","up":["prevent","block","hinder","prohibit"],"ex":"Nothing can prevent progress."},
+{"pos":"verb","uz":"tugatmoq","up":["end","finish","conclude","put an end to"],"ex":"We must put an end to violence."}
+],
+"call": [
+{"pos":"verb","uz":"qo'ng'iroq qilmoq","up":["phone","ring","contact"],"ex":"Please contact us for details."},
+{"pos":"verb","uz":"nom bermoq, atamoq","up":["name","label","term","describe as","refer to as"],"ex":"This period is termed the Renaissance."},
+{"pos":"verb","uz":"chaqirmoq","up":["summon","invite","request"],"ex":"The manager summoned all staff."},
+{"pos":"noun","uz":"chaqiriq, talab","up":["demand","request","appeal","plea"],"ex":"There were appeals for calm."}
+],
+"talk": [
+{"pos":"verb","uz":"gaplashmoq, suhbatlashmoq","up":["speak","converse","communicate","chat"],"ex":"We conversed for hours."},
+{"pos":"verb","uz":"muhokama qilmoq","up":["discuss","debate","negotiate","address"],"ex":"Leaders met to discuss the crisis."},
+{"pos":"noun","uz":"nutq, ma'ruza","up":["speech","lecture","presentation","address"],"ex":"She gave a lecture on climate change."},
+{"pos":"noun","uz":"suhbat, muzokara","up":["conversation","discussion","dialogue","negotiation"],"ex":"The two sides entered into dialogue."}
+],
+"thought": [
+{"pos":"noun","uz":"fikr, g'oya","up":["idea","notion","view","opinion","concept"],"ex":"The notion of freedom is central here."},
+{"pos":"noun","uz":"o'ylash, mulohaza","up":["consideration","reflection","contemplation","deliberation"],"ex":"After much deliberation, she agreed."}
+],
+"home": [
+{"pos":"noun","uz":"uy, turar joy","up":["house","residence","dwelling","household"],"ex":"The museum was once a private residence."},
+{"pos":"noun","uz":"vatan, ona yurt","up":["homeland","birthplace","native land"],"ex":"He returned to his homeland."}
+],
+"put": [
+{"pos":"verb","uz":"qo'ymoq, joylashtirmoq","up":["place","position","set","locate"],"ex":"She placed the book on the shelf."},
+{"pos":"verb","uz":"ifodalamoq","up":["express","phrase","state","word"],"ex":"She phrased the question carefully."}
+],
+"great": [
+{"pos":"adj","uz":"ajoyib, zo'r","up":["excellent","wonderful","superb","outstanding","remarkable"],"ex":"It was a remarkable achievement."},
+{"pos":"adj","uz":"katta, ulkan","up":["large","huge","enormous","immense","vast"],"ex":"The project requires immense effort."},
+{"pos":"adj","uz":"buyuk, mashhur","up":["important","prominent","distinguished","eminent","illustrious"],"ex":"He was an eminent scientist."}
+],
+"last": [
+{"pos":"adj","uz":"oxirgi, so'nggi","up":["final","concluding","ultimate","closing"],"ex":"The final chapter was moving."},
+{"pos":"adj","uz":"o'tgan, avvalgi","up":["previous","preceding","prior","former"],"ex":"The previous government failed."},
+{"pos":"verb","uz":"davom etmoq","up":["continue","endure","persist","survive"],"ex":"Their friendship endured for decades."}
+],
+"better": [
+{"pos":"adj","uz":"yaxshiroq","up":["superior","preferable","finer","improved"],"ex":"This option is preferable to the other."},
+{"pos":"verb","uz":"yaxshilamoq","up":["improve","enhance","surpass","exceed"],"ex":"She surpassed her own record."}
+],
+"everything": [
+{"pos":"noun","uz":"hamma narsa","up":["all","the whole","the entirety"],"ex":"He read the entirety of the report."}
+],
+"new": [
+{"pos":"adj","uz":"yangi, zamonaviy","up":["modern","recent","latest","novel","innovative","cutting-edge"],"ex":"They proposed a novel solution."},
+{"pos":"adj","uz":"notanish, begona","up":["unfamiliar","fresh","unknown"],"ex":"Everything felt unfamiliar at first."},
+{"pos":"adj","uz":"qo'shimcha, boshqa","up":["additional","further","extra"],"ex":"Further research is needed."}
+],
+"keep": [
+{"pos":"verb","uz":"saqlamoq, ushlab turmoq","up":["retain","preserve","maintain","conserve"],"ex":"We must preserve our traditions."},
+{"pos":"verb","uz":"davom ettirmoq","up":["continue","carry on","persist in","sustain"],"ex":"He persisted in his efforts."},
+{"pos":"verb","uz":"to'xtatmoq, ushlab qolmoq","up":["prevent","stop","restrain","hold back"],"ex":"She restrained her anger."}
+],
+"long": [
+{"pos":"adj","uz":"uzun, uzoq davom etgan","up":["lengthy","extended","prolonged","protracted"],"ex":"After prolonged discussion, they agreed."},
+{"pos":"verb","uz":"intilmoq, sog'inmoq (long for)","up":["yearn for","crave","desire","ache for"],"ex":"She yearned for freedom."}
+],
+"leave": [
+{"pos":"verb","uz":"ketmoq, jo'nab ketmoq","up":["depart","exit","withdraw","set off"],"ex":"The train departs at noon."},
+{"pos":"verb","uz":"tashlab ketmoq","up":["abandon","desert","quit","forsake"],"ex":"Many villagers abandoned their homes."},
+{"pos":"noun","uz":"ta'til, ruxsat","up":["holiday","absence","permission"],"ex":"She took a leave of absence."}
+],
+"money": [
+{"pos":"noun","uz":"pul, mablag'","up":["funds","finance","capital","resources","wealth"],"ex":"The school lacks the funds to expand."}
+],
+"name": [
+{"pos":"noun","uz":"obro', nom","up":["reputation","fame","renown","prestige"],"ex":"The brand has a strong reputation."},
+{"pos":"verb","uz":"nomlamoq, tayinlamoq","up":["call","title","appoint","designate","nominate"],"ex":"She was appointed director."}
+],
+"place": [
+{"pos":"noun","uz":"joy, makon","up":["location","site","area","spot","venue"],"ex":"The venue for the conference has changed."},
+{"pos":"noun","uz":"o'rin, mavqe","up":["position","rank","role","status"],"ex":"She holds a high position in society."},
+{"pos":"verb","uz":"joylashtirmoq","up":["put","position","set","situate"],"ex":"The hotel is situated near the sea."}
+],
+"feel": [
+{"pos":"verb","uz":"his qilmoq","up":["sense","experience","perceive","undergo"],"ex":"She sensed something was wrong."},
+{"pos":"verb","uz":"fikrda bo'lmoq","up":["believe","think","consider","be of the opinion"],"ex":"I am of the opinion that the law should change."},
+{"pos":"noun","uz":"tuyg'u, taassurot","up":["atmosphere","impression","sense","sensation"],"ex":"The room had a warm atmosphere."}
+],
+"guy": [
+{"pos":"noun","uz":"yigit, odam","up":["man","person","individual","gentleman"],"ex":"An individual approached the desk."}
+],
+"old": [
+{"pos":"adj","uz":"keksa, qari","up":["elderly","aged","senior"],"ex":"The elderly need better healthcare."},
+{"pos":"adj","uz":"eski, qadimiy","up":["ancient","antique","traditional","historic"],"ex":"We visited an ancient temple."},
+{"pos":"adj","uz":"eskirgan","up":["outdated","obsolete","old-fashioned","out-of-date"],"ex":"This technology is now obsolete."},
+{"pos":"adj","uz":"avvalgi, sobiq","up":["former","previous","earlier"],"ex":"She met her former teacher."}
+],
+"big": [
+{"pos":"adj","uz":"katta, ulkan","up":["large","huge","enormous","massive","vast","immense"],"ex":"The country faces immense challenges."},
+{"pos":"adj","uz":"muhim, jiddiy","up":["important","significant","major","considerable","substantial"],"ex":"This is a significant decision."}
+],
+"lot": [
+{"pos":"noun","uz":"ko'p, juda ko'p (a lot of)","up":["many","much","plenty of","numerous","a great deal of","a wealth of"],"ex":"The library offers a wealth of resources."}
+],
+"done": [
+{"pos":"adj","uz":"tugallangan, bajarilgan","up":["finished","completed","accomplished","concluded"],"ex":"The work was completed on time."}
+],
+"nice": [
+{"pos":"adj","uz":"yoqimli, chiroyli","up":["pleasant","delightful","lovely","charming","enjoyable"],"ex":"We had a delightful evening."},
+{"pos":"adj","uz":"mehribon, xushmuomala","up":["kind","friendly","considerate","courteous","amiable"],"ex":"The staff were courteous and helpful."}
+],
+"believe": [
+{"pos":"verb","uz":"ishonmoq (fikr)","up":["think","consider","be convinced","hold","maintain"],"ex":"Many scientists hold that the climate is changing."},
+{"pos":"verb","uz":"haqiqat deb qabul qilmoq","up":["accept","trust","credit"],"ex":"The jury accepted his story."}
+],
+"someone": [
+{"pos":"noun","uz":"kimdir","up":["somebody","a person","an individual"],"ex":"An individual must take responsibility."}
+],
+"fine": [
+{"pos":"adj","uz":"yaxshi, ajoyib","up":["excellent","splendid","superb","exquisite"],"ex":"The museum holds exquisite paintings."},
+{"pos":"adj","uz":"qoniqarli, maqbul","up":["acceptable","satisfactory","adequate"],"ex":"The results were satisfactory."},
+{"pos":"adj","uz":"ingichka, nozik","up":["thin","delicate","slender","subtle"],"ex":"There is a subtle difference between them."},
+{"pos":"noun","uz":"jarima","up":["penalty","charge","fee"],"ex":"Drivers face heavy penalties."}
+],
+"thanks": [
+{"pos":"noun","uz":"rahmat, minnatdorchilik","up":["gratitude","appreciation","acknowledgement"],"ex":"I want to express my appreciation."}
+],
+"kind": [
+{"pos":"noun","uz":"tur, xil","up":["type","sort","category","variety","form"],"ex":"There are many varieties of rice."},
+{"pos":"adj","uz":"mehribon, rahmdil","up":["caring","generous","considerate","compassionate","benevolent"],"ex":"She is a compassionate doctor."}
+],
+"course": [
+{"pos":"noun","uz":"yo'nalish, yo'l","up":["direction","path","route","trajectory"],"ex":"The policy changed the trajectory of the economy."},
+{"pos":"noun","uz":"jarayon, davomi","up":["progress","development","duration"],"ex":"During the duration of the project, costs rose."}
+],
+"stay": [
+{"pos":"verb","uz":"qolmoq","up":["remain","linger","stay on"],"ex":"Many questions remain unanswered."},
+{"pos":"verb","uz":"yashamoq, vaqtincha turmoq","up":["reside","lodge","dwell"],"ex":"He resides in Tashkent."}
+],
+"enough": [
+{"pos":"adv","uz":"yetarli","up":["sufficient","adequate","ample","sufficiently"],"ex":"There is ample evidence to support this."}
+],
+"wrong": [
+{"pos":"adj","uz":"noto'g'ri, xato","up":["incorrect","inaccurate","mistaken","false","erroneous"],"ex":"The report contained erroneous data."},
+{"pos":"adj","uz":"yomon, axloqsiz","up":["unfair","unjust","immoral","unethical"],"ex":"Discrimination is morally unjust."},
+{"pos":"adj","uz":"nomuvofiq","up":["inappropriate","unsuitable","improper"],"ex":"His comments were inappropriate."}
+],
+"world": [
+{"pos":"noun","uz":"dunyo, olam","up":["globe","earth","planet"],"ex":"English is spoken across the globe."},
+{"pos":"noun","uz":"soha, olam","up":["field","sphere","realm","domain"],"ex":"She is famous in the realm of science."}
+],
+"bad": [
+{"pos":"adj","uz":"yomon, sifatsiz","up":["poor","inferior","unsatisfactory","dreadful","appalling"],"ex":"The conditions were appalling."},
+{"pos":"adj","uz":"zararli","up":["harmful","damaging","detrimental","destructive"],"ex":"Smoking is detrimental to health."},
+{"pos":"adj","uz":"jiddiy, og'ir","up":["serious","severe","grave","critical"],"ex":"The country faces a grave crisis."},
+{"pos":"adj","uz":"axloqsiz, yovuz","up":["wicked","evil","immoral","malicious"],"ex":"It was a malicious act."}
+],
+"listen": [
+{"pos":"verb","uz":"tinglamoq, quloq solmoq","up":["pay attention","heed","attend to","take notice of"],"ex":"Leaders should heed public opinion."}
+],
+"understand": [
+{"pos":"verb","uz":"tushunmoq","up":["grasp","comprehend","realize","perceive","appreciate"],"ex":"Few people comprehend the full scale of the problem."},
+{"pos":"verb","uz":"bilib olmoq, eshitmoq","up":["gather","learn","be informed"],"ex":"I gather you have been unwell."}
+],
+"hear": [
+{"pos":"verb","uz":"eshitmoq","up":["catch","perceive","detect","overhear"],"ex":"She overheard their conversation."},
+{"pos":"verb","uz":"xabar topmoq","up":["learn","discover","be informed","find out"],"ex":"We were informed of the decision."}
+],
+"remember": [
+{"pos":"verb","uz":"eslamoq","up":["recall","recollect","recognize","reminisce"],"ex":"I clearly recall our first meeting."},
+{"pos":"verb","uz":"yodda saqlamoq","up":["bear in mind","keep in mind","memorize","commemorate"],"ex":"Bear in mind that time is limited."}
+],
+"ask": [
+{"pos":"verb","uz":"so'ramoq (savol)","up":["inquire","enquire","question","query"],"ex":"She inquired about the cost."},
+{"pos":"verb","uz":"iltimos qilmoq","up":["request","appeal","beg","urge","plead"],"ex":"Officials urged residents to stay indoors."},
+{"pos":"verb","uz":"taklif qilmoq","up":["invite"],"ex":"They invited us to dinner."}
+],
+"same": [
+{"pos":"adj","uz":"bir xil, aynan o'sha","up":["identical","equivalent","alike","uniform"],"ex":"The two cases are virtually identical."}
+],
+"show": [
+{"pos":"verb","uz":"ko'rsatmoq, isbotlamoq","up":["demonstrate","prove","indicate","reveal","illustrate"],"ex":"The study demonstrates a clear trend."},
+{"pos":"verb","uz":"namoyish qilmoq","up":["display","exhibit","present","showcase"],"ex":"The gallery exhibits modern art."},
+{"pos":"verb","uz":"tushuntirmoq, o'rgatmoq","up":["explain","teach","guide"],"ex":"She guided us through the process."},
+{"pos":"noun","uz":"tomosha, ko'rgazma","up":["performance","exhibition","display","production"],"ex":"The exhibition attracted thousands."}
+],
+"kill": [
+{"pos":"verb","uz":"o'ldirmoq","up":["slay","murder","assassinate","execute"],"ex":"The president was assassinated in 1963."},
+{"pos":"verb","uz":"yo'q qilmoq","up":["destroy","eliminate","eradicate","wipe out"],"ex":"The vaccine helped eradicate the disease."}
+],
+"next": [
+{"pos":"adj","uz":"keyingi","up":["following","subsequent","succeeding","upcoming"],"ex":"Subsequent studies confirmed the result."},
+{"pos":"adj","uz":"qo'shni, yonidagi","up":["adjacent","neighbouring","nearest"],"ex":"They live in the adjacent building."}
+],
+"care": [
+{"pos":"noun","uz":"g'amxo'rlik","up":["attention","protection","supervision","concern"],"ex":"Children need constant supervision."},
+{"pos":"noun","uz":"ehtiyotkorlik","up":["caution","attention","prudence","diligence"],"ex":"Handle the samples with caution."},
+{"pos":"verb","uz":"qayg'urmoq, qiziqmoq","up":["be concerned","worry","mind"],"ex":"She is deeply concerned about the environment."}
+],
+"try": [
+{"pos":"verb","uz":"harakat qilmoq, urinmoq","up":["attempt","endeavour","strive","seek","make an effort"],"ex":"We endeavour to meet every deadline."},
+{"pos":"verb","uz":"sinab ko'rmoq","up":["test","sample","experiment with","try out"],"ex":"The school experimented with new methods."}
+],
+"woman": [
+{"pos":"noun","uz":"ayol","up":["lady","female"],"ex":"Female leaders are becoming more common."}
+],
+"dead": [
+{"pos":"adj","uz":"o'lik, vafot etgan","up":["deceased","late","lifeless"],"ex":"The deceased left no will."},
+{"pos":"adj","uz":"eskirgan, qo'llanilmaydigan","up":["extinct","obsolete","defunct"],"ex":"Many local dialects are now extinct."}
+],
+"mind": [
+{"pos":"noun","uz":"aql, ong","up":["intellect","intelligence","brain","consciousness"],"ex":"She has a brilliant intellect."},
+{"pos":"noun","uz":"fikr, nuqtai nazar","up":["opinion","view","outlook","attitude"],"ex":"His outlook on life is positive."},
+{"pos":"verb","uz":"qarshi bo'lmoq","up":["object to","dislike","resent"],"ex":"Many workers resent the new rules."},
+{"pos":"verb","uz":"e'tibor bermoq","up":["pay attention to","be careful of","heed"],"ex":"Heed the warning signs."}
+],
+"friend": [
+{"pos":"noun","uz":"do'st","up":["companion","ally","acquaintance","confidant"],"ex":"She became my closest confidant."}
+],
+"best": [
+{"pos":"adj","uz":"eng yaxshi","up":["finest","greatest","top","optimal","supreme"],"ex":"This is the optimal solution."}
+],
+"together": [
+{"pos":"adv","uz":"birga, hamkorlikda","up":["jointly","collectively","in collaboration","in partnership"],"ex":"The countries worked jointly on the project."},
+{"pos":"adv","uz":"bir vaqtda","up":["at the same time","simultaneously","concurrently"],"ex":"The events happened simultaneously."}
+],
+"job": [
+{"pos":"noun","uz":"ish, lavozim","up":["occupation","position","post","profession","career"],"ex":"She applied for a post in the ministry."},
+{"pos":"noun","uz":"vazifa","up":["task","duty","responsibility","assignment"],"ex":"It is our responsibility to protect nature."}
+],
+"family": [
+{"pos":"noun","uz":"oila","up":["household","relatives","kin","ancestry"],"ex":"Each household received support."}
+],
+"real": [
+{"pos":"adj","uz":"haqiqiy, real","up":["actual","genuine","true","authentic"],"ex":"This is a genuine opportunity."},
+{"pos":"adj","uz":"jiddiy, katta","up":["serious","significant","considerable"],"ex":"Pollution poses a serious threat."}
+],
+"without": [
+{"pos":"adv","uz":"…siz, …dan mahrum","up":["lacking","devoid of","free from","in the absence of"],"ex":"In the absence of evidence, we cannot decide."}
+],
+"room": [
+{"pos":"noun","uz":"joy, imkoniyat","up":["space","scope","capacity","opportunity"],"ex":"There is scope for improvement."}
+],
+"already": [
+{"pos":"adv","uz":"allaqachon","up":["previously","by now","by this time"],"ex":"As previously mentioned, costs are rising."}
+],
+"move": [
+{"pos":"verb","uz":"harakatlanmoq, siljimoq","up":["shift","advance","proceed","progress"],"ex":"The army advanced slowly."},
+{"pos":"verb","uz":"ko'chib o'tmoq","up":["relocate","migrate","transfer"],"ex":"Many families relocated to the capital."},
+{"pos":"verb","uz":"ta'sirlantirmoq","up":["touch","affect","inspire","stir"],"ex":"Her speech deeply affected the audience."},
+{"pos":"noun","uz":"qadam, harakat","up":["step","action","measure","initiative"],"ex":"The government took measures to reduce crime."}
+],
+"live": [
+{"pos":"verb","uz":"yashamoq (joyda)","up":["reside","dwell","inhabit","settle"],"ex":"Thousands inhabit the island."},
+{"pos":"verb","uz":"yashamoq, hayot kechirmoq","up":["exist","survive","subsist","thrive"],"ex":"Some plants thrive in dry soil."},
+{"pos":"adj","uz":"jonli, to'g'ridan-to'g'ri","up":["real-time","direct","in person"],"ex":"The event was broadcast in real time."}
+],
+"miss": [
+{"pos":"verb","uz":"sog'inmoq","up":["long for","yearn for","feel nostalgic for"],"ex":"She yearned for her home village."},
+{"pos":"verb","uz":"o'tkazib yubormoq","up":["fail to attend","overlook","skip","neglect"],"ex":"He overlooked an important detail."},
+{"pos":"verb","uz":"qo'ldan boy bermoq","up":["lose","let slip","forgo"],"ex":"Don't let this opportunity slip."}
+],
+"actually": [
+{"pos":"adv","uz":"aslida, haqiqatda","up":["in fact","really","indeed","in reality","genuinely"],"ex":"In reality, the problem is more complex."}
+],
+"once": [
+{"pos":"adv","uz":"bir vaqtlar","up":["formerly","previously","at one time","in the past"],"ex":"The town was formerly an industrial centre."}
+],
+"ready": [
+{"pos":"adj","uz":"tayyor","up":["prepared","set","equipped","organized"],"ex":"Schools are not equipped for this change."},
+{"pos":"adj","uz":"rozi, xohishli","up":["willing","eager","keen","inclined"],"ex":"She is always willing to help."}
+],
+"head": [
+{"pos":"noun","uz":"rahbar, boshliq","up":["leader","chief","director","principal"],"ex":"She was appointed principal of the school."},
+{"pos":"verb","uz":"boshqarmoq, rahbarlik qilmoq","up":["lead","direct","run","manage","oversee"],"ex":"He oversees a team of twenty."},
+{"pos":"verb","uz":"tomon yo'l olmoq","up":["go towards","make for","proceed to","set out for"],"ex":"They set out for the capital at dawn."}
+],
+"used": [
+{"pos":"adj","uz":"ishlatilgan","up":["second-hand","pre-owned","worn"],"ex":"He bought a second-hand laptop."},
+{"pos":"adj","uz":"o'rganib qolgan (used to)","up":["accustomed to","familiar with","adapted to"],"ex":"She is accustomed to hard work."}
+],
+"idea": [
+{"pos":"noun","uz":"g'oya, fikr","up":["concept","notion","thought","proposal","insight"],"ex":"The book offers valuable insights."},
+{"pos":"noun","uz":"reja, maqsad","up":["plan","intention","aim","purpose"],"ex":"Her intention was to help."},
+{"pos":"noun","uz":"tasavvur, tushuncha","up":["impression","understanding","perception","inkling"],"ex":"I had no inkling of the danger."}
+],
+"hold": [
+{"pos":"verb","uz":"ushlab turmoq","up":["grip","grasp","clutch","clasp"],"ex":"She clutched her bag tightly."},
+{"pos":"verb","uz":"o'tkazmoq (tadbir)","up":["organize","host","conduct","convene"],"ex":"The UN convened a meeting."},
+{"pos":"verb","uz":"sig'dirmoq","up":["contain","accommodate","have a capacity of"],"ex":"The hall accommodates 500 people."},
+{"pos":"verb","uz":"fikrda bo'lmoq","up":["believe","maintain","consider","hold the view"],"ex":"Some experts maintain that the risk is low."}
+],
+"happy": [
+{"pos":"adj","uz":"baxtli, xursand","up":["glad","cheerful","delighted","joyful","content","elated"],"ex":"She was elated by the news."},
+{"pos":"adj","uz":"rozi, mamnun","up":["satisfied","pleased","content","willing"],"ex":"We are satisfied with the outcome."}
+],
+"pretty": [
+{"pos":"adj","uz":"chiroyli, go'zal","up":["attractive","lovely","charming","beautiful","exquisite"],"ex":"The village is charming."},
+{"pos":"adv","uz":"ancha, juda","up":["fairly","quite","rather","considerably"],"ex":"The task was rather difficult."}
+],
+"bit": [
+{"pos":"noun","uz":"bo'lak, parcha","up":["piece","fragment","portion","particle"],"ex":"Only fragments of the vase survived."},
+{"pos":"noun","uz":"ozgina (a bit)","up":["slightly","somewhat","a little","marginally"],"ex":"Prices rose marginally."}
+],
+"yet": [
+{"pos":"adv","uz":"lekin, ammo (bog'lovchi)","up":["however","nevertheless","nonetheless","still"],"ex":"The plan was risky; nevertheless, it succeeded."},
+{"pos":"adv","uz":"hali, hozirgacha","up":["so far","as yet","up to now","thus far"],"ex":"Thus far, no solution has been found."}
+],
+"whole": [
+{"pos":"adj","uz":"butun, to'liq","up":["entire","complete","total","full"],"ex":"The entire class passed the exam."},
+{"pos":"adj","uz":"butun, shikastlanmagan","up":["intact","undamaged","unbroken"],"ex":"The ancient wall remains intact."}
+],
+"start": [
+{"pos":"verb","uz":"boshlamoq","up":["begin","commence","initiate","launch","embark on"],"ex":"She embarked on a new career."},
+{"pos":"verb","uz":"tashkil etmoq, asos solmoq","up":["establish","found","set up","create"],"ex":"He founded the company in 2005."},
+{"pos":"noun","uz":"boshlanish","up":["beginning","onset","outset","launch"],"ex":"From the outset, the plan seemed doomed."}
+],
+"use": [
+{"pos":"verb","uz":"ishlatmoq, foydalanmoq","up":["utilize","employ","apply","make use of","exploit"],"ex":"Researchers employed a new method."},
+{"pos":"verb","uz":"sarflamoq","up":["consume","spend","expend","exhaust"],"ex":"Cars consume large amounts of fuel."},
+{"pos":"noun","uz":"foyda, naf","up":["benefit","value","advantage","purpose"],"ex":"The tool is of great value to farmers."}
+],
+"guess": [
+{"pos":"verb","uz":"taxmin qilmoq","up":["estimate","predict","speculate","suppose","assume"],"ex":"Experts speculate that prices will rise."},
+{"pos":"noun","uz":"taxmin","up":["estimate","prediction","assumption","hypothesis","speculation"],"ex":"This is only a hypothesis."}
+],
+"matter": [
+{"pos":"noun","uz":"masala, ish","up":["issue","subject","topic","affair","concern"],"ex":"This is a matter of public concern."},
+{"pos":"verb","uz":"ahamiyatli bo'lmoq","up":["be important","count","be significant","make a difference"],"ex":"Every vote counts."},
+{"pos":"noun","uz":"modda","up":["substance","material"],"ex":"The substance is highly toxic."}
+],
+"meet": [
+{"pos":"verb","uz":"uchrashmoq, duch kelmoq","up":["encounter","come across","run into","get together"],"ex":"We encountered many difficulties."},
+{"pos":"verb","uz":"yig'ilmoq","up":["gather","assemble","convene"],"ex":"Delegates assembled in the hall."},
+{"pos":"verb","uz":"qondirmoq, javob bermoq","up":["satisfy","fulfil","comply with","conform to"],"ex":"The product fulfils all requirements."}
+],
+"bring": [
+{"pos":"verb","uz":"olib kelmoq","up":["carry","deliver","convey","fetch"],"ex":"The goods were delivered on time."},
+{"pos":"verb","uz":"keltirib chiqarmoq","up":["cause","produce","result in","bring about","lead to"],"ex":"The reforms brought about real change."}
+],
+"run": [
+{"pos":"verb","uz":"yugurmoq","up":["race","sprint","dash","rush"],"ex":"She dashed to catch the bus."},
+{"pos":"verb","uz":"boshqarmoq","up":["manage","operate","direct","administer","oversee"],"ex":"She manages a small business."},
+{"pos":"verb","uz":"ishlamoq (mashina)","up":["function","operate","work"],"ex":"The machine operates day and night."}
+],
+"hard": [
+{"pos":"adj","uz":"qiyin","up":["difficult","challenging","demanding","tough","arduous"],"ex":"It was an arduous journey."},
+{"pos":"adj","uz":"qattiq","up":["firm","solid","rigid","tough"],"ex":"The material is extremely rigid."},
+{"pos":"adj","uz":"mehnatkash","up":["diligent","hard-working","industrious"],"ex":"She is an industrious student."},
+{"pos":"adv","uz":"astoydil, qattiq","up":["diligently","intensively","vigorously","strenuously"],"ex":"He worked diligently on his project."}
+],
+"alone": [
+{"pos":"adj","uz":"yolg'iz","up":["solitary","isolated","on one's own","unaccompanied"],"ex":"Elderly people often feel isolated."},
+{"pos":"adj","uz":"yolg'iz (his-tuyg'u)","up":["lonely","isolated","lonesome"],"ex":"She felt lonely in the big city."}
+],
+"school": [
+{"pos":"noun","uz":"o'quv yurti","up":["institution","academy","college"],"ex":"She studied at a prestigious academy."}
+],
+"end": [
+{"pos":"noun","uz":"oxir, yakun","up":["conclusion","finish","close","termination"],"ex":"At the conclusion of the meeting, we voted."},
+{"pos":"noun","uz":"maqsad","up":["aim","goal","objective","purpose"],"ex":"The objective is to reduce poverty."},
+{"pos":"verb","uz":"tugatmoq, tugamoq","up":["finish","conclude","terminate","cease"],"ex":"The contract was terminated."}
+],
+"play": [
+{"pos":"verb","uz":"o'ynamoq (rol)","up":["perform","act","portray","fulfil"],"ex":"Parents fulfil a vital role."},
+{"pos":"verb","uz":"musobaqalashmoq","up":["compete","participate","take part"],"ex":"Twenty teams competed in the tournament."},
+{"pos":"noun","uz":"pyesa, spektakl","up":["drama","production","performance"],"ex":"The production received great reviews."}
+],
+"problem": [
+{"pos":"noun","uz":"muammo","up":["issue","difficulty","challenge","obstacle","dilemma"],"ex":"Climate change is a global challenge."},
+{"pos":"noun","uz":"masala (topshiriq)","up":["question","puzzle","task"],"ex":"She solved the puzzle quickly."}
+],
+"open": [
+{"pos":"adj","uz":"ochiq, samimiy","up":["honest","frank","candid","sincere","transparent"],"ex":"She gave a candid interview."},
+{"pos":"adj","uz":"ochiq, qabul qiluvchi","up":["receptive","accessible","willing","available"],"ex":"He is receptive to new ideas."},
+{"pos":"verb","uz":"ochmoq, boshlamoq","up":["start","launch","inaugurate","initiate"],"ex":"The president inaugurated the new bridge."}
+],
+"hope": [
+{"pos":"verb","uz":"umid qilmoq","up":["wish","expect","aspire","anticipate","long"],"ex":"She aspires to study abroad."},
+{"pos":"noun","uz":"umid","up":["aspiration","expectation","ambition","optimism"],"ex":"Young people have high aspirations."}
+],
+"face": [
+{"pos":"verb","uz":"duch kelmoq","up":["confront","encounter","tackle","deal with","cope with"],"ex":"We must confront this problem directly."},
+{"pos":"noun","uz":"yuz ifodasi","up":["expression","look","countenance"],"ex":"His expression revealed his surprise."}
+],
+"lost": [
+{"pos":"adj","uz":"yo'qolgan","up":["missing","mislaid","vanished"],"ex":"The missing documents were found."},
+{"pos":"adj","uz":"sarosimaga tushgan","up":["confused","bewildered","disoriented","baffled"],"ex":"New students often feel bewildered."}
+],
+"excuse": [
+{"pos":"noun","uz":"bahona, uzr","up":["reason","explanation","justification","pretext"],"ex":"There is no justification for violence."},
+{"pos":"verb","uz":"kechirmoq","up":["forgive","pardon","overlook","justify"],"ex":"Such behaviour cannot be justified."}
+],
+"turn": [
+{"pos":"verb","uz":"burilmoq, aylanmoq","up":["rotate","revolve","spin","twist"],"ex":"The Earth revolves around the Sun."},
+{"pos":"verb","uz":"aylanmoq, bo'lib qolmoq","up":["become","grow","transform into","develop into"],"ex":"The village developed into a city."},
+{"pos":"noun","uz":"navbat","up":["opportunity","chance","go"],"ex":"Each student had the opportunity to speak."}
+],
+"business": [
+{"pos":"noun","uz":"tijorat, biznes","up":["trade","commerce","industry","enterprise"],"ex":"The city is a centre of commerce."},
+{"pos":"noun","uz":"kompaniya","up":["company","firm","enterprise","corporation"],"ex":"She runs a small enterprise."},
+{"pos":"noun","uz":"ish, masala","up":["matter","affair","concern","issue"],"ex":"That is a private affair."}
+],
+"case": [
+{"pos":"noun","uz":"holat, misol","up":["instance","example","situation","circumstance","occurrence"],"ex":"In this instance, the rule does not apply."},
+{"pos":"noun","uz":"sud ishi","up":["lawsuit","trial","proceedings"],"ex":"The lawsuit lasted two years."},
+{"pos":"noun","uz":"dalil, asos","up":["argument","reasoning","grounds"],"ex":"She presented a strong argument."}
+],
+"true": [
+{"pos":"adj","uz":"to'g'ri, rost","up":["correct","accurate","factual","valid"],"ex":"The report is factually accurate."},
+{"pos":"adj","uz":"haqiqiy, chin","up":["real","genuine","authentic","actual"],"ex":"He showed genuine concern."},
+{"pos":"adj","uz":"sodiq","up":["loyal","faithful","devoted"],"ex":"She remained loyal to her friends."}
+],
+"die": [
+{"pos":"verb","uz":"o'lmoq, vafot etmoq","up":["pass away","perish","decease","lose one's life"],"ex":"Thousands perished in the earthquake."},
+{"pos":"verb","uz":"yo'qolib ketmoq","up":["disappear","fade","vanish","die out","become extinct"],"ex":"Many traditions are fading away."}
+],
+"heart": [
+{"pos":"noun","uz":"markaz, mohiyat","up":["centre","core","essence","crux","nucleus"],"ex":"This is the crux of the problem."},
+{"pos":"noun","uz":"mehr, his","up":["compassion","kindness","emotion","sympathy"],"ex":"She showed great compassion."},
+{"pos":"noun","uz":"jasorat","up":["courage","bravery","determination","spirit"],"ex":"They fought with great determination."}
+],
+"soon": [
+{"pos":"adv","uz":"tez orada","up":["shortly","before long","in the near future","presently"],"ex":"The results will be published shortly."}
+],
+"worry": [
+{"pos":"verb","uz":"tashvishlanmoq","up":["be concerned","be anxious","fret","be troubled"],"ex":"Parents are concerned about online safety."},
+{"pos":"noun","uz":"tashvish","up":["concern","anxiety","unease","apprehension"],"ex":"There is growing concern about pollution."}
+],
+"later": [
+{"pos":"adv","uz":"keyinroq","up":["afterwards","subsequently","eventually","thereafter"],"ex":"He was subsequently promoted."}
+],
+"watch": [
+{"pos":"verb","uz":"tomosha qilmoq, kuzatmoq","up":["observe","view","monitor","witness"],"ex":"Scientists monitor the volcano closely."},
+{"pos":"verb","uz":"ehtiyot bo'lmoq","up":["be careful","beware of","look out for"],"ex":"Beware of false information online."}
+],
+"hand": [
+{"pos":"noun","uz":"yordam","up":["help","assistance","support"],"ex":"Volunteers offered their assistance."},
+{"pos":"verb","uz":"uzatmoq, topshirmoq","up":["give","pass","deliver","submit"],"ex":"Please submit your essays by Friday."}
+],
+"probably": [
+{"pos":"adv","uz":"ehtimol","up":["likely","most likely","presumably","in all likelihood"],"ex":"In all likelihood, prices will rise."}
+],
+"beautiful": [
+{"pos":"adj","uz":"go'zal, chiroyli","up":["attractive","lovely","gorgeous","stunning","exquisite"],"ex":"The view from the mountain was stunning."},
+{"pos":"adj","uz":"ajoyib, zavqli","up":["magnificent","splendid","breathtaking","picturesque"],"ex":"We drove through picturesque villages."}
+],
+"sit": [
+{"pos":"verb","uz":"o'tirmoq","up":["be seated","take a seat","settle"],"ex":"Please be seated."},
+{"pos":"verb","uz":"joylashmoq","up":["be located","be situated","lie","rest"],"ex":"The town lies at the foot of the mountains."}
+],
+"eat": [
+{"pos":"verb","uz":"yemoq","up":["consume","dine","have a meal","devour"],"ex":"Americans consume huge amounts of sugar."}
+],
+"young": [
+{"pos":"adj","uz":"yosh","up":["youthful","juvenile","adolescent","teenage"],"ex":"Adolescent students need guidance."},
+{"pos":"adj","uz":"yangi, rivojlanayotgan","up":["new","developing","emerging","fledgling"],"ex":"It is an emerging industry."}
+],
+"second": [
+{"pos":"adj","uz":"ikkinchi darajali","up":["secondary","subordinate","lesser","minor"],"ex":"Profit is of secondary importance."},
+{"pos":"adj","uz":"qo'shimcha, yana bir","up":["additional","another","alternative","further"],"ex":"We need an alternative plan."},
+{"pos":"noun","uz":"lahza","up":["moment","instant"],"ex":"In an instant, everything changed."}
+],
+"person": [
+{"pos":"noun","uz":"shaxs, odam","up":["individual","human being","character","figure"],"ex":"She is a key figure in the movement."}
+],
+"part": [
+{"pos":"noun","uz":"qism, bo'lak","up":["section","portion","segment","component","element"],"ex":"Trust is a key component of friendship."},
+{"pos":"noun","uz":"rol, ishtirok","up":["role","function","contribution","involvement"],"ex":"Media plays a crucial role in society."}
+],
+"late": [
+{"pos":"adj","uz":"kechikkan","up":["delayed","overdue","behind schedule","tardy"],"ex":"The project is behind schedule."},
+{"pos":"adj","uz":"marhum","up":["deceased","departed"],"ex":"The book is dedicated to her deceased father."}
+],
+"stuff": [
+{"pos":"noun","uz":"narsalar, buyumlar","up":["things","belongings","possessions","items","equipment"],"ex":"They packed their belongings."},
+{"pos":"noun","uz":"material, modda","up":["material","substance","matter"],"ex":"This material is waterproof."}
+],
+"exactly": [
+{"pos":"adv","uz":"aniq, aynan","up":["precisely","accurately","specifically","strictly"],"ex":"That is precisely the point."},
+{"pos":"adv","uz":"to'la (rozilik)","up":["absolutely","indeed","quite so"],"ex":"Indeed, that is true."}
+],
+"death": [
+{"pos":"noun","uz":"o'lim","up":["passing","loss of life","demise","fatality"],"ex":"The accident caused several fatalities."},
+{"pos":"noun","uz":"tugashi, inqirozi","up":["end","collapse","downfall","demise"],"ex":"The internet led to the demise of many newspapers."}
+],
+"minute": [
+{"pos":"noun","uz":"lahza, daqiqa","up":["moment","instant","second"],"ex":"Wait a moment, please."},
+{"pos":"adj","uz":"juda kichik, mayda","up":["tiny","microscopic","minuscule"],"ex":"The difference was minuscule."}
+],
+"pay": [
+{"pos":"verb","uz":"to'lamoq","up":["settle","cover","reimburse","compensate"],"ex":"The company will reimburse your expenses."},
+{"pos":"noun","uz":"maosh","up":["salary","wage","income","earnings"],"ex":"Teachers' salaries are too low."}
+],
+"crazy": [
+{"pos":"adj","uz":"aqlsiz, bema'ni","up":["foolish","absurd","irrational","ridiculous","ludicrous"],"ex":"The idea seemed absurd at first."},
+{"pos":"adj","uz":"qattiq ishtiyoqmand (crazy about)","up":["passionate","enthusiastic","obsessed","fanatical"],"ex":"She is passionate about chess."}
+],
+"forget": [
+{"pos":"verb","uz":"unutmoq","up":["fail to remember","lose track of","overlook","neglect"],"ex":"Do not neglect your health."}
+],
+"kid": [
+{"pos":"noun","uz":"bola","up":["child","youngster","minor","juvenile"],"ex":"Youngsters spend hours online."}
+],
+"change": [
+{"pos":"verb","uz":"o'zgartirmoq","up":["alter","modify","adjust","transform","revise"],"ex":"The internet transformed communication."},
+{"pos":"verb","uz":"almashtirmoq","up":["replace","exchange","switch","substitute"],"ex":"You can substitute butter with oil."},
+{"pos":"noun","uz":"o'zgarish","up":["alteration","shift","transformation","reform","transition"],"ex":"There has been a shift in public opinion."}
+],
+"happen": [
+{"pos":"verb","uz":"sodir bo'lmoq","up":["occur","take place","arise","come about","ensue"],"ex":"The accident occurred at night."}
+],
+"drink": [
+{"pos":"verb","uz":"ichmoq","up":["consume","sip","swallow"],"ex":"She sipped her tea slowly."}
+],
+"far": [
+{"pos":"adv","uz":"uzoq","up":["a long way","remote","distant"],"ex":"They live in a remote village."},
+{"pos":"adv","uz":"ancha, ko'p (far better)","up":["much","considerably","significantly","substantially"],"ex":"This method is considerably more effective."}
+],
+"shut": [
+{"pos":"verb","uz":"yopmoq","up":["close","seal","lock"],"ex":"The building was sealed off."},
+{"pos":"verb","uz":"to'xtatmoq (shut down)","up":["close down","cease operating","suspend"],"ex":"The factory suspended production."}
+],
+"hit": [
+{"pos":"verb","uz":"urmoq","up":["strike","beat","punch","collide with"],"ex":"The car collided with a truck."},
+{"pos":"verb","uz":"zarar yetkazmoq","up":["affect","damage","devastate","harm"],"ex":"The storm devastated the coast."},
+{"pos":"noun","uz":"muvaffaqiyat (hit)","up":["success","triumph","sensation"],"ex":"The film was a huge success."}
+],
+"easy": [
+{"pos":"adj","uz":"oson","up":["simple","effortless","straightforward","uncomplicated"],"ex":"The instructions are straightforward."},
+{"pos":"adj","uz":"xotirjam","up":["relaxed","comfortable","calm","carefree"],"ex":"He had a carefree childhood."}
+],
+"check": [
+{"pos":"verb","uz":"tekshirmoq","up":["examine","inspect","verify","review","confirm"],"ex":"Always verify your sources."},
+{"pos":"verb","uz":"to'xtatmoq, cheklamoq","up":["control","curb","limit","restrain"],"ex":"We must curb pollution."},
+{"pos":"noun","uz":"tekshiruv","up":["inspection","examination","test","review"],"ex":"The car failed its inspection."}
+],
+"deal": [
+{"pos":"noun","uz":"kelishuv, bitim","up":["agreement","arrangement","contract","pact"],"ex":"The two countries signed a trade agreement."},
+{"pos":"verb","uz":"hal qilmoq (deal with)","up":["handle","manage","address","tackle","cope with"],"ex":"The government must tackle unemployment."},
+{"pos":"verb","uz":"bag'ishlangan bo'lmoq (deal with)","up":["concern","cover","discuss","address"],"ex":"The book addresses social issues."}
+],
+"different": [
+{"pos":"adj","uz":"boshqacha, farqli","up":["distinct","dissimilar","contrasting","divergent"],"ex":"The two cultures are quite distinct."},
+{"pos":"adj","uz":"turli xil","up":["various","diverse","varied","assorted"],"ex":"Students come from diverse backgrounds."},
+{"pos":"adj","uz":"g'ayrioddiy","up":["unusual","original","unique","unconventional"],"ex":"She took an unconventional approach."}
+],
+"point": [
+{"pos":"noun","uz":"fikr, nuqta","up":["argument","idea","issue","opinion","remark"],"ex":"She raised several valid arguments."},
+{"pos":"noun","uz":"maqsad, mazmun","up":["purpose","aim","meaning","significance"],"ex":"What is the purpose of this exercise?"},
+{"pos":"noun","uz":"payt, bosqich","up":["moment","stage","juncture"],"ex":"At this juncture, we must decide."},
+{"pos":"verb","uz":"ko'rsatmoq (point out)","up":["indicate","highlight","emphasize","note"],"ex":"The report highlights several risks."}
+],
+"somebody": [
+{"pos":"noun","uz":"muhim odam","up":["celebrity","figure","personality","VIP"],"ex":"She became a well-known personality."}
+],
+"body": [
+{"pos":"noun","uz":"tashkilot","up":["organization","institution","authority","agency"],"ex":"An independent agency will investigate."},
+{"pos":"noun","uz":"jasad","up":["corpse","remains"],"ex":"The remains were found in a cave."},
+{"pos":"noun","uz":"to'plam, ko'p miqdor","up":["collection","mass","amount","quantity"],"ex":"A large amount of evidence supports this."}
+],
+"afraid": [
+{"pos":"adj","uz":"qo'rqqan","up":["scared","frightened","fearful","terrified","apprehensive"],"ex":"She was apprehensive about the exam."},
+{"pos":"adj","uz":"xavotirda","up":["worried","anxious","concerned","nervous"],"ex":"Many parents are anxious about the future."}
+],
+"sleep": [
+{"pos":"verb","uz":"uxlamoq","up":["rest","doze","slumber","nap"],"ex":"He dozed off during the lecture."}
+],
+"chance": [
+{"pos":"noun","uz":"imkoniyat","up":["opportunity","possibility","prospect","opening"],"ex":"The job offers excellent prospects."},
+{"pos":"noun","uz":"ehtimol","up":["likelihood","probability","odds","possibility"],"ex":"The likelihood of success is low."},
+{"pos":"noun","uz":"tasodif","up":["coincidence","accident","luck","fortune"],"ex":"It was pure coincidence."}
+],
+"dear": [
+{"pos":"adj","uz":"aziz, qadrdon","up":["beloved","cherished","precious","treasured"],"ex":"These are my most treasured memories."},
+{"pos":"adj","uz":"qimmat","up":["expensive","costly","pricey","overpriced"],"ex":"Housing has become too costly."}
+],
+"quite": [
+{"pos":"adv","uz":"ancha, juda","up":["fairly","rather","considerably","relatively"],"ex":"The results were relatively good."},
+{"pos":"adv","uz":"butunlay","up":["completely","entirely","totally","absolutely"],"ex":"I entirely agree with you."}
+],
+"anyway": [
+{"pos":"adv","uz":"baribir, har holda","up":["nevertheless","nonetheless","regardless","in any case","anyhow"],"ex":"The risk was high; nonetheless, they continued."}
+],
+"close": [
+{"pos":"verb","uz":"yopmoq","up":["shut","seal","lock"],"ex":"The border was sealed."},
+{"pos":"verb","uz":"tugatmoq, yopmoq","up":["end","conclude","terminate","shut down"],"ex":"She concluded her speech with a quote."},
+{"pos":"adj","uz":"yaqin (masofa)","up":["near","nearby","neighbouring","adjacent"],"ex":"The school is adjacent to the park."},
+{"pos":"adj","uz":"yaqin (munosabat)","up":["intimate","devoted","inseparable","dear"],"ex":"The two sisters are inseparable."}
+],
+"party": [
+{"pos":"noun","uz":"bazm, kecha","up":["celebration","gathering","reception","festivity"],"ex":"A reception was held for the guests."},
+{"pos":"noun","uz":"tomon (bitimda)","up":["side","participant","group"],"ex":"All participants signed the agreement."}
+],
+"fun": [
+{"pos":"noun","uz":"qiziqarli mashg'ulot","up":["enjoyment","pleasure","amusement","entertainment"],"ex":"Reading brings me great pleasure."},
+{"pos":"adj","uz":"qiziqarli","up":["enjoyable","entertaining","amusing","pleasurable"],"ex":"The trip was highly entertaining."}
+],
+"word": [
+{"pos":"noun","uz":"so'z, atama","up":["term","expression","phrase","vocabulary"],"ex":"This term is widely used in science."},
+{"pos":"noun","uz":"va'da","up":["promise","pledge","assurance","guarantee"],"ex":"He gave his assurance that it would be done."},
+{"pos":"noun","uz":"xabar","up":["news","information","message"],"ex":"We received information about the delay."}
+],
+"important": [
+{"pos":"adj","uz":"muhim","up":["significant","crucial","essential","vital","paramount"],"ex":"Education is of paramount importance."},
+{"pos":"adj","uz":"nufuzli, taniqli","up":["influential","prominent","powerful","eminent"],"ex":"She is an influential politician."}
+],
+"set": [
+{"pos":"verb","uz":"qo'ymoq, o'rnatmoq","up":["place","position","install","arrange"],"ex":"Cameras were installed in every room."},
+{"pos":"verb","uz":"belgilamoq","up":["establish","fix","determine","specify"],"ex":"The government established new standards."},
+{"pos":"noun","uz":"to'plam","up":["collection","series","group","kit"],"ex":"A series of tests was conducted."}
+],
+"story": [
+{"pos":"noun","uz":"hikoya","up":["tale","narrative","account","anecdote"],"ex":"She gave a moving account of her journey."},
+{"pos":"noun","uz":"maqola, xabar","up":["report","article","news item","feature"],"ex":"The newspaper ran a feature on youth."}
+],
+"number": [
+{"pos":"noun","uz":"son, miqdor","up":["amount","quantity","figure","total"],"ex":"Official figures show a rise in unemployment."},
+{"pos":"noun","uz":"bir qancha (a number of)","up":["several","various","numerous","a range of"],"ex":"There are numerous reasons for this."}
+],
+"least": [
+{"pos":"adj","uz":"eng kam","up":["minimum","smallest","slightest","minimal"],"ex":"The changes had minimal impact."}
+],
+"hurt": [
+{"pos":"verb","uz":"jarohatlamoq, og'ritmoq","up":["injure","wound","harm","damage"],"ex":"Two people were injured in the accident."},
+{"pos":"verb","uz":"xafa qilmoq","up":["upset","offend","distress","wound"],"ex":"His comments deeply offended her."},
+{"pos":"adj","uz":"xafa bo'lgan","up":["upset","offended","distressed","wounded"],"ex":"She felt deeply wounded by his words."}
+],
+"wish": [
+{"pos":"verb","uz":"istamoq","up":["want","desire","long","yearn"],"ex":"Many people yearn for a simpler life."},
+{"pos":"noun","uz":"orzu, istak","up":["desire","hope","aspiration","longing"],"ex":"She has a strong desire to succeed."}
+],
+"moment": [
+{"pos":"noun","uz":"lahza","up":["instant","second","point in time"],"ex":"At that instant, the lights went out."},
+{"pos":"noun","uz":"ahamiyat","up":["importance","significance","consequence"],"ex":"This is a decision of great consequence."}
+],
+"fight": [
+{"pos":"verb","uz":"jang qilmoq, urishmoq","up":["battle","combat","clash","struggle"],"ex":"Protesters clashed with police."},
+{"pos":"verb","uz":"kurashmoq (…ga qarshi)","up":["combat","oppose","resist","tackle","campaign against"],"ex":"New laws aim to combat corruption."},
+{"pos":"noun","uz":"janjal, tortishuv","up":["argument","quarrel","dispute","conflict"],"ex":"The dispute was settled in court."},
+{"pos":"noun","uz":"kurash","up":["struggle","battle","campaign"],"ex":"The struggle for equality continues."}
+],
+"rest": [
+{"pos":"noun","uz":"dam olish","up":["relaxation","break","leisure","respite"],"ex":"The rain gave a brief respite from the heat."},
+{"pos":"noun","uz":"qolgan qism","up":["remainder","balance","others","remnant"],"ex":"The remainder of the money was saved."},
+{"pos":"verb","uz":"dam olmoq","up":["relax","unwind","recuperate","recover"],"ex":"He needs time to recuperate."}
+],
+"married": [
+{"pos":"adj","uz":"turmush qurgan","up":["wed","wedded","united"],"ex":"They were wed in June."}
+],
+"fire": [
+{"pos":"noun","uz":"yong'in","up":["blaze","flames","inferno"],"ex":"Firefighters fought the blaze for hours."},
+{"pos":"noun","uz":"ishtiyoq, g'ayrat","up":["passion","enthusiasm","fervour","zeal"],"ex":"She spoke with great passion."}
+],
+"game": [
+{"pos":"noun","uz":"o'yin, musobaqa","up":["match","contest","competition","tournament"],"ex":"The final match was intense."}
+],
+"side": [
+{"pos":"noun","uz":"tomon, jihat","up":["aspect","facet","dimension","perspective"],"ex":"Consider every aspect of the issue."},
+{"pos":"noun","uz":"guruh, tomon (bahsda)","up":["party","team","faction","camp"],"ex":"Both parties agreed to talk."},
+{"pos":"noun","uz":"chet, yon","up":["edge","border","margin","flank"],"ex":"Trees lined the edge of the road."}
+],
+"stand": [
+{"pos":"verb","uz":"chidamoq, toqat qilmoq","up":["bear","tolerate","endure","put up with"],"ex":"I cannot tolerate rudeness."},
+{"pos":"verb","uz":"turmoq, joylashmoq","up":["be located","be situated","rise"],"ex":"The castle is situated on a hill."},
+{"pos":"noun","uz":"pozitsiya, nuqtai nazar","up":["position","stance","attitude","viewpoint"],"ex":"The government took a firm stance."}
+],
+"read": [
+{"pos":"verb","uz":"o'qimoq (diqqat bilan)","up":["study","examine","scan","peruse"],"ex":"She perused the contract carefully."},
+{"pos":"verb","uz":"tushunmoq, talqin qilmoq","up":["interpret","understand","decipher"],"ex":"It is hard to interpret his behaviour."}
+],
+"cut": [
+{"pos":"verb","uz":"kesmoq","up":["slice","chop","trim","carve"],"ex":"He carved the wood into a figure."},
+{"pos":"verb","uz":"qisqartirmoq, kamaytirmoq","up":["reduce","decrease","lower","slash","cut back"],"ex":"The company slashed prices."},
+{"pos":"noun","uz":"qisqartirish","up":["reduction","decrease","cutback"],"ex":"Budget cutbacks affected schools."}
+],
+"speak": [
+{"pos":"verb","uz":"gapirmoq","up":["talk","communicate","converse","articulate","express"],"ex":"She articulated her ideas clearly."},
+{"pos":"verb","uz":"nutq so'zlamoq","up":["address","lecture","deliver a speech"],"ex":"The president addressed the nation."}
+],
+"behind": [
+{"pos":"adv","uz":"orqada qolgan","up":["behind schedule","lagging","late","in arrears"],"ex":"Some regions are lagging behind."}
+],
+"almost": [
+{"pos":"adv","uz":"deyarli","up":["nearly","virtually","practically","approximately"],"ex":"The town was virtually destroyed."}
+],
+"truth": [
+{"pos":"noun","uz":"haqiqat","up":["fact","reality","accuracy","veracity"],"ex":"Experts questioned the veracity of the report."},
+{"pos":"noun","uz":"rostgo'ylik","up":["honesty","sincerity","integrity","candour"],"ex":"I admire her integrity."}
+],
+"blood": [
+{"pos":"noun","uz":"nasl, kelib chiqish","up":["ancestry","descent","lineage","heritage"],"ex":"She is of Uzbek descent."}
+],
+"able": [
+{"pos":"adj","uz":"qodir, qila oladigan","up":["capable","competent","qualified","proficient"],"ex":"She is capable of great things."},
+{"pos":"adj","uz":"iqtidorli","up":["talented","skilled","gifted","accomplished"],"ex":"He is a gifted musician."}
+],
+"lady": [
+{"pos":"noun","uz":"xonim, ayol","up":["woman","madam"],"ex":"Excuse me, madam."}
+],
+"shot": [
+{"pos":"noun","uz":"urinish","up":["attempt","try","effort","go"],"ex":"It was her first attempt at writing a novel."},
+{"pos":"noun","uz":"surat, kadr","up":["photograph","picture","image","snapshot"],"ex":"The snapshot captured the moment."}
+],
+"reason": [
+{"pos":"noun","uz":"sabab","up":["cause","motive","grounds","rationale","justification"],"ex":"What was the rationale behind the decision?"},
+{"pos":"noun","uz":"aql, mantiq","up":["logic","sense","rationality","judgement"],"ex":"Her argument is based on logic."},
+{"pos":"verb","uz":"mulohaza qilmoq","up":["deduce","conclude","infer","argue"],"ex":"From this, we can infer that prices will rise."}
+],
+"trouble": [
+{"pos":"noun","uz":"muammo, qiyinchilik","up":["difficulty","problem","hardship","complication"],"ex":"Many families face financial hardship."},
+{"pos":"noun","uz":"tartibsizlik","up":["unrest","disorder","disturbance","conflict"],"ex":"There was civil unrest in the capital."},
+{"pos":"verb","uz":"bezovta qilmoq","up":["bother","worry","disturb","distress"],"ex":"The news deeply distressed her."}
+],
+"break": [
+{"pos":"verb","uz":"sindirmoq","up":["smash","shatter","crack","fracture"],"ex":"The glass shattered into pieces."},
+{"pos":"verb","uz":"buzmoq (qoida)","up":["violate","breach","disobey","infringe"],"ex":"The company violated safety rules."},
+{"pos":"noun","uz":"tanaffus","up":["pause","rest","interval","respite"],"ex":"There is a short interval between acts."}
+],
+"war": [
+{"pos":"noun","uz":"urush","up":["conflict","warfare","hostilities","combat"],"ex":"The region has suffered years of conflict."},
+{"pos":"noun","uz":"kurash (…ga qarshi)","up":["campaign","struggle","battle","fight"],"ex":"The campaign against poverty continues."}
+],
+"city": [
+{"pos":"noun","uz":"shahar, katta shahar","up":["metropolis","urban area","municipality"],"ex":"Tokyo is a vast metropolis."}
+],
+"walk": [
+{"pos":"verb","uz":"yurmoq, piyoda yurmoq","up":["stroll","wander","march","stride","hike"],"ex":"They strolled along the river."}
+],
+"town": [
+{"pos":"noun","uz":"shaharcha","up":["municipality","community","settlement"],"ex":"The settlement grew into a town."}
+],
+"trust": [
+{"pos":"verb","uz":"ishonmoq","up":["rely on","depend on","have faith in","have confidence in"],"ex":"People rely on the media for information."},
+{"pos":"noun","uz":"ishonch","up":["confidence","faith","reliance","credibility"],"ex":"The scandal damaged public confidence."}
+],
+"question": [
+{"pos":"noun","uz":"savol","up":["query","inquiry","enquiry"],"ex":"Send your queries by email."},
+{"pos":"noun","uz":"masala","up":["issue","matter","topic","problem"],"ex":"This is a matter of public interest."},
+{"pos":"noun","uz":"shubha","up":["doubt","uncertainty","dispute","controversy"],"ex":"There is no doubt about her talent."}
+],
+"welcome": [
+{"pos":"adj","uz":"yoqimli, kutilgan","up":["pleasant","pleasing","appreciated","gratifying"],"ex":"The rain was a pleasant relief."},
+{"pos":"verb","uz":"kutib olmoq, olqishlamoq","up":["greet","receive","embrace","applaud"],"ex":"Experts embraced the new policy."}
+],
+"high": [
+{"pos":"adj","uz":"baland","up":["tall","lofty","towering","elevated"],"ex":"Towering mountains surrounded the valley."},
+{"pos":"adj","uz":"yuqori (daraja, miqdor)","up":["great","considerable","elevated","excessive"],"ex":"Excessive prices hurt consumers."},
+{"pos":"adj","uz":"oliy, yuqori lavozimli","up":["senior","superior","leading","top"],"ex":"She holds a senior position."}
+],
+"couple": [
+{"pos":"noun","uz":"bir nechta (a couple of)","up":["a few","several","a handful of"],"ex":"Only a handful of students passed."},
+{"pos":"noun","uz":"juftlik","up":["pair","partners","duo"],"ex":"The duo performed beautifully."}
+],
+"half": [
+{"pos":"adv","uz":"qisman","up":["partly","partially","incompletely"],"ex":"The building was partially destroyed."}
+],
+"cool": [
+{"pos":"adj","uz":"salqin","up":["chilly","cold","refreshing","crisp"],"ex":"It was a crisp autumn morning."},
+{"pos":"adj","uz":"xotirjam","up":["calm","composed","relaxed","unflappable"],"ex":"She remained composed under pressure."},
+{"pos":"adj","uz":"sovuq (munosabat)","up":["unfriendly","distant","indifferent","aloof"],"ex":"He was rather aloof at the party."},
+{"pos":"adj","uz":"zo'r, ajoyib","up":["impressive","excellent","fantastic","stylish"],"ex":"Her presentation was very impressive."}
+],
+"free": [
+{"pos":"adj","uz":"bepul","up":["free of charge","complimentary","at no cost"],"ex":"Breakfast is complimentary."},
+{"pos":"adj","uz":"erkin, ozod","up":["independent","liberated","unrestricted","autonomous"],"ex":"The region became autonomous."},
+{"pos":"adj","uz":"bo'sh (vaqt, joy)","up":["available","vacant","unoccupied","idle"],"ex":"There are no vacant seats."}
+],
+"power": [
+{"pos":"noun","uz":"hokimiyat, kuch","up":["authority","control","influence","dominance"],"ex":"The president has considerable authority."},
+{"pos":"noun","uz":"kuch, quvvat","up":["strength","force","energy","might"],"ex":"The storm hit with great force."},
+{"pos":"noun","uz":"qobiliyat","up":["ability","capacity","capability","competence"],"ex":"Humans have the capacity to learn languages."}
+],
+"buy": [
+{"pos":"verb","uz":"sotib olmoq","up":["purchase","acquire","obtain","invest in"],"ex":"The company acquired a rival firm."}
+],
+"front": [
+{"pos":"noun","uz":"old qism","up":["face","facade","forefront","exterior"],"ex":"She is at the forefront of research."}
+],
+"team": [
+{"pos":"noun","uz":"jamoa","up":["group","squad","crew","unit"],"ex":"A rescue unit arrived quickly."}
+],
+"answer": [
+{"pos":"noun","uz":"javob","up":["reply","response","reaction"],"ex":"Her response was immediate."},
+{"pos":"noun","uz":"yechim","up":["solution","remedy","explanation","resolution"],"ex":"There is no easy solution."},
+{"pos":"verb","uz":"javob bermoq","up":["reply","respond","react","retort"],"ex":"She responded politely."}
+],
+"line": [
+{"pos":"noun","uz":"qator, navbat","up":["row","queue","column","series"],"ex":"A long queue formed outside."},
+{"pos":"noun","uz":"yo'nalish, siyosat","up":["approach","policy","position","course"],"ex":"The government adopted a tougher approach."}
+],
+"send": [
+{"pos":"verb","uz":"jo'natmoq","up":["dispatch","forward","transmit","deliver"],"ex":"The order was dispatched today."}
+],
+"news": [
+{"pos":"noun","uz":"yangilik, xabar","up":["information","report","announcement","update"],"ex":"The announcement surprised everyone."}
+],
+"stupid": [
+{"pos":"adj","uz":"ahmoqona, aqlsiz","up":["foolish","silly","unwise","senseless","absurd"],"ex":"It was an unwise decision."}
+],
+"hurry": [
+{"pos":"verb","uz":"shoshilmoq","up":["rush","hasten","dash","speed"],"ex":"She hastened to explain."},
+{"pos":"noun","uz":"shoshilish","up":["rush","haste","urgency"],"ex":"In her haste, she forgot her keys."}
+],
+"full": [
+{"pos":"adj","uz":"to'la, liq","up":["filled","packed","crowded","overflowing"],"ex":"The hall was packed with students."},
+{"pos":"adj","uz":"to'liq, mukammal","up":["complete","entire","comprehensive","thorough"],"ex":"She gave a comprehensive answer."}
+],
+"save": [
+{"pos":"verb","uz":"qutqarmoq","up":["rescue","protect","preserve","salvage"],"ex":"Firefighters rescued three children."},
+{"pos":"verb","uz":"tejamoq, yig'moq","up":["conserve","economize","set aside","put aside"],"ex":"We must conserve water."},
+{"pos":"verb","uz":"saqlamoq (xotira, fayl)","up":["keep","store","retain","preserve"],"ex":"The data is stored securely."}
+],
+"sometimes": [
+{"pos":"adv","uz":"ba'zan","up":["occasionally","at times","from time to time","periodically"],"ex":"Occasionally, the system fails."}
+],
+"become": [
+{"pos":"verb","uz":"bo'lmoq, aylanmoq","up":["turn into","grow","develop into","evolve into"],"ex":"The hobby evolved into a business."}
+],
+"hate": [
+{"pos":"verb","uz":"nafratlanmoq","up":["dislike","detest","loathe","despise","abhor"],"ex":"She detests dishonesty."},
+{"pos":"noun","uz":"nafrat","up":["hatred","hostility","loathing","contempt"],"ex":"He looked at them with contempt."}
+],
+"outside": [
+{"pos":"adv","uz":"tashqarida","up":["outdoors","in the open air","externally"],"ex":"Children should play outdoors more."}
+],
+"light": [
+{"pos":"noun","uz":"yorug'lik","up":["brightness","illumination","glow","radiance"],"ex":"The candle gave a soft glow."},
+{"pos":"adj","uz":"yengil","up":["lightweight","weightless","portable"],"ex":"The laptop is extremely lightweight."},
+{"pos":"adj","uz":"yengil, ahamiyatsiz","up":["mild","gentle","minor","slight"],"ex":"There was a gentle breeze."}
+],
+"country": [
+{"pos":"noun","uz":"mamlakat","up":["nation","state","land","homeland"],"ex":"The nation celebrated its independence."},
+{"pos":"noun","uz":"qishloq joylari","up":["countryside","rural area","provinces"],"ex":"Life in rural areas is quieter."}
+],
+"clear": [
+{"pos":"adj","uz":"aniq, tushunarli","up":["obvious","evident","apparent","plain","explicit"],"ex":"It is evident that the policy failed."},
+{"pos":"adj","uz":"tiniq","up":["transparent","clean","pure","crystal-clear"],"ex":"The water was crystal-clear."},
+{"pos":"verb","uz":"tozalamoq, bo'shatmoq","up":["empty","remove","tidy","clean"],"ex":"Workers removed the debris."}
+],
+"order": [
+{"pos":"noun","uz":"buyruq","up":["command","instruction","directive","decree"],"ex":"The government issued a new directive."},
+{"pos":"noun","uz":"tartib","up":["sequence","arrangement","organization","structure"],"ex":"List the events in sequence."},
+{"pos":"noun","uz":"tinchlik, intizom","up":["discipline","peace","stability","control"],"ex":"Police restored stability to the city."},
+{"pos":"verb","uz":"buyurmoq","up":["command","instruct","direct","require"],"ex":"The judge instructed the jury to leave."}
+],
+"fact": [
+{"pos":"noun","uz":"fakt, dalil","up":["reality","truth","evidence","detail","data"],"ex":"The evidence clearly supports the theory."}
+],
+"hot": [
+{"pos":"adj","uz":"issiq, jazirama","up":["warm","heated","scorching","boiling","sweltering"],"ex":"It was a scorching summer day."},
+{"pos":"adj","uz":"achchiq (taom)","up":["spicy","peppery","fiery"],"ex":"The dish was very spicy."},
+{"pos":"adj","uz":"dolzarb, qizg'in","up":["controversial","heated","topical","popular"],"ex":"Immigration is a controversial topic."}
+]
+}

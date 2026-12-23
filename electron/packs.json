@@ -1,0 +1,15 @@
+{
+  "base": "https://github.com/KozimovMamirjon/noor/releases/download/ilovalar",
+  "apps": {
+    "quti": {
+      "file": "quti-5d38c830b2.zip",
+      "size": 65557894,
+      "sha256": "5d38c830b2a4aac5c8d7bcd78212747c56d4598f99fbf266ffbfe0e17b53010a"
+    },
+    "ooqi": {
+      "file": "ooqi-dee410e132.zip",
+      "size": 51239827,
+      "sha256": "dee410e1321549b8165bb4aa17766c4413bf9aaf8b14900fd1166cbe08c368bc"
+    }
+  }
+}

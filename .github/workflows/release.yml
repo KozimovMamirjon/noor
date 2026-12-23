@@ -1,0 +1,44 @@
+# Versiya tegi (masalan v0.1.0) qo'yilganda Windows o'rnatuvchisini yig'ib, Releases'ga qo'yadi.
+# Ilova paketlari (npm run packs) alohida, "ilovalar" nomli relizda turadi; bu yerda faqat sinash uchun olinadi.
+name: Reliz
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch: # qo'lda: faqat yig'ib sinaydi, reliz chiqarmaydi
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run dist:win
+      - name: Ilova paketlarini olish
+        run: gh release download ilovalar --repo "${{ github.repository }}" --pattern "*.zip" --dir release/packs
+        env: { GH_TOKEN: "${{ github.token }}" }
+      - run: node scripts/apps-check.cjs
+      - name: Yig'ilgan ilovani ishga tushirib sinash
+        run: node scripts/run-packed-smoke.cjs release/win-unpacked/noor.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: noor-windows
+          path: release/noor-Windows.exe
+          if-no-files-found: error
+
+  release:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: files, merge-multiple: true }
+      - run: gh release create "$TAG" files/* --repo "${{ github.repository }}" --title "noor $TAG" --generate-notes --latest
+        env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ github.ref_name }}" }

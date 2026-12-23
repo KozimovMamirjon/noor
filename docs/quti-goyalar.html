@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>quti uchun 10 ta yangi g'oya</title>
+<meta name="claude:search" content="quti ilhom kutubxonasi ilovasi uchun taklif qilingan 10 ta noodatiy funksiya: jadval va har biri uchun jonli kichik namoyish. Qorong'i interfeys, ko'k urg'u, animatsiyali maketlar. Funksiyalar ro'yxati, mahsulot yo'l xaritasi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f3f6,#0b0b0e);--card:light-dark(#ffffff,#141418);--card2:light-dark(#eceef3,#1c1c22);--ink:light-dark(#121216,#f2f2f5);--mut:light-dark(#5c5f6b,#8d8f9b);--line:light-dark(#dfe1e8,#26262d);--acc:#4f6bff;--acc2:light-dark(#3a55f0,#8fa0ff);--hi:#ffc93d;--ok:#2fbf71}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:#0b0b0e;color:#f2f2f5;padding:56px 0 40px}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+header h1{font-size:clamp(34px,5vw,52px);font-weight:700;letter-spacing:-.02em}
+header p{color:#a9abb6;max-width:56ch;font-size:17px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;color:#a9abb6;font-size:14px;margin-top:18px}
+.legend b{color:#fff}
+.hero{position:relative;height:300px;border-radius:22px;background:#141418;box-shadow:inset 0 0 0 1px #26262d;overflow:hidden}
+.hero .tile{position:absolute;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.hero .chip{position:absolute;padding:5px 11px;border-radius:99px;background:rgba(20,20,26,.85);color:#fff;font-size:13px;font-weight:600;box-shadow:inset 0 0 0 1px rgba(143,160,255,.45);animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:14px 0;border-bottom:1px solid var(--line);background:var(--bg)}
+nav.scroll a{flex:none;color:var(--mut);text-decoration:none;font-size:14px;padding:6px 12px;border-radius:99px;background:var(--card)}
+nav.scroll a:hover{color:var(--ink)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+section{padding:48px 0}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:8px}
+.lead{color:var(--mut);max-width:70ch;margin:0 0 24px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600;background:var(--card2)}
+td b{font-weight:600}
+td a{color:var(--acc2);text-decoration:none;font-weight:600}
+.bar{display:flex;gap:3px}.bar i{width:16px;height:7px;border-radius:3px;background:var(--line)}.bar i.on{background:var(--acc)}
+.pri{display:inline-block;padding:2px 9px;border-radius:99px;font-size:13px;font-weight:600;white-space:nowrap}
+.p1{background:rgba(79,107,255,.15);color:var(--acc2)}.p2{background:rgba(255,201,61,.18);color:light-dark(#8a6400,#ffd666)}.p3{background:var(--card2);color:var(--mut)}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;padding:28px;background:var(--card);border-radius:22px;margin-bottom:20px}
+.feat h3{font-size:clamp(24px,2.8vw,30px);margin:6px 0 10px}
+.num{color:var(--acc2);font-weight:600;font-size:14px}
+.feat p{margin:0 0 12px;color:var(--mut)}
+.feat ol{margin:0 0 14px;padding-left:20px}.feat li{margin:4px 0}
+.why{padding:12px 14px;border-radius:12px;background:var(--card2);font-size:15px}
+.why b{color:var(--ink)}
+.meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:14px;color:var(--mut);align-items:center}
+.stage{position:relative;height:320px;border-radius:16px;background:#0e0e12;overflow:hidden;color:#f2f2f5;box-shadow:inset 0 0 0 1px #26262d;font-size:13px}
+.stage .cap{position:absolute;left:12px;bottom:10px;color:#8d8f9b;font-size:12px}
+.t{position:absolute;border-radius:10px;transition:all .7s cubic-bezier(.2,.8,.2,1)}
+.g1{background:linear-gradient(135deg,#ff6b6b,#ffd93d)}.g2{background:linear-gradient(135deg,#1b1b2f,#e94560)}.g3{background:linear-gradient(135deg,#0984e3,#74b9ff)}
+.g4{background:linear-gradient(135deg,#00b894,#55efc4)}.g5{background:linear-gradient(135deg,#2d3436,#636e72)}.g6{background:linear-gradient(135deg,#e84393,#fd79a8)}
+.g7{background:linear-gradient(160deg,#10131f,#2b3a67)}.g8{background:#f2ede4}
+.search{position:absolute;left:14px;right:14px;top:14px;height:38px;border-radius:12px;background:#1c1c22;display:flex;align-items:center;padding:0 12px;gap:8px;color:#fff;font-size:14px}
+.search .c{width:2px;height:16px;background:#8fa0ff;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lbl{position:absolute;left:6px;bottom:6px;padding:2px 7px;border-radius:6px;background:rgba(0,0,0,.55);font-size:11px}
+.match{box-shadow:0 0 0 3px #8fa0ff,0 10px 30px rgba(79,107,255,.35)}
+.dim{opacity:.25;filter:grayscale(.6)}
+.pct{position:absolute;right:6px;top:6px;padding:2px 7px;border-radius:99px;background:#4f6bff;font-size:11px;font-weight:600}
+.poster{position:absolute;inset:20px 90px 20px 20px;background:#f2ede4;border-radius:10px;color:#141414;padding:26px}
+.poster .w{position:relative;display:inline-block;font:700 40px/1 Georgia,serif;margin-right:8px}
+.poster .w::after{content:"";position:absolute;inset:-3px -4px;border-radius:5px;border:1.5px solid rgba(79,107,255,.0);transition:.3s}
+.poster.scan .w::after{border-color:rgba(79,107,255,.7)}
+.poster .w.sel{background:rgba(79,107,255,.3)}
+.poster small{display:block;margin-top:18px;font:600 15px Inter;color:#e0452b}
+.toast{position:absolute;left:50%;bottom:14px;transform:translate(-50%,20px);opacity:0;padding:8px 14px;border-radius:12px;background:#1c1c22;box-shadow:inset 0 0 0 1px #33333b;font-weight:600;transition:.35s}
+.toast.on{transform:translate(-50%,0);opacity:1}
+.phone{position:absolute;left:18px;top:18px;bottom:18px;width:150px;border-radius:22px;background:#17212b;box-shadow:inset 0 0 0 3px #2a2f36;padding:14px 10px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px}
+.bub{align-self:flex-end;max-width:120px;border-radius:12px 12px 4px 12px;background:#2b5278;padding:5px;font-size:11px;opacity:0;transform:translateY(8px);transition:.4s}
+.bub.on{opacity:1;transform:none}
+.bub.bot{align-self:flex-start;background:#182533;border-radius:12px 12px 12px 4px;padding:6px 8px}
+.bub .im{height:56px;border-radius:8px}
+.arrow{position:absolute;left:182px;top:50%;width:60px;height:2px;background:linear-gradient(90deg,transparent,#8fa0ff);}
+.grid{position:absolute;left:255px;right:14px;top:18px;bottom:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;align-content:start}
+.grid div{height:62px;border-radius:8px}
+.new{animation:pop .6s cubic-bezier(.2,1.4,.3,1) both}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+.screen{position:absolute;inset:14px;border-radius:10px;background:#1e1e24;overflow:hidden}
+.screen .bar2{height:22px;background:#26262d;display:flex;align-items:center;gap:5px;padding:0 8px}.screen .bar2 i{width:7px;height:7px;border-radius:50%;background:#44444d}
+.screen .dimmer{position:absolute;inset:22px 0 0;background:rgba(0,0,0,.45);opacity:0;transition:.3s}
+.sel-rect{position:absolute;border:2px solid #8fa0ff;border-radius:4px;box-shadow:0 0 0 9999px rgba(0,0,0,.45);opacity:0;transition:all .8s cubic-bezier(.2,.8,.2,1)}
+.kbd{position:absolute;right:14px;top:34px;padding:4px 9px;border-radius:8px;background:#4f6bff;font-weight:600;font-size:12px;opacity:0;transition:.3s}
+.note{position:absolute;width:110px;padding:8px;border-radius:6px;background:#ffe58a;color:#3a2f00;font-size:12px;transform:rotate(-3deg)}
+.coll{position:absolute;left:14px;top:14px;bottom:14px;width:46%;background:#16161b;border-radius:12px;padding:10px}
+.coll .row{display:flex;justify-content:space-between;padding:7px 8px;border-radius:8px;font-size:13px;transition:.3s}
+.coll .row.act{background:rgba(79,107,255,.2)}
+.coll .row span{color:#8d8f9b}
+.rule{position:absolute;right:14px;top:14px;left:52%;display:flex;flex-wrap:wrap;gap:5px}
+.rule i{font-style:normal;padding:3px 9px;border-radius:99px;background:#1c1c22;box-shadow:inset 0 0 0 1px #33333b;font-size:12px}
+.mini{position:absolute;right:14px;left:52%;top:70px;bottom:14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-content:start}
+.mini div{height:56px;border-radius:8px}
+.sw{position:absolute;left:14px;right:14px;top:14px;display:flex;gap:6px}
+.sw div{flex:1;height:64px;border-radius:10px;position:relative}
+.sw div span{position:absolute;left:6px;bottom:5px;font:600 11px ui-monospace,Consolas,monospace;color:rgba(255,255,255,.9);text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.code{position:absolute;left:14px;right:14px;top:92px;bottom:14px;border-radius:10px;background:#16161b;padding:12px;font:12.5px/1.6 ui-monospace,Consolas,monospace;color:#c9ccff;white-space:pre;overflow:hidden}
+.tabs{display:flex;gap:6px;margin-bottom:8px}.tabs b{font:600 11px Inter;padding:2px 8px;border-radius:99px;background:#26262d;color:#8d8f9b}.tabs b.on{background:#4f6bff;color:#fff}
+.mem{position:absolute;left:50%;top:50%;width:190px;height:230px;transform:translate(-50%,-50%)}
+.mem .t{width:190px;height:230px;left:0;top:0;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.mem .when{position:absolute;left:10px;bottom:10px;padding:3px 9px;border-radius:99px;background:rgba(0,0,0,.6);font-size:12px;font-weight:600}
+.strip{position:absolute;left:14px;right:14px;top:150px;height:70px;display:flex;gap:4px;overflow:hidden}
+.strip div{flex:none;width:90px;height:70px;border-radius:6px;position:relative}
+.strip div.key::after{content:"";position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 2px #ffc93d}
+.play{position:absolute;top:140px;bottom:90px;width:2px;background:#fff;left:14px;transition:left .1s linear}
+.big{position:absolute;left:14px;right:14px;top:14px;height:118px;border-radius:10px}
+.saved{position:absolute;left:14px;right:14px;bottom:14px;display:flex;gap:6px}
+.saved div{width:54px;height:40px;border-radius:6px}
+footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
+@media(max-width:820px){header .wrap,.feat{grid-template-columns:minmax(0,1fr)}.hero{height:220px}.feat{padding:18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div>
+      <h1>quti oddiy papka emas — sizni tushunadigan kutubxona bo'ladi</h1>
+      <p>Pinterest, Eagle va Raindrop allaqachon qiladigan narsalarni takrorlamadik. Quyidagi 10 g'oya — sizning ish uslubingiz (dizayn, Telegram, Figma) uchun noodatiy, lekin har kuni vaqt tejaydigan narsalar. Har biri yonida qanday ishlashini ko'rsatadigan jonli namoyish bor.</p>
+      <div class="legend"><span><b>Allaqachon tayyor:</b> AI teglar, rasmdagi matn bo'yicha qidiruv, asl sifatda saqlash</span></div>
+    </div>
+    <div class="hero" aria-hidden="true">
+      <div class="tile g7" style="left:8%;top:12%;width:30%;height:58%"></div>
+      <div class="tile g1" style="left:41%;top:20%;width:24%;height:34%"></div>
+      <div class="tile g8" style="left:41%;top:58%;width:24%;height:32%"></div>
+      <div class="tile g3" style="left:68%;top:8%;width:24%;height:46%"></div>
+      <div class="tile g6" style="left:68%;top:58%;width:24%;height:30%"></div>
+      <span class="chip" style="left:12%;top:74%">tungi shahar</span>
+      <span class="chip" style="left:44%;top:8%;animation-delay:-2s">+ poster</span>
+      <span class="chip" style="left:62%;top:86%;animation-delay:-3.5s">"Design is everything"</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap"><nav class="scroll" id="nav"></nav></div>
+
+<section class="wrap" id="jadval">
+  <h2>Tavsiya: avval 1, 2, 4 — eng katta foyda, eng kam mehnat</h2>
+  <p class="lead">Qiyinchilik — men uchun qurish hajmi (5 katak = eng og'ir). Muhimlik — kundalik foydasi. AI modeli allaqachon kompyuteringizda bo'lgani uchun 1–3 tez chiqadi.</p>
+  <table class="stack"><thead><tr><th>#</th><th>Funksiya</th><th>Nima beradi</th><th>Qiyinchilik</th><th>Muhimlik</th></tr></thead><tbody id="rows"></tbody></table>
+</section>
+
+<section class="wrap" id="namoyish">
+  <h2>Har biri qanday ishlaydi</h2>
+  <p class="lead">Namoyishlar avtomatik aylanadi — bu haqiqiy ilova emas, g'oyaning maketi.</p>
+  <div id="feats"></div>
+</section>
+
+<footer class="wrap">Qaysilarini qilamiz? Raqamlarini yozing (masalan: 1, 2, 4, 7) — tartibini ham o'zingiz belgilang.</footer>
+
+<script>
+{
+const F=[
+ {id:"jonli-matn",t:"Jonli matn: rasm ustidan nusxalash",s:"Rasmdagi har qanday yozuvni sichqoncha bilan belgilab nusxalaysiz",d:2,p:1,
+  how:["Rasm saqlanganda AI matnni o'qiydi (bu tayyor) va har so'zning joyini eslab qoladi","Detal oynasida rasm ustiga shaffof matn qatlami qo'yiladi","Kursorni sudrasangiz so'zlar belgilanadi, Ctrl+C — nusxa"],
+  why:"Postdan shior, narx, telefon raqami yoki shrift nomini qayta terib o'tirmaysiz. iPhone'dagi \"Live Text\" kabi, lekin butun kutubxonangizda.",demo:"ocr"},
+ {id:"manoli-qidiruv",t:"Ma'no bo'yicha qidiruv",s:"\"tungi shahar\" deb yozsangiz — teg qo'yilmagan rasmlar ham topiladi",d:2,p:1,
+  how:["Har rasm uchun AI \"ma'no izi\" (vektor) hisoblaydi — bir marta, fonda","Siz yozgan so'z ham shu izga aylantiriladi","Eng yaqin rasmlar chiqadi — teg, nom shart emas"],
+  why:"Ming rasmga teg qo'yib chiqish shart emas. \"qizil mashina\", \"minimal logo\", \"ko'k gradient\" — o'ylagan narsangizni yozasiz.",demo:"search"},
+ {id:"oxshash",t:"Shunga o'xshashlarini top",s:"Bitta rasmni ochsangiz — kutubxonadagi eng o'xshashlari yonida chiqadi",d:1,p:1,
+  how:["2-funksiyadagi \"ma'no izi\" qayta ishlatiladi","Detal oynasi pastida \"O'xshashlar\" qatori","Deyarli bir xil nusxalarni ham topadi — tozalash uchun"],
+  why:"Bitta yoqqan referensdan butun yo'nalishni yig'asiz. Bir rasmni 3 marta saqlaganingizni ham ko'rsatadi.",demo:"similar"},
+ {id:"telegram",t:"Telegram orqali saqlash",s:"Telefondan shaxsiy botingizga yuboring — kompyuterdagi quti'da paydo bo'ladi",d:3,p:1,
+  how:["O'zingizning shaxsiy botingiz (faqat sizga javob beradi)","Rasm, video, havola yoki postni forward qilasiz","Kompyuter yoniq bo'lsa darhol, bo'lmasa keyin yoqilganda tushadi; izoh yozsangiz — teg bo'ladi"],
+  why:"Ilhom ko'pincha telefonda topiladi. Telegram'ni hamma ishlatadi — alohida ilova kerak emas.",demo:"tg"},
+ {id:"ekran",t:"Istalgan joydan qirqib olish",s:"Ctrl+Shift+Q — Figma, video, Telegram, istalgan dastur ustidan bo'lakni saqlaysiz",d:2,p:2,
+  how:["Klaviatura tugmasi har qanday dasturda ishlaydi","Ekran xiralashadi, kerakli joyni ramka bilan belgilaysiz","Saqlanadi va qaysi dasturdan olingani yoziladi"],
+  why:"Brauzerdan tashqaridagi ilhom (YouTube video kadri, mijoz yuborgan fayl, Figma) ham bir harakatda qutiga tushadi.",demo:"snip"},
+ {id:"moodboard",t:"Moodboard kanvas",s:"Referenslarni erkin taxtaga joylab, izoh yozib, mijozga rasm qilib berasiz",d:4,p:2,
+  how:["Kutubxonadan sudrab taxtaga tashlaysiz","Kattalashtirish, guruhlash, yopishqoq izohlar","PNG qilib eksport yoki bitta bosishda nusxalash"],
+  why:"Loyiha boshida mijozga yo'nalish ko'rsatish uchun Figma ochish shart bo'lmaydi.",demo:"board"},
+ {id:"aqlli-toplam",t:"Aqlli to'plamlar",s:"Qoidaga mos yangi rasmlar o'zi tushadigan papkalar",d:2,p:2,
+  how:["Qoida yasaysiz: \"poster + matn bor + ko'k\"","Yangi saqlangan rasm mos kelsa — avtomatik qo'shiladi","Kengaytma panelida ham to'plamlar ko'rinadi (videodagidek)"],
+  why:"Tartib o'z-o'zidan saqlanadi, qo'lda saralash yo'q.",demo:"coll"},
+ {id:"palitra",t:"Palitra → kod",s:"Rasmdagi ranglarni CSS, Tailwind yoki Figma o'zgaruvchisi qilib nusxalaysiz",d:1,p:2,
+  how:["Ranglar allaqachon ajratiladi (tayyor)","Bitta tugma: CSS / Tailwind / Figma formatida nusxa","Teskarisi: 3 ta rang tanlab, shunday ranglardagi rasmlarni qidirasiz"],
+  why:"Referensdan loyihaga rang olib o'tish bir soniya.",demo:"pal"},
+ {id:"eslatma",t:"Unutilganlar — kunlik ilhom",s:"Hub har kuni bir necha eski saqlanganlaringizni ko'rsatadi",d:1,p:3,
+  how:["\"1 yil oldin shu kuni\" va uzoq ochilmagan rasmlar","Hub ochilganda 3–5 tasi karta bo'lib chiqadi","Yoqmasa — \"ko'rsatma\" (qayta chiqmaydi)"],
+  why:"Saqlab qo'yib unutish muammosi. Eski referenslar yangi g'oya beradi.",demo:"mem"},
+ {id:"video-kadr",t:"Video kadr ovchisi",s:"Videodan eng yaxshi kadrlarni avtomatik ajratib, rasm yoki GIF qilib saqlaysiz",d:3,p:3,
+  how:["Video ichidagi sahna almashishlarini AI topadi","Kadrlar lentasi chiqadi — kerakligini bosasiz","Bo'lakni GIF yoki qisqa klip qilib kesish"],
+  why:"Motion referenslar va film kadrlari bilan ishlash tezlashadi.",demo:"frames"}
+];
+const pri=["","1-navbat","2-navbat","Keyinroq"];
+const bar=n=>'<span class="bar" title="'+n+'/5">'+[1,2,3,4,5].map(i=>'<i class="'+(i<=n?'on':'')+'"></i>').join('')+'</span>';
+document.getElementById('nav').innerHTML='<a href="#jadval">Jadval</a>'+F.map((f,i)=>'<a href="#'+f.id+'">'+(i+1)+'. '+f.t.split(':')[0]+'</a>').join('');
+document.getElementById('rows').innerHTML=F.map((f,i)=>'<tr><td>'+(i+1)+'</td><td><a href="#'+f.id+'">'+f.t+'</a></td><td>'+f.s+'</td><td>'+bar(f.d)+'</td><td><span class="pri p'+f.p+'">'+pri[f.p]+'</span></td></tr>').join('');
+document.getElementById('feats').innerHTML=F.map((f,i)=>'<article class="feat" id="'+f.id+'"><div class="stage" data-demo="'+f.demo+'" aria-hidden="true"></div><div><span class="num">'+(i+1)+'-g\'oya · '+pri[f.p]+'</span><h3>'+f.t+'</h3><p>'+f.s+'.</p><ol>'+f.how.map(h=>'<li>'+h+'</li>').join('')+'</ol><div class="why"><b>Nega kerak:</b> '+f.why+'</div><div class="meta">Qiyinchilik '+bar(f.d)+'</div></div></article>').join('');
+
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const loop=fn=>{(async()=>{for(;;){await fn();}})()};
+const D={
+ ocr(el){el.innerHTML='<div class="poster"><span class="w">Design</span><span class="w">is</span><span class="w">every-</span><span class="w">thing</span><small>Dizayn — bu hamma narsa</small></div><div class="toast">Nusxalandi: "Design is everything"</div><span class="cap">rasm ustida matn qatlami</span>';
+  const p=el.querySelector('.poster'),w=[...el.querySelectorAll('.w')],t=el.querySelector('.toast');
+  loop(async()=>{await sleep(900);p.classList.add('scan');for(const x of w){await sleep(260);x.classList.add('sel')}await sleep(500);t.classList.add('on');await sleep(1800);t.classList.remove('on');w.forEach(x=>x.classList.remove('sel'));p.classList.remove('scan');});},
+ search(el){const T=[["g7","tungi shahar"],["g1","quyosh botishi"],["g3","ko'k gradient"],["g2","qizil neon"],["g4","tabiat"],["g6","pushti poster"]];
+  el.innerHTML='<div class="search">⌕ <span class="q"></span><i class="c"></i></div>'+T.map((x,i)=>'<div class="t '+x[0]+'" style="left:'+(14+(i%3)*33)+'%;top:'+(72+Math.floor(i/3)*120)+'px;width:28%;height:108px"><span class="lbl">'+x[1]+'</span></div>').join('');
+  const q=el.querySelector('.q'),tiles=[...el.querySelectorAll('.t')];const Q=[["tungi shahar",[0,3]],["qizil mashina",[3,1]],["ko'k fon",[2,0]]];
+  tiles.forEach(t=>t.querySelector('.lbl').style.display='none');
+  loop(async()=>{for(const [s,m] of Q){q.textContent='';for(const ch of s){q.textContent+=ch;await sleep(70)}await sleep(300);tiles.forEach((t,i)=>{t.classList.toggle('match',m.includes(i));t.classList.toggle('dim',!m.includes(i))});await sleep(1900);tiles.forEach(t=>t.classList.remove('match','dim'))}});},
+ similar(el){const C=["g3","g1","g7","g3","g5","g6","g3","g4"];el.innerHTML=C.map((c,i)=>'<div class="t '+c+'"></div>').join('')+'<span class="cap">ochilgan rasm → o\'xshashlari oldinga chiqadi</span>';
+  const t=[...el.querySelectorAll('.t')];const pos=(order)=>order.forEach((k,j)=>{const x=t[k];x.style.left=(14+(j%4)*24)+'%';x.style.top=(16+Math.floor(j/4)*140)+'px';x.style.width='21%';x.style.height='124px'});
+  const A=[0,1,2,3,4,5,6,7],B=[0,3,6,2,1,4,5,7];
+  loop(async()=>{pos(A);t.forEach(x=>{x.classList.remove('match','dim');x.innerHTML=''});await sleep(1500);t[0].classList.add('match');await sleep(700);pos(B);[3,6,2].forEach((k,j)=>{t[k].innerHTML='<span class="pct">'+[94,88,71][j]+'%</span>'});[1,4,5,7].forEach(k=>t[k].classList.add('dim'));await sleep(2600);});},
+ tg(el){el.innerHTML='<div class="phone"><div class="bub"><div class="im g6"></div></div><div class="bub" style="padding:6px 8px">#poster #pushti</div><div class="bub bot">quti\'ga saqlandi ✓</div></div><div class="arrow"></div><div class="grid"><div class="g3"></div><div class="g7"></div><div class="g1"></div><div class="g4"></div><div class="g5"></div><div class="x"></div></div><span class="cap" style="left:255px">kompyuterdagi quti</span>';
+  const b=[...el.querySelectorAll('.bub')],x=el.querySelector('.grid .x');
+  loop(async()=>{b.forEach(e=>e.classList.remove('on'));x.className='x';await sleep(700);b[0].classList.add('on');await sleep(500);b[1].classList.add('on');await sleep(800);x.className='x g6 new';await sleep(400);b[2].classList.add('on');await sleep(2200);});},
+ snip(el){el.innerHTML='<div class="screen"><div class="bar2"><i></i><i></i><i></i></div><div class="t g7" style="left:6%;top:40px;width:40%;height:150px"></div><div class="t g8" style="left:50%;top:40px;width:44%;height:70px"></div><div class="t g1" style="left:50%;top:120px;width:20%;height:70px"></div><div class="t g6" style="left:74%;top:120px;width:20%;height:70px"></div><div class="sel-rect"></div></div><div class="kbd">Ctrl + Shift + Q</div><div class="toast">Saqlandi · Figma\'dan</div>';
+  const r=el.querySelector('.sel-rect'),k=el.querySelector('.kbd'),t=el.querySelector('.toast');
+  loop(async()=>{Object.assign(r.style,{left:'48%',top:'36px',width:'0px',height:'0px',opacity:0});await sleep(800);k.style.opacity=1;await sleep(700);r.style.opacity=1;await sleep(50);Object.assign(r.style,{width:'47%',height:'160px'});await sleep(1200);k.style.opacity=0;t.classList.add('on');await sleep(1800);t.classList.remove('on');r.style.opacity=0;await sleep(400);});},
+ board(el){const P=[["g7",[4,10,30,150],[8,24,34,180]],["g1",[60,20,22,90],[46,20,24,100]],["g3",[30,180,24,90],[46,130,24,80]],["g6",[70,170,22,110],[74,20,20,140]],["g8",[8,200,18,80],[74,170,20,110]]];
+  el.innerHTML=P.map(p=>'<div class="t '+p[0]+'"></div>').join('')+'<div class="note" style="left:8%;top:214px">Mijozga: shu kayfiyat, lekin yorqinroq</div><span class="cap" style="left:auto;right:12px">Eksport → PNG</span>';
+  const t=[...el.querySelectorAll('.t')],n=el.querySelector('.note');const set=k=>t.forEach((x,i)=>{const [l,tp,w,h]=P[i][k];Object.assign(x.style,{left:l+'%',top:tp+'px',width:w+'%',height:h+'px'})});
+  loop(async()=>{set(1);n.style.opacity=0;await sleep(1200);set(2);await sleep(900);n.style.opacity=1;n.style.transition='.4s';await sleep(2400);});},
+ coll(el){el.innerHTML='<div class="coll"><div class="row">Hammasi <span class="a">214</span></div><div class="row act">Matnli posterlar <span class="b">18</span></div><div class="row">Ko\'k + minimal <span>31</span></div><div class="row">Telegram\'dan <span>12</span></div><div class="row">Bu hafta <span>9</span></div></div><div class="rule"><i>poster</i><i>matn bor</i><i>+ qoida</i></div><div class="mini"><div class="g8"></div><div class="g2"></div><div class="g6"></div><div class="x"></div></div>';
+  const b=el.querySelector('.b'),a=el.querySelector('.a'),x=el.querySelector('.mini .x');
+  loop(async()=>{x.className='x';b.textContent=18;a.textContent=214;await sleep(1400);a.textContent=215;await sleep(500);x.className='x g8 new';b.textContent=19;await sleep(2400);});},
+ pal(el){const C=["#141414","#f2ede4","#e0452b","#2b3a67","#ffc93d"];el.innerHTML='<div class="sw">'+C.map(c=>'<div style="background:'+c+'"><span>'+c+'</span></div>').join('')+'</div><div class="code"><div class="tabs"><b>CSS</b><b>Tailwind</b><b>Figma</b></div><span class="o"></span></div>';
+  const tb=[...el.querySelectorAll('.tabs b')],o=el.querySelector('.o');const fmt=[c=>':root {\n'+c.map((x,i)=>'  --rang-'+(i+1)+': '+x+';').join('\n')+'\n}',c=>'colors: {\n'+c.map((x,i)=>"  quti"+(i+1)+": '"+x+"',").join('\n')+'\n}',c=>c.map((x,i)=>'Rang/'+(i+1)+'  '+x).join('\n')];
+  loop(async()=>{for(let k=0;k<3;k++){tb.forEach((b,i)=>b.classList.toggle('on',i===k));const s=fmt[k](C);o.textContent='';for(let i=0;i<s.length;i+=3){o.textContent=s.slice(0,i+3);await sleep(18)}await sleep(1600)}});},
+ mem(el){const C=["g2","g4","g7"],W=["1 yil oldin shu kuni","4 oy ochilmagan","Siz yoqtirgan uslubda"];el.innerHTML='<div class="mem">'+C.map((c,i)=>'<div class="t '+c+'" style="transform:rotate('+(i*4-4)+'deg)"><span class="when">'+W[i]+'</span></div>').join('')+'</div><span class="cap">hub · bugungi ilhom</span>';
+  const t=[...el.querySelectorAll('.mem .t')];
+  loop(async()=>{for(let i=t.length-1;i>=0;i--){await sleep(1600);t[i].style.transform='translateX(140%) rotate(14deg)';t[i].style.opacity=0}await sleep(900);t.forEach((x,i)=>{x.style.transform='rotate('+(i*4-4)+'deg)';x.style.opacity=1});await sleep(500);});},
+ frames(el){const C=["g7","g7","g2","g2","g1","g1","g3","g3","g6","g6"];el.innerHTML='<div class="big g7"></div><div class="strip">'+C.map(c=>'<div class="'+c+'"></div>').join('')+'</div><div class="play"></div><div class="saved"></div><span class="cap" style="bottom:62px">sariq — sahna almashgan kadr</span>';
+  const s=[...el.querySelectorAll('.strip div')],p=el.querySelector('.play'),bg=el.querySelector('.big'),sv=el.querySelector('.saved');
+  loop(async()=>{sv.innerHTML='';s.forEach(x=>x.classList.remove('key'));for(let i=0;i<s.length;i++){p.style.left=(14+i*94+45)+'px';bg.className='big '+C[i];if(i%2===0){s[i].classList.add('key');const d=document.createElement('div');d.className=C[i]+' new';sv.appendChild(d)}await sleep(420)}await sleep(1500);});}
+};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!e.target.dataset.on){e.target.dataset.on=1;D[e.target.dataset.demo](e.target)}}),{rootMargin:"100px"});
+document.querySelectorAll('.stage').forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>

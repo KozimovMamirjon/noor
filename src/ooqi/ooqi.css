@@ -1,0 +1,296 @@
+/* ooqi — tinch, ko'zni charchatmaydigan lug'at. Kunduzgi (qog'oz) va tungi rejim. */
+.oq {
+  --o-bg: #f6f4ef;
+  --o-bg2: #efece5;
+  --o-card: #fffdf9;
+  --o-ink: #25222f;
+  --o-ink2: #4f4b5c;
+  --o-mute: #8a8595;
+  --o-faint: #b5b0bd;
+  --o-line: rgba(37, 34, 47, 0.08);
+  --o-line2: rgba(37, 34, 47, 0.14);
+  --o-acc: #5b46c8;
+  --o-acc2: #7a67e0;
+  --o-acc-soft: rgba(91, 70, 200, 0.08);
+  --o-uz: #1f6b5c;
+  --o-uz-soft: rgba(31, 107, 92, 0.08);
+  --o-mark: rgba(91, 70, 200, 0.12);
+  --o-uz-line: rgba(31, 107, 92, 0.14); --o-acc-line: rgba(91, 70, 200, 0.18); --o-acc-line2: rgba(91, 70, 200, 0.25);
+  --o-shadow: 0 1px 2px rgba(37, 34, 47, 0.05), 0 6px 24px rgba(37, 34, 47, 0.05);
+  --o-serif: "Charter", "Iowan Old Style", "Georgia", "Cambria", serif;
+  --lv-a: #2f8a5b; --lv-a-bg: rgba(47, 138, 91, 0.1);
+  --lv-b: #2c6bc0; --lv-b-bg: rgba(44, 107, 192, 0.1);
+  --lv-c: #8a45b8; --lv-c-bg: rgba(138, 69, 184, 0.1);
+  height: 100%;
+  display: flex; flex-direction: column;
+  background: var(--o-bg);
+  color: var(--o-ink);
+  font-size: 14px;
+  user-select: text;
+}
+.oq-night {
+  --o-bg: #131219;
+  --o-bg2: #1a1922;
+  --o-card: #1b1a23;
+  --o-ink: #ebe9f2;
+  --o-ink2: #bdb9cb;
+  --o-mute: #9a96a8;
+  --o-faint: #77738a;
+  --o-line: rgba(255, 255, 255, 0.07);
+  --o-line2: rgba(255, 255, 255, 0.12);
+  --o-acc: #a596ff;
+  --o-acc2: #b9adff;
+  --o-acc-soft: rgba(165, 150, 255, 0.1);
+  --o-uz: #6fd1b9;
+  --o-uz-soft: rgba(111, 209, 185, 0.09);
+  --o-mark: rgba(165, 150, 255, 0.18);
+  --o-uz-line: rgba(111, 209, 185, 0.14); --o-acc-line: rgba(165, 150, 255, 0.18); --o-acc-line2: rgba(165, 150, 255, 0.25);
+  --o-shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 8px 28px rgba(0, 0, 0, 0.35);
+  --lv-a: #6dd19c; --lv-a-bg: rgba(109, 209, 156, 0.12);
+  --lv-b: #7fb0f2; --lv-b-bg: rgba(127, 176, 242, 0.12);
+  --lv-c: #c99af0; --lv-c-bg: rgba(201, 154, 240, 0.12);
+  color-scheme: dark;
+}
+
+.oq-winbar { height: 30px; flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 8px 0 14px; -webkit-app-region: drag; color: var(--o-mute); font-size: 11.5px; font-weight: 500; background: var(--o-bg2); border-bottom: 1px solid var(--o-line); }
+.oq .wc-b { background: var(--o-line2); }
+
+/* ---- yuqori panel ---- */
+.oq-top {
+  flex-shrink: 0;
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--o-line);
+  background: var(--o-bg);
+  -webkit-app-region: drag;
+}
+.oq-nav { display: flex; gap: 2px; }
+.oq-ib {
+  position: relative;
+  width: 34px; height: 34px; border-radius: 10px; border: 0; background: transparent;
+  display: grid; place-items: center; color: var(--o-ink2); cursor: pointer;
+  transition: background .15s, color .15s;
+}
+.oq-ib:hover:not(:disabled) { background: var(--o-acc-soft); color: var(--o-ink); }
+.oq-ib:disabled { opacity: .3; cursor: default; }
+.oq-ib.on { background: var(--o-acc-soft); color: var(--o-acc); }
+.oq-badge { position: absolute; top: 3px; right: 2px; min-width: 15px; height: 15px; padding: 0 4px; border-radius: 8px; background: var(--o-acc); color: #fff; font-size: 9.5px; font-style: normal; font-weight: 700; display: grid; place-items: center; }
+.oq-brand { display: flex; align-items: center; gap: 8px; border: 0; background: none; color: var(--o-ink); font-weight: 750; font-size: 19px; letter-spacing: -0.03em; cursor: pointer; padding: 0 6px 0 2px; }
+
+.oq-search {
+  position: relative; flex: 1; max-width: 620px; min-width: 220px;
+  display: flex; align-items: center; gap: 10px;
+  height: 44px; padding: 0 14px;
+  border-radius: 14px;
+  background: var(--o-card);
+  border: 1px solid var(--o-line2);
+  box-shadow: var(--o-shadow);
+  color: var(--o-mute);
+  transition: border-color .15s, box-shadow .15s;
+}
+.oq-search:focus-within { border-color: var(--o-acc); box-shadow: 0 0 0 4px var(--o-acc-soft); }
+.oq-search input { flex: 1; min-width: 0; border: 0; outline: none; background: transparent; font-size: 16px; color: var(--o-ink); }
+.oq-search input::placeholder { color: var(--o-faint); }
+.oq-clear { border: 0; background: var(--o-bg2); width: 24px; height: 24px; border-radius: 7px; display: grid; place-items: center; cursor: pointer; color: var(--o-mute); }
+.oq-spin { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--o-line2); border-top-color: var(--o-acc); animation: spin .7s linear infinite; }
+.oq-sug {
+  position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 30;
+  background: var(--o-card); border: 1px solid var(--o-line2); border-radius: 14px;
+  box-shadow: 0 18px 50px rgba(20, 16, 40, 0.16);
+  padding: 6px; display: flex; flex-direction: column;
+  animation: pop .14s var(--ease);
+}
+.oq-sug-i { display: flex; align-items: center; justify-content: space-between; gap: 10px; border: 0; background: transparent; text-align: left; padding: 9px 12px; border-radius: 9px; cursor: pointer; color: var(--o-ink); font-size: 15px; }
+.oq-sug-i.hi { background: var(--o-acc-soft); }
+.oq-sug-w { font-family: var(--o-serif); font-size: 16px; }
+.oq-sug-uz { color: var(--o-uz); font-size: 13px; font-weight: 600; max-width: 260px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.oq-sug-m { display: flex; align-items: center; gap: 8px; color: var(--o-mute); font-size: 11.5px; }
+.oq-sug-m em { font-style: normal; color: var(--o-acc); }
+.oq-lang { font-size: 10px; font-weight: 700; letter-spacing: .06em; color: var(--o-faint); }
+
+.oq-pair { display: flex; padding: 3px; border-radius: 12px; background: var(--o-bg2); border: 1px solid var(--o-line); }
+.oq-pair button { border: 0; background: transparent; color: var(--o-mute); font-size: 12.5px; font-weight: 650; letter-spacing: .02em; padding: 0 12px; height: 32px; border-radius: 9px; cursor: pointer; white-space: nowrap; transition: all .15s; }
+.oq-pair button span { opacity: .55; margin: 0 2px; }
+.oq-pair button.on { background: var(--o-card); color: var(--o-ink); box-shadow: 0 1px 3px rgba(20, 16, 40, 0.1); }
+.oq-actions { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+.oq-train { display: flex; align-items: center; gap: 7px; height: 34px; padding: 0 13px; border-radius: 10px; border: 1px solid var(--o-line2); background: var(--o-card); color: var(--o-ink2); font-size: 13px; font-weight: 600; cursor: pointer; margin-left: 4px; }
+.oq-train:hover { color: var(--o-acc); border-color: var(--o-acc); }
+
+/* ---- asosiy maydon ---- */
+.oq-main { flex: 1; overflow: auto; scrollbar-gutter: stable; }
+.oq-page { max-width: 860px; margin: 0 auto; padding: 28px 28px 80px; }
+.oq-card { background: var(--o-card); border: 1px solid var(--o-line); border-radius: 18px; padding: 18px 22px; box-shadow: var(--o-shadow); }
+.oq-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--o-acc); margin-bottom: 8px; }
+.oq-empty { color: var(--o-mute); margin: 4px 0 0; line-height: 1.6; }
+.oq-link { border: 0; background: none; color: var(--o-mute); cursor: pointer; font-size: 12.5px; }
+.oq-link:hover { color: var(--o-acc); }
+.oq-count { font-size: 12px; color: var(--o-mute); background: var(--o-bg2); padding: 1px 8px; border-radius: 99px; font-weight: 600; }
+.oq-h2 { font-size: 22px; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; margin: 0 0 18px; }
+
+/* bosh sahifa */
+.oq-hero { padding: 30px 0 22px; }
+.oq-hero h1 { font-family: var(--o-serif); font-size: 32px; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 8px; }
+.oq-hero p { margin: 0; color: var(--o-mute); font-size: 16px; }
+.oq-hints { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 16px; color: var(--o-mute); font-size: 12.5px; }
+.oq-hints kbd { background: var(--o-card); border-color: var(--o-line2); color: var(--o-ink2); margin-right: 2px; }
+.oq-wod { cursor: pointer; margin-bottom: 16px; transition: border-color .15s, transform .15s; border: 1px solid var(--o-line2); box-shadow: inset 3px 0 0 var(--o-acc), var(--o-shadow); padding: 22px 26px; }
+.oq-wod:hover { border-color: var(--o-acc); }
+.oq-wod:hover { transform: translateY(-1px); }
+.oq-wod-row { display: flex; align-items: center; gap: 12px; }
+.oq-wod-w { font-family: var(--o-serif); font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.01em; }
+.oq-wod-uz { color: var(--o-uz); font-weight: 600; font-size: 18px; margin-top: 6px; }
+.oq-wod-g { color: var(--o-ink2); margin-top: 6px; line-height: 1.55; }
+.oq-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.oq-card-h { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.oq-card-h h3 { margin: 0; font-size: 14px; font-weight: 650; }
+.oq-list { display: flex; flex-direction: column; margin: 0 -8px; }
+.oq-li { display: flex; align-items: baseline; gap: 12px; border: 0; background: none; text-align: left; padding: 8px; border-radius: 9px; cursor: pointer; color: var(--o-ink); min-width: 0; }
+.oq-li:hover { background: var(--o-acc-soft); }
+.oq-li-w { font-family: var(--o-serif); font-size: 15.5px; flex-shrink: 0; }
+.oq-li-h { color: var(--o-mute); font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.oq-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+.oq-tile { position: relative; cursor: pointer; padding: 16px 18px; }
+.oq-tile:hover { border-color: var(--o-acc); }
+.oq-tile-w { font-family: var(--o-serif); font-size: 19px; }
+.oq-tile-h { color: var(--o-mute); font-size: 12.5px; margin-top: 4px; }
+.oq-x { position: absolute; top: 10px; right: 10px; border: 0; background: none; color: var(--o-faint); cursor: pointer; width: 24px; height: 24px; border-radius: 6px; display: grid; place-items: center; }
+.oq-x:hover { color: var(--o-ink); background: var(--o-bg2); }
+.oq-train-card h2 { margin: 0 0 10px; font-family: var(--o-serif); font-size: 26px; }
+.oq-train-card p { color: var(--o-ink2); line-height: 1.65; max-width: 600px; }
+
+/* ---- so'z sahifasi ---- */
+.oq-entry { animation: fade .18s var(--ease); }
+.oq-via { display: inline-block; margin-bottom: 14px; padding: 7px 12px; border-radius: 10px; background: var(--o-acc-soft); color: var(--o-ink2); font-size: 13.5px; }
+.oq-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.oq-hw { font-family: var(--o-serif); font-size: 46px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.05; margin: 0 0 10px; word-break: break-word; }
+.oq-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.oq-ipa { font-family: "Segoe UI", "Lucida Sans Unicode", "Arial Unicode MS", sans-serif; color: var(--o-ink2); font-size: 14px; }
+.oq-say { display: inline-flex; align-items: center; gap: 4px; height: 28px; padding: 0 9px 0 7px; border-radius: 8px; border: 1px solid var(--o-line2); background: var(--o-card); color: var(--o-ink2); cursor: pointer; font-size: 11px; font-weight: 700; }
+.oq-say:hover { color: var(--o-acc); border-color: var(--o-acc); }
+.oq-freq { font-size: 11.5px; font-weight: 700; color: var(--o-ink2); background: var(--o-bg2); height: 24px; display: inline-flex; align-items: center; padding: 0 9px; border-radius: 7px; cursor: help; }
+.oq-save { flex-shrink: 0; display: inline-flex; align-items: center; gap: 7px; height: 36px; padding: 0 14px; border-radius: 11px; border: 1px solid var(--o-line2); background: var(--o-card); color: var(--o-ink2); font-weight: 600; font-size: 13px; cursor: pointer; transition: all .15s; }
+.oq-save:hover { border-color: var(--o-acc); color: var(--o-acc); }
+.oq-save.on { background: var(--o-acc); border-color: var(--o-acc); color: #fff; }
+.oq-night .oq-save.on { color: #16131f; }
+
+.oq-lvl { display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border-radius: 7px; font-size: 12px; font-weight: 800; letter-spacing: .02em; }
+.oq-lvl.est { background-image: radial-gradient(currentColor .8px, transparent 1px); background-size: 4px 2px; background-repeat: repeat-x; background-position: 4px calc(100% - 2px); cursor: help; }
+.oq-lvl.sm { height: 18px; padding: 0 6px; font-size: 10.5px; border-radius: 5px; }
+.lv-A { color: var(--lv-a); background-color: var(--lv-a-bg); }
+.lv-B { color: var(--lv-b); background-color: var(--lv-b-bg); }
+.lv-C { color: var(--lv-c); background-color: var(--lv-c-bg); }
+
+.oq-quick { display: flex; align-items: center; gap: 16px; padding: 16px 22px; border-radius: 14px; background: var(--o-uz-soft); border: 1px solid var(--o-uz-line); margin-bottom: 20px; }
+.oq-quick-l { font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--o-uz); flex-shrink: 0; }
+.oq-quick-v { font-family: var(--o-serif); font-size: 23px; font-weight: 600; color: var(--o-uz); line-height: 1.35; }
+.oq-quick-v.none { font-family: var(--font); font-size: 14px; font-weight: 500; opacity: .7; }
+.oq-uzw { cursor: pointer; border-bottom: 1px solid transparent; }
+.oq-uzw:hover { border-bottom-color: currentColor; }
+.oq-uzw sup { font-size: 10px; opacity: .6; margin-left: 1px; }
+.oq-also { display: block; border: 0; background: none; color: var(--o-acc); cursor: pointer; padding: 0; margin: -8px 0 16px; font-size: 13px; }
+
+.oq-tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--o-line); margin: 4px 0 8px; }
+.oq-tabs button { border: 0; background: none; padding: 10px 14px; color: var(--o-mute); font-weight: 650; font-size: 14px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; display: flex; gap: 6px; align-items: center; }
+.oq-tabs button span { font-size: 11px; color: var(--o-faint); font-weight: 600; }
+.oq-tabs button.on { color: var(--o-ink); border-bottom-color: var(--o-acc); }
+
+.oq-menu { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 12px 0 6px; color: var(--o-mute); font-size: 12.5px; }
+.oq-guide { font-size: 11.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--o-acc); margin: 22px 0 2px 44px; }
+.oq-sense { display: flex; gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--o-line); }
+.oq-sense.sub { padding: 6px 0 10px 44px; border-bottom: 0; }
+.oq-dot { flex-shrink: 0; width: 6px; height: 6px; margin-top: 11px; border-radius: 50%; background: var(--o-faint); }
+.oq-group .oq-sense:last-child { border-bottom: 1px solid var(--o-line); }
+.oq-num { flex-shrink: 0; width: 30px; height: 30px; margin-top: -2px; border-radius: 9px; background: var(--o-bg2); color: var(--o-ink2); font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+.oq-sense-b { flex: 1; min-width: 0; }
+.oq-tags { display: inline-flex; flex-wrap: wrap; gap: 5px; margin-left: 8px; vertical-align: 2px; }
+.oq-tag { font-family: var(--font); font-style: normal; font-size: 11px; font-weight: 650; color: var(--o-mute); background: var(--o-bg2); padding: 2px 8px; border-radius: 6px; }
+.oq-tag.strong { color: var(--o-acc); background: var(--o-acc-soft); font-size: 12px; padding: 3px 9px; }
+.oq-gloss { font-size: 16px; line-height: 1.6; color: var(--o-ink); }
+.oq-uz { margin-top: 6px; color: var(--o-uz); font-weight: 600; font-size: 15px; line-height: 1.5; }
+.oq-uz.big { margin-top: 3px; font-size: 17px; }
+.oq-ru-s { color: var(--o-mute); font-weight: 500; font-size: 13px; }
+.oq-ex { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.oq-ex li { position: relative; padding-left: 16px; font-family: var(--o-serif); font-style: italic; color: var(--o-ink2); font-size: 15px; line-height: 1.55; }
+.oq-ex li::before { content: ""; position: absolute; left: 2px; top: .65em; width: 5px; height: 5px; border-radius: 50%; background: var(--o-faint); }
+.oq-ex.pairs li { font-style: normal; font-family: var(--font); font-size: 14px; }
+.oq-ex.pairs li b { color: var(--o-uz); font-weight: 600; }
+.oq-ex-tr { display: block; font-style: normal; font-family: var(--font); font-size: 13px; color: var(--o-mute); }
+.oq-w { cursor: pointer; border-radius: 3px; transition: background .1s; }
+.oq-w:hover { background: var(--o-mark); }
+.oq-w.mk { font-weight: 700; font-style: normal; color: var(--o-ink); }
+.oq-row { display: flex; align-items: baseline; gap: 10px; margin-top: 10px; }
+.oq-row-l { flex-shrink: 0; width: 104px; font-size: 11.5px; font-weight: 700; color: var(--o-mute); }
+.oq-up .oq-row-l { color: var(--o-acc); }
+.oq-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.oq-chips.big .oq-chip { font-size: 15px; height: 34px; padding: 0 14px; }
+.oq-chip { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 11px; border-radius: 99px; border: 1px solid var(--o-line2); background: var(--o-card); color: var(--o-ink); font-size: 13.5px; cursor: pointer; transition: all .13s; }
+.oq-chip:hover { border-color: var(--o-acc); color: var(--o-acc); }
+.oq-chip.sm { height: 24px; font-size: 12px; padding: 0 9px; }
+.oq-chip.plain { cursor: text; background: var(--o-bg2); border-color: transparent; font-family: var(--o-serif); font-style: italic; }
+.oq-chip.plain:hover { color: var(--o-ink); }
+.oq-chip.up { border-color: var(--o-acc-soft); background: var(--o-acc-soft); font-weight: 600; }
+.oq-chip small { color: var(--o-mute); font-size: 11px; }
+.oq-more { border: 0; background: none; color: var(--o-acc); font-weight: 650; cursor: pointer; padding: 12px 0 0; font-size: 13.5px; }
+
+.oq-sec { margin-top: 34px; }
+.oq-sec > h3 { margin: 0 0 12px; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--o-ink2); display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.oq-sec > h3 small { font-size: 12px; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--o-mute); }
+.oq-forms { display: flex; flex-wrap: wrap; gap: 8px; }
+.oq-form { display: inline-flex; flex-direction: column; padding: 8px 14px; border-radius: 11px; background: var(--o-card); border: 1px solid var(--o-line); }
+.oq-form b { font-family: var(--o-serif); font-size: 16px; font-weight: 600; }
+.oq-form small { color: var(--o-mute); font-size: 11.5px; }
+.oq-multi { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.oq-multi-i { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; text-align: left; border: 1px solid var(--o-line); background: var(--o-card); border-radius: 12px; padding: 11px 14px; cursor: pointer; color: var(--o-ink); min-width: 0; transition: border-color .13s; }
+.oq-multi-i:hover { border-color: var(--o-acc); }
+.oq-multi-w { font-family: var(--o-serif); font-weight: 600; font-size: 15.5px; }
+.oq-multi-uz { color: var(--o-uz); font-size: 13px; font-weight: 600; }
+.oq-multi-g { color: var(--o-mute); font-size: 12.5px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+.oq-cands { display: flex; flex-direction: column; gap: 8px; }
+.oq-cand { text-align: left; border: 1px solid var(--o-line); background: var(--o-card); border-radius: 13px; padding: 12px 16px; cursor: pointer; color: var(--o-ink); transition: border-color .13s; }
+.oq-cand:hover { border-color: var(--o-acc); }
+.oq-cand-t { display: flex; align-items: center; gap: 9px; }
+.oq-cand-w { font-family: var(--o-serif); font-size: 19px; font-weight: 600; }
+.oq-pos { color: var(--o-mute); font-size: 12px; font-style: italic; }
+.oq-approx { color: var(--o-mute); font-size: 13px; }
+.oq-cand-g { color: var(--o-ink2); font-size: 13.5px; margin-top: 4px; line-height: 1.5; }
+
+.oq-none { padding: 30px 0; }
+.oq-none h2 { font-family: var(--o-serif); font-size: 28px; margin: 0 0 8px; }
+.oq-none p { color: var(--o-ink2); }
+
+@media (max-width: 900px) {
+  .oq-brand span { display: none; }
+  .oq-train { display: none; }
+  .oq-cols, .oq-multi { grid-template-columns: 1fr; }
+}
+.oq-note { font-family: var(--font); font-size: 15px; font-weight: 500; opacity: .85; }
+
+/* kuchliroq so'zlar bloki — tarjima ostida */
+.oq-upbox { margin: -6px 0 22px; padding: 14px 18px 12px; border-radius: 14px; background: var(--o-acc-soft); border: 1px solid var(--o-acc-line); }
+.oq-upbox-h { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.oq-upbox-t { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--o-acc); }
+.oq-upbox-t svg { align-self: center; }
+.oq-upbox-h small { color: var(--o-mute); font-size: 12.5px; }
+.oq-uprow { display: grid; grid-template-columns: minmax(150px, 230px) 1fr; gap: 14px; align-items: center; padding: 7px 0; border-top: 1px solid var(--o-acc-line); }
+.oq-uprow:first-of-type { border-top: 0; }
+.oq-uprow-m { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; border: 0; background: none; text-align: left; cursor: pointer; padding: 0; color: var(--o-ink); min-width: 0; }
+.oq-uprow-pos { font-size: 11px; color: var(--o-mute); font-style: italic; }
+.oq-uprow-g { font-size: 13.5px; font-weight: 600; line-height: 1.35; }
+.oq-uprow-m:hover .oq-uprow-g { color: var(--o-acc); }
+.oq-ladder { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.oq-ladder-base { display: inline-flex; align-items: center; gap: 5px; color: var(--o-mute); font-size: 13.5px; }
+.oq-ladder-arr { color: var(--o-acc); font-weight: 700; margin: 0 2px; }
+.oq-upbox .oq-chip.up { background: var(--o-card); border-color: var(--o-acc-line2); font-size: 14.5px; height: 30px; }
+.oq-upbox .oq-more { padding-top: 6px; }
+.oq-uprow-ex { grid-column: 2; margin-top: -2px; font-family: var(--o-serif); font-style: italic; color: var(--o-ink2); font-size: 14px; }
+.oq-tx { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.oq-tx li { padding: 12px 16px; border-radius: 12px; background: var(--o-card); border: 1px solid var(--o-line); }
+.oq-tx-en { font-family: var(--o-serif); font-size: 15.5px; color: var(--o-ink); }
+.oq-tx-uz { margin-top: 3px; color: var(--o-uz); font-size: 14px; font-weight: 500; }
+.oq-tx-ru { margin-top: 3px; color: var(--o-mute); font-size: 13.5px; }
+.oq-easy { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: -4px 0 20px; padding: 0 22px; }
+.oq-easy > span { color: var(--o-mute); font-size: 13px; margin-right: 6px; }
+.oq-via-btn { border: 1px solid var(--o-acc-line); display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; text-align: left; font: inherit; cursor: pointer; }
+.oq-via-btn i { font-style: normal; font-weight: 700; color: var(--o-acc); white-space: nowrap; }
+.oq-chip.nx { cursor: default; opacity: .85; }

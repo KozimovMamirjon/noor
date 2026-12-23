@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- src/brand.jsx dagi ooqi belgisi: 64 birlik + har tomondan 16 birlik zaxira (adaptive icon) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="96" android:viewportHeight="96">
+    <group android:translateX="16" android:translateY="16">
+        <path android:fillColor="#ffffff" android:fillAlpha="0.65" android:pathData="M32,21c-5,-4.5 -12,-5.5 -19,-4v29c7,-1.5 14,-0.5 19,4Z" />
+        <path android:fillColor="#ffffff" android:pathData="M32,21c5,-4.5 12,-5.5 19,-4v29c-7,-1.5 -14,-0.5 -19,4Z" />
+        <path android:fillColor="#4a2fa8" android:pathData="M41.5,27C41.6,30 42.3,32.3 47.5,33C42.3,33.7 41.6,36 41.5,39C41.4,36 40.7,33.7 35.5,33C40.7,32.3 41.4,30 41.5,27Z" />
+    </group>
+</vector>

@@ -1,0 +1,501 @@
+in | A1 | prep: -da, ichida, -dan keyin (vaqt: in an hour) / adv: ichkariga, ichkarida, uyda / adj: urfdagi, modadagi
+have | A1 | verb: ega bo'lmoq (I have — menda bor), yemoq, ichmoq, (have to — -ishi kerak)
+with | A1 | prep: bilan, birga, yordamida
+if | A1 | conj: agar, -sa, ... yoki yo'qligi
+her | A1 | det: uning / pron: uni, unga, undan
+his | A1 | det: uning / pron: uniki
+were | A1 | verb: (be fe'lining ko'plik o'tgan zamon shakli — «edi», «edilar»)
+could | A1 | verb: (can ning o'tgan zamon shakli) qila olardi, mumkin edi, (iltimos: «-a olasizmi?»)
+over | A1 | adj: tugagan, yakunlangan / adv: ustidan, narigi tomonga, qaytadan / prep: ustida, tepasida, ustidan
+much | A1 | det: ko'p / adv: ancha, juda, ko'p / pron: ko'p narsa, ko'pi
+must | A1 | verb: (modal) kerak, shart, majbur / noun: zarur narsa, majburiyat
+around | A1 | prep: atrofida, bo'ylab, taxminan / adv: atrofda, u yoqdan bu yoqqa, orqaga (o'girilib)
+being | A2 | noun: mavjudot, borliq, mavjudlik
+own | A1 | adj: o'z, o'zining, shaxsiy / verb: ega bo'lmoq, egalik qilmoq
+morning | A1 | noun: ertalab, tong, ertalabki vaqt
+brother | A1 | noun: aka, uka, birodar
+myself | A2 | pron: o'zim, o'zimni, o'zimga
+music | A1 | noun: musiqa, kuy
+whatever | A2 | det: har qanday, qanday bo'lmasin / pron: nima bo'lsa ham, nimaiki, har qanday narsa / adv: umuman, hech qanday (inkorda) / intj: menga baribir!, farqi yo'q
+week | A1 | noun: hafta, hafta
+either | B1 | det: ikkisidan biri, har ikki / pron: ikkisidan biri, istalgani / adv: ham (inkorda) / conj: (either ... or — yo ..., yo ...; yoki ... yoki)
+six | A1 | num: olti, oltita / noun: olti, olti raqami
+hair | A1 | noun: soch, tuk, jun
+master | B2 | noun: usta, xo'jayin, ustoz / adj: asosiy, mohir / verb: puxta egallamoq, o'zlashtirmoq
+song | A1 | noun: qo'shiq, ashula
+wedding | A2 | noun: to'y
+birthday | A1 | noun: tug'ilgan kun
+bag | A1 | noun: sumka, xalta, qop / verb: xaltaga solmoq, qoplamoq
+floor | A1 | noun: pol, qavat
+lunch | A1 | noun: tushlik / verb: tushlik qilmoq
+sea | A1 | noun: dengiz
+killer | A2 | noun: qotil / adj: zo'r, ajoyib
+card | A1 | noun: karta, kartochka, otkritka
+seat | A1 | noun: o'rindiq, joy, o'rin / verb: o'tqazmoq, joylashtirmoq
+sake | A2 | noun: (for the sake of — «... uchun, ... haqi»), manfaat
+south | A2 | noun: janub / adj: janubiy / adv: janubga
+north | A2 | noun: shimol / adj: shimoliy / adv: shimolga
+victim | B1 | noun: qurbon, jabrlanuvchi
+kitchen | A1 | noun: oshxona
+risk | B1 | noun: xavf, tavakkal, xatar / verb: tavakkal qilmoq, xavf ostiga qo'ymoq
+gay | B1 | adj: gomoseksual, quvnoq (eskirgan) / noun: gey
+upstairs | B1 | adj: yuqori qavatdagi / adv: yuqori qavatda, yuqori qavatga, tepaga / noun: yuqori qavat
+prince | A1 | noun: shahzoda
+written | B1 | adj: yozma, yozilgan
+itself | A2 | pron: o'zi, o'zini, o'ziga
+neck | A1 | noun: bo'yin
+bird | A1 | noun: qush, qush
+skin | B1 | noun: teri, po'st, po'stloq / verb: terisini shilmoq
+commander | B2 | noun: qo'mondon, komandir
+code | A1 | noun: kod, shifr, kodeks / verb: kod yozmoq, dasturlamoq, shifrlamoq
+hanging | B1 | adj: osilib turgan, osma
+tape | A2 | noun: lenta, yopishqoq lenta, tasma / verb: lenta bilan yopishtirmoq, yozib olmoq
+natural | A2 | adj: tabiiy, tug'ma
+crew | B2 | noun: ekipaj, brigada, jamoa
+monster | B1 | noun: maxluq, yirtqich, yovuz odam / adj: ulkan
+planning | B2 | noun: rejalashtirish, loyihalash
+training | A2 | noun: mashg'ulot, mashq, o'qitish
+character | A1 | noun: personaj, qahramon, fe'l-atvor
+oil | A2 | noun: yog', moy, neft / verb: moylamoq
+discuss | A1 | verb: muhokama qilmoq, gaplashmoq, bahslashmoq
+sheriff | B1 | noun: sherif
+shirt | A1 | noun: ko'ylak (erkaklar)
+universe | B1 | noun: koinot, olam, borliq
+prefer | A2 | verb: afzal ko'rmoq, ma'qul ko'rmoq, ko'proq yoqtirmoq
+cream | A1 | noun: qaymoq, krem, malham / adj: krem rang
+tie | A2 | noun: galstuk, aloqa, durang / verb: bog'lamoq, boylamoq, durang o'ynamoq
+lately | B1 | adv: keyingi paytda, so'nggi vaqtlarda, yaqinda
+sword | B1 | noun: qilich, qilich, shamshir
+settle | B1 | verb: hal qilmoq, joylashmoq, o'rnashmoq
+staff | A2 | noun: xodimlar, shtat, hassa / verb: xodimlar bilan ta'minlamoq, ishchi kuchi bilan to'ldirmoq
+add | A1 | verb: qo'shmoq, qo'shimcha qilmoq
+finger | B1 | noun: barmoq (qo'l)
+soft | A2 | adj: yumshoq, mayin, past (ovoz)
+loose | A2 | verb: bo'shatmoq, qo'yib yubormoq / adj: bo'sh, keng (kiyim), bo'shagan
+post | A1 | noun: post (internetda), ustun, pochta / verb: post qo'ymoq, e'lon qilmoq, pochta orqali jo'natmoq
+block | A1 | noun: blok, g'o'la, kvartal / verb: to'smoq, bloklamoq, yo'lini to'smoq
+divorce | B2 | noun: ajrashish, ajralish, taloq / verb: ajrashmoq, ajralishmoq
+cheese | A1 | noun: pishloq / intj: (suratga tushayotganda jilmayish uchun aytiladi)
+exciting | A1 | adj: hayajonli, qiziqarli, ajoyib
+subject | A1 | adj: moyil, duchor bo'ladigan, bog'liq / noun: fan, mavzu, ega (grammatika) / verb: duchor qilmoq, bo'ysundirmoq
+revenge | B2 | noun: qasos, intiqom, o'ch / verb: qasos olmoq, o'ch olmoq
+murderer | B1 | noun: qotil
+university | A2 | noun: universitet, universitet
+ocean | B1 | noun: okean
+bless | B1 | verb: duo qilmoq, baraka bermoq, yarlaqamoq / intj: (aksirgan odamga aytiladi: sog' bo'ling)
+complicated | B1 | adj: murakkab, chigal
+avoid | A2 | verb: qochmoq, chetlab o'tmoq, oldini olmoq
+period | A1 | noun: davr, muddat, dars soati / adj: o'sha davrga oid / intj: vassalom!, tamom!
+bath | A1 | noun: vanna, cho'milish, hammom / verb: cho'miltirmoq, cho'milmoq
+assume | B1 | verb: taxmin qilmoq, faraz qilmoq, deb hisoblamoq
+positive | B1 | adj: ijobiy, ishonchi komil, musbat
+scary | B1 | adj: qo'rqinchli, vahimali
+sexy | B2 | adj: jozibador
+golden | A2 | adj: oltin, tillarang, zarrin
+trap | A2 | noun: tuzoq, qopqon / verb: tuzoqqa tushirmoq, qamab qo'ymoq
+hunt | B1 | verb: ov qilmoq, ovlamoq, qidirmoq / noun: ov, qidiruv
+nation | A2 | noun: millat, xalq, davlat
+march | A1 | noun: marsh, yurish, namoyish / verb: marsh qilmoq, saf tortib yurmoq
+freak | B2 | noun: g'alati odam, ashaddiy ishqiboz, g'ayrioddiy narsa / verb: vahimaga tushmoq, o'zini yo'qotmoq / adj: g'ayrioddiy, kutilmagan, g'alati
+talent | A2 | noun: iste'dod, qobiliyat, talant
+central | B1 | adj: markaziy
+monkey | A1 | noun: maymun
+disappear | A2 | verb: g'oyib bo'lmoq, yo'qolmoq
+text | A2 | noun: matn, SMS xabar / verb: SMS yozmoq, xabar yozmoq
+illegal | A2 | adj: noqonuniy, qonunga xilof, taqiqlangan
+holiday | A1 | noun: bayram, ta'til, dam olish / verb: ta'tilni o'tkazmoq
+claim | B1 | noun: da'vo, talab, iddao / verb: da'vo qilmoq, talab qilmoq, iddao qilmoq
+mostly | A2 | adv: asosan, ko'pincha, aksariyat hollarda
+punch | B2 | noun: musht, zarba, teshgich / verb: musht urmoq, urmoq, teshmoq
+fallen | B1 | adj: yiqilgan, qulagan, to'kilgan (barg) / noun: halok bo'lganlar, qurbonlar
+smoking | A1 | adj: tutayotgan, chekuvchi / noun: chekish
+beast | B1 | noun: yirtqich hayvon, hayvon, maxluq
+exact | B1 | adj: aniq, aynan o'sha
+section | A1 | noun: bo'lim, qism, seksiya / verb: bo'lmoq, bo'laklarga ajratmoq
+juice | A1 | noun: sharbat / verb: sharbatini siqib chiqarmoq
+range | A2 | noun: tizma (tog'), diapazon, doira / verb: o'zgarmoq (... dan ... gacha), kezmoq, tizmoq
+ambulance | B1 | noun: tez yordam mashinasi, tez yordam mashinasi, tez yordam
+route | B2 | noun: yo'l, marshrut, yo'nalish / verb: yo'naltirmoq
+zone | A2 | noun: zona, hudud, mintaqa / verb: zonalarga ajratmoq
+sentence | A1 | noun: gap, jumla, hukm / verb: hukm qilmoq
+shadow | A2 | noun: soya, ko'lanka / verb: pinhona kuzatmoq, soya solmoq
+negative | A2 | adj: salbiy, manfiy, inkor / noun: inkor, negativ (foto)
+collect | A1 | verb: yig'moq, to'plamoq, olib ketmoq
+estate | B2 | noun: mulk, ko'chmas mulk, yer-mulk
+politics | B1 | noun: siyosat
+valley | A2 | noun: vodiy
+approach | B2 | verb: yaqinlashmoq, murojaat qilmoq, kirishmoq / noun: yondashuv, yaqinlashish, yo'l
+authority | B1 | noun: hokimiyat, vakolat, obro'
+duck | A2 | verb: engashmoq, boshini egmoq / noun: o'rdak
+flesh | B2 | noun: et, go'sht, mag'iz (mevada)
+reward | B1 | noun: mukofot / verb: mukofotlamoq, taqdirlamoq
+disappointed | A2 | adj: hafsalasi pir bo'lgan, ko'ngli qolgan
+ability | A2 | noun: qobiliyat, layoqat, mahorat
+gee | B1 | intj: voy!, obbo!, e-he!
+violent | A2 | adj: zo'ravon, shiddatli, kuchli
+perform | A2 | verb: bajarmoq, ijro etmoq, chiqish qilmoq
+dozen | B1 | noun: o'n ikkita, dyujina
+dirt | B1 | noun: kir, ifloslik, tuproq
+production | A2 | noun: ishlab chiqarish, spektakl, film yaratish
+struggle | B1 | noun: kurash, qiyinchilik / verb: kurashmoq, qiynalmoq
+article | A1 | noun: maqola, artikl (grammatika), modda (qonunda)
+shy | A1 | adj: uyatchan, tortinchoq / verb: tortinmoq, hurkmoq
+hopefully | B1 | adv: umid qilamanki, umid bilan
+suspicious | B2 | adj: shubhali, shubhalanuvchi
+civil | B1 | adj: fuqarolik, fuqaroviy, xushmuomala
+option | B1 | noun: variant, tanlov, imkoniyat
+charity | B1 | noun: xayriya tashkiloti, xayriya, sadaqa
+reaction | B2 | noun: reaksiya, munosabat, javob
+blast | B2 | noun: portlash, kuchli shamol, zarba / verb: portlatmoq, baland chalmoq, qattiq tanqid qilmoq / intj: attang!, jin ursin!
+self | A1 | pron: o'zi / noun: o'zlik, shaxsiyat
+afterwards | B1 | adv: keyin, so'ngra, shundan keyin
+arrange | B1 | verb: tashkil qilmoq, tartibga solmoq, joylashtirmoq
+tax | B1 | noun: soliq / verb: soliq solmoq
+lifetime | B2 | noun: umr, butun hayot, hayot davomiyligi
+homework | A1 | noun: uy vazifasi, uy ishi
+industry | B1 | noun: sanoat, industriya
+influence | A2 | noun: ta'sir, nufuz / verb: ta'sir qilmoq, ta'sir ko'rsatmoq
+plain | B1 | adj: oddiy, sodda, aniq, ravshan / noun: tekislik
+contest | A1 | noun: musobaqa, tanlov, bahs
+gentle | A2 | adj: muloyim, mayin, yumshoq
+cancel | B1 | verb: bekor qilmoq, o'chirmoq, qisqartirmoq (matematikada) / noun: bekor qilish
+gain | B1 | verb: erishmoq, qo'lga kiritmoq, ortmoq (vazn) / noun: foyda, yutuq, o'sish
+surveillance | B2 | noun: kuzatuv, nazorat
+related | B2 | adj: bog'liq, aloqador, qarindosh
+landing | B2 | noun: qo'nish, zina maydonchasi, qirg'oqqa tushish
+cage | B1 | noun: qafas / verb: qafasga solmoq
+electric | A2 | adj: elektr, elektrli
+satisfied | B1 | adj: mamnun, qoniqqan, rozi
+frozen | B1 | adj: muzlagan, muzlatilgan, qotib qolgan
+hail | B2 | noun: do'l / verb: do'l yog'moq, to'xtatmoq (taksi), olqishlamoq
+festival | A1 | adj: bayram, festival / noun: festival, bayram
+adventure | A2 | noun: sarguzasht
+favourite | A1 | adj: sevimli, eng yaxshi ko'rgan / noun: sevimli narsa, sevimli kishi, favorit
+organization | B1 | noun: tashkilot, tashkil etish, tartib
+prevent | A2 | verb: oldini olmoq, to'sqinlik qilmoq, yo'l qo'ymaslik
+laundry | B2 | noun: kir, yuvilgan kir, kirxona
+fence | A2 | noun: devor, panjara, to'siq / verb: o'rab olmoq, devor bilan to'smoq, qilichbozlik qilmoq
+reveal | A2 | noun: oshkor bo'lish / verb: oshkor qilmoq, fosh qilmoq, ko'rsatmoq
+patrol | B1 | noun: patrul, qorovul / verb: patrullik qilmoq
+complain | A2 | verb: shikoyat qilmoq, noliymoq
+noon | A2 | noun: tush payti, peshin
+photograph | A2 | noun: fotosurat, surat / verb: suratga olmoq
+snap | B2 | noun: qarsillash, tezkor surat / verb: sinmoq, uzilmoq, qarsillatmoq, keskin gapirmoq
+gene | B1 | noun: gen
+august | A1 | adj: ulug'vor, mahobatli
+procedure | B2 | noun: tartib, jarayon, muolaja
+unable | B1 | adj: qila olmaydigan, qodir bo'lmagan
+threatening | B1 | adj: tahdidli, tahdid soluvchi, xavfli
+creepy | B2 | adj: vahimali, qo'rqinchli, g'alati, yoqimsiz
+testify | B2 | verb: guvohlik bermoq, dalolat bermoq
+liver | B1 | noun: jigar
+parent | A1 | noun: ota-ona, ota yoki ona / verb: tarbiyalamoq
+scientist | A1 | noun: olim
+award | A2 | noun: mukofot, sovrin / verb: mukofotlamoq, taqdirlamoq
+invisible | B2 | adj: ko'rinmas, ko'zga ko'rinmaydigan
+jam | A2 | noun: murabbo, jem, tirbandlik / verb: tiqmoq, tiqilib qolmoq
+eternal | B1 | adj: abadiy, mangu, boqiy
+string | A2 | noun: ip, tor (cholg'u), qator, silsila / verb: ipga tizmoq
+abuse | B2 | noun: suiiste'mol, zo'ravonlik, haqorat / verb: suiiste'mol qilmoq, xo'rlamoq, haqorat qilmoq
+maintain | B1 | verb: saqlamoq, qo'llab-quvvatlamoq, ta'mirlab turmoq
+net | B1 | noun: to'r, internet (the Net) / verb: to'r bilan tutmoq, sof foyda olmoq / adj: sof, netto
+praise | B1 | noun: maqtov, olqish / verb: maqtamoq, olqishlamoq
+assignment | B1 | noun: topshiriq, vazifa, uy vazifasi
+ambassador | B2 | noun: elchi
+expression | A2 | noun: ifoda, ibora, yuz ifodasi
+cable | B2 | noun: kabel, sim arqon
+slide | B2 | verb: sirpanmoq, toymoq, surmoq / noun: tepalikdan tushish (bolalar), slayd, pasayish
+magical | B1 | adj: sehrli, afsonaviy, mo'jizaviy
+battery | A2 | noun: batareya, akkumulyator
+abandon | B1 | verb: tashlab ketmoq, voz kechmoq, tark etmoq / noun: beparvolik
+soil | B2 | noun: tuproq, yer / verb: iflos qilmoq, kir qilmoq
+function | B1 | noun: vazifa, funksiya / verb: ishlamoq, vazifasini bajarmoq
+satellite | B1 | noun: sun'iy yo'ldosh, yo'ldosh (sayyora)
+pub | B1 | noun: pab, pivoxona
+basis | B1 | noun: asos, negiz, zamin
+patch | B2 | noun: yamoq, dog', parcha / verb: yamamoq, tuzatmoq
+delighted | B1 | adj: juda xursand, mamnun
+marine | B1 | adj: dengiz, dengizga oid / noun: dengiz piyodasi (askar)
+abroad | A2 | adv: chet elda, chet elga, xorijda / noun: xorij
+advanced | A2 | adj: ilg'or, yuqori darajadagi, murakkab
+region | B1 | noun: mintaqa, hudud, viloyat
+tragic | B1 | adj: fojiali, ayanchli
+traditional | A2 | adj: an'anaviy
+tool | A1 | noun: asbob, vosita
+gently | B2 | adv: muloyimlik bilan, ohista, yumshoqlik bilan
+bacon | B1 | noun: bekon (cho'chqa go'shti)
+polite | A2 | adj: odobli, xushmuomala, muloyim
+potato | A1 | noun: kartoshka
+parade | B2 | noun: parad, namoyish, bayram yurishi / verb: safda yurmoq, ko'z-ko'z qilmoq
+cherry | B2 | noun: olcha, gilos / adj: olchali, olcharang
+specifically | B2 | adv: aynan, maxsus, aniqrog'i
+combination | B1 | noun: birikma, kombinatsiya, uyg'unlik
+nap | B1 | verb: mizg'imoq, qisqa uxlamoq / noun: mizg'ish, qisqa uyqu
+alike | B1 | adj: o'xshash, bir xil / adv: bir xilda, birdek
+unexpected | B1 | adj: kutilmagan, tasodifiy
+electronic | B1 | adj: elektron
+tissue | B1 | noun: qog'oz salfetka, to'qima (organizmda)
+stare | B1 | verb: tikilmoq, tikilib qaramoq / noun: tikilib qarash, qadalgan nigoh
+advise | A2 | verb: maslahat bermoq, tavsiya qilmoq
+lamp | A2 | noun: chiroq, lampa
+arrow | B1 | noun: kamon o'qi, strelka (yo'nalish belgisi)
+lip | A2 | noun: lab, chet (idishning)
+react | B1 | verb: javob bermoq, munosabat bildirmoq, reaksiyaga kirishmoq / noun: reaksiya
+silk | B1 | noun: ipak, shoyi
+content | B2 | adj: mamnun, rozi, qanoatlangan / noun: mazmun, tarkib, kontent / verb: qanoatlantirmoq, mamnun qilmoq
+swell | B1 | verb: shishmoq, bo'rtmoq, ko'paymoq / noun: to'lqin, shishish / adj: ajoyib, zo'r
+significant | A2 | adj: muhim, ahamiyatli, sezilarli
+quote | B2 | noun: iqtibos, sitata / verb: iqtibos keltirmoq, so'zini keltirmoq
+envelope | A2 | noun: konvert
+sum | A1 | noun: summa, yig'indi, miqdor / verb: qo'shmoq, yakunlamoq, xulosa qilmoq
+rhythm | A2 | noun: ritm, marom
+cooperate | B2 | verb: hamkorlik qilmoq, birga ishlamoq
+eleven | A1 | num: o'n bir, o'n bir / noun: o'n bir, o'n bir kishilik jamoa
+certificate | B2 | noun: sertifikat, guvohnoma, shahodatnoma
+filling | B1 | adj: to'yimli / noun: ichi, qiyma, plomba
+neat | B2 | adj: ozoda, tartibli, zo'r / intj: zo'r!, ajoyib!
+risky | B2 | adj: xavfli, tavakkalli
+ritual | B2 | adj: marosimga oid, odat tusiga kirgan / noun: marosim, odat, udum
+institute | B1 | noun: institut
+helpless | B1 | adj: ojiz, nochor, yordamsiz
+overcome | B1 | verb: yengmoq, bartaraf etmoq, yengib o'tmoq / adj: his-tuyg'uga berilgan, o'zini yo'qotgan
+strict | A1 | adj: qattiqqo'l, qat'iy, talabchan
+locate | B1 | verb: topmoq, aniqlamoq, joylashtirmoq
+sunset | B1 | noun: quyosh botishi, shom
+handy | B1 | adj: qulay, foydali, epchil
+genetic | B1 | adj: genetik, irsiy
+affection | B1 | noun: mehr, muhabbat, iliqlik
+daylight | A2 | noun: kunduzgi yorug'lik, kun yorug'i
+breeze | A2 | noun: shabada / verb: bemalol o'tib ketmoq
+furious | B2 | adj: g'azablangan, jahli chiqqan, shiddatli
+confusing | B1 | adj: chalkash, tushunarsiz, chalg'ituvchi
+hockey | A2 | noun: xokkey
+honesty | B1 | noun: halollik, rostgo'ylik
+mill | B2 | noun: tegirmon, fabrika / verb: un qilmoq, tegirmonda tortmoq
+flood | A2 | noun: suv toshqini, toshqin, sel / verb: suv bosmoq, toshmoq
+bully | B2 | noun: zo'ravon, bezori / verb: zo'ravonlik qilmoq, qo'rqitmoq, kamsitmoq
+spill | A2 | verb: to'kmoq, to'kilmoq, sochmoq / noun: to'kilish, oqib chiqish
+dime | B2 | noun: o'n sentlik tanga
+disappoint | B1 | verb: hafsalasini pir qilmoq, ko'nglini qoldirmoq, umidini puchga chiqarmoq
+column | A2 | noun: ustun, rukn (gazetada)
+dreadful | B2 | adj: dahshatli, juda yomon, qo'rqinchli
+chemistry | B1 | noun: kimyo
+dialogue | B1 | noun: dialog, muloqot, suhbat / verb: muloqot qilmoq
+logic | B1 | noun: mantiq
+essential | B1 | adj: muhim, zarur, asosiy / noun: eng zarur narsa, asosiy narsa
+resort | B1 | noun: kurort, dam olish maskani, chora
+versus | B2 | prep: ...ga qarshi, ...ga nisbatan
+runway | B1 | noun: uchish-qo'nish yo'lagi, podium
+possessed | B2 | adj: jin chalgan, ega bo'lgan, telba
+fog | A2 | noun: tuman / verb: tuman bosmoq, xiralashmoq
+gesture | B1 | noun: imo-ishora, qo'l harakati, e'tibor belgisi / verb: imo-ishora qilmoq
+creek | B2 | noun: soy, irmoq, jilg'a
+educated | B2 | adj: o'qimishli, ma'lumotli, bilimli
+bean | A1 | noun: loviya, don (kofe)
+portrait | A2 | noun: portret, tasvir
+medium | B1 | noun: vosita, muhit, folbin (ruhlar bilan gaplashuvchi) / adj: o'rta, o'rtacha
+involve | B1 | verb: jalb qilmoq, o'z ichiga olmoq, aralashtirmoq
+revolutionary | B2 | adj: inqilobiy / noun: inqilobchi
+reunion | A2 | noun: qayta uchrashuv, uchrashuv, qayta birlashish
+anxiety | B1 | noun: xavotir, tashvish, bezovtalik
+dot | B1 | noun: nuqta, dog', chipor
+pastor | B2 | noun: pastor, ruhoniy (nasroniylarda)
+bartender | B2 | noun: barmen
+translation | B2 | noun: tarjima
+backyard | B2 | noun: orqa hovli, hovli
+pudding | B2 | noun: puding, shirinlik
+lodge | B1 | noun: kichik uy, ovchilar uychasi
+dam | A2 | noun: to'g'on, damba / verb: to'g'on qurmoq, to'smoq
+parliament | B2 | noun: parlament
+flee | B2 | verb: qochmoq
+organic | B1 | adj: organik, tabiiy (kimyoviy moddalarsiz)
+expedition | B2 | noun: ekspeditsiya, ilmiy safar
+substance | B2 | noun: modda, mohiyat
+custom | A2 | noun: odat, urf-odat / adj: buyurtma asosida qilingan
+unnecessary | A2 | adj: keraksiz, ortiqcha
+grain | B2 | noun: don, g'alla, zarra
+rival | B2 | noun: raqib / adj: raqobatdosh, raqib / verb: tenglashmoq, raqobat qilmoq
+frequency | B1 | noun: chastota, takrorlanish tezligi, tez-tezlik
+pasta | A2 | noun: makaron, pasta (italyancha taom)
+disco | A2 | noun: diskoteka, disko (musiqa uslubi)
+additional | A2 | adj: qo'shimcha
+pine | B2 | noun: qarag'ay / verb: juda sog'inmoq, sog'inchdan ezilmoq
+zip | B2 | noun: zamok (kiyimda), molniya / verb: zamogini yopmoq, juda tez o'tmoq
+mechanic | B1 | noun: mexanik, usta (mashina)
+swan | B2 | noun: oqqush
+buyer | B1 | noun: xaridor, sotib oluvchi
+meter | A2 | noun: metr, hisoblagich, o'lchagich / verb: hisoblagich bilan o'lchamoq
+cheque | A2 | noun: chek
+frighten | A2 | verb: qo'rqitmoq, cho'chitmoq
+horizon | B1 | noun: ufq
+occupation | A2 | noun: kasb, mashg'ulot, bosib olish
+terminal | B1 | noun: terminal, aerovokzal, oxirgi bekat / adj: davosiz (kasallik), oxirgi bosqichdagi
+lid | B2 | noun: qopqoq
+definition | B1 | noun: ta'rif, izoh
+attraction | B1 | noun: diqqatga sazovor joy, jozibadorlik, tortishish
+quarrel | B2 | noun: janjal, urish, nizo / verb: janjallashmoq, urishmoq
+sensation | B1 | noun: sezgi, his, shov-shuv
+intellectual | B2 | adj: aqliy, intellektual, ziyoli / noun: ziyoli, intellektual
+queer | B2 | adj: g'alati, g'ayrioddiy
+mother-in-law | B2 | noun: qaynona
+runner | A2 | noun: yuguruvchi, chopar
+hardware | B2 | noun: kompyuter qurilmalari, apparat ta'minoti, temir-tersak buyumlar
+rail | B1 | noun: rels, tutqich, panjara
+onion | A2 | noun: piyoz
+competitive | B1 | adj: raqobatbardosh, raqobatga asoslangan, g'alabaga intiluvchan
+transportation | B1 | noun: transport, tashish
+ruler | A1 | noun: chizg'ich, hukmdor, lineyka
+splash | B2 | noun: chapillash, sachragan suyuqlik, sachratish / verb: sachratmoq, sachramoq
+hospitality | B2 | noun: mehmondo'stlik, mehmonnavozlik
+involvement | B2 | noun: ishtirok, aralashganlik, jalb etilish
+chancellor | B2 | noun: kansler
+context | A2 | noun: kontekst, vaziyat, matn mazmuni
+dorm | B2 | noun: yotoqxona
+await | B2 | verb: kutmoq
+sew | A2 | verb: tikmoq
+pentagon | B2 | noun: beshburchak
+currency | B1 | noun: valyuta, pul birligi
+artery | B2 | noun: arteriya
+heating | A2 | noun: isitish, isitish tizimi
+fisherman | A2 | noun: baliqchi
+scholar | B1 | noun: olim, stipendiat
+toothbrush | A2 | noun: tish cho'tkasi
+cabbage | B1 | noun: karam
+bun | B2 | noun: bulochka, turmaklangan soch
+greeting | B1 | noun: salomlashish, salom, tabrik
+skilled | B2 | adj: malakali, mohir, mahoratli
+superstar | A2 | noun: superyulduz, juda mashhur yulduz
+secondly | B2 | adv: ikkinchidan
+catastrophe | B2 | noun: falokat, halokat, katastrofa
+biscuit | A1 | noun: pechenye
+reef | B1 | noun: rif, suv osti qoyalari
+pupil | B1 | noun: o'quvchi, shogird, ko'z qorachig'i
+arch | B2 | noun: arka, ravoq, toq / verb: egmoq, yoy shaklida bukmoq
+sidewalk | B1 | noun: yo'lka, trotuar
+nod | B2 | verb: bosh irg'amoq / noun: bosh irg'ash
+invade | A2 | verb: bostirib kirmoq, bosib olmoq
+consequence | A2 | noun: oqibat, natija, ahamiyat
+meaningful | B1 | adj: ma'noli, mazmunli, ahamiyatli
+spelling | B1 | noun: imlo, yozilish
+dye | B2 | noun: bo'yoq / verb: bo'yamoq
+cowardly | B2 | adj: qo'rqoq, qo'rqoqlarcha
+whichever | B1 | det: qaysi bo'lmasin, qaysi biri / pron: qaysi birini
+pineapple | B1 | noun: ananas
+housewife | B2 | noun: uy bekasi
+spiral | B1 | noun: spiral / adj: spiral shaklidagi, burama / verb: aylanib harakatlanmoq, nazoratsiz o'sib ketmoq
+captive | B2 | noun: asir, tutqun, bandi / adj: asirga olingan, qamalgan
+mosquito | B1 | noun: chivin, iskabtopar
+lunchtime | A2 | noun: tushlik vaqti
+boredom | B1 | noun: zerikish, diqqinafaslik
+crater | B2 | noun: krater, chuqur
+sparrow | B2 | noun: chumchuq
+raspberry | B1 | noun: malina, malina / adj: malinali
+conquest | B2 | noun: istilo, fath, bosib olish
+wrapping | B1 | noun: o'rov, o'raydigan qog'oz
+rural | B2 | adj: qishloq, qishloqqa oid
+circumstance | B2 | noun: vaziyat, sharoit, holat
+babysit | B1 | verb: bolaga qarab turmoq (ota-onasi yo'qligida)
+middle-aged | B1 | adj: o'rta yoshli
+drought | B2 | noun: qurg'oqchilik
+applaud | B1 | verb: qarsak chalmoq, olqishlamoq
+paragraph | A1 | noun: xatboshi, abzats, paragraf
+landlady | B2 | noun: uy bekasi (uyni ijaraga beruvchi ayol)
+progressive | A2 | adj: ilg'or, taraqqiyparvar, izchil ortib boruvchi / noun: ilg'or fikrli odam
+sticker | B1 | noun: yopishtiriladigan rasm, stiker, yorliq
+analyst | B2 | noun: tahlilchi, analitik
+organism | B1 | noun: organizm
+dictator | B2 | noun: diktator
+microscope | B2 | noun: mikroskop
+trader | B2 | noun: savdogar, treyder
+cola | A2 | noun: kola (gazli ichimlik)
+obedience | B2 | noun: itoat, itoatkorlik, bo'ysunish
+helper | B2 | noun: yordamchi, ko'makchi
+agricultural | B1 | adj: qishloq xo'jaligiga oid, dehqonchilikka oid
+cassette | A2 | noun: kasseta
+pilgrim | A2 | noun: ziyoratchi, hoji
+stingy | B2 | adj: ziqna, xasis, qurumsoq
+uncertainty | B1 | noun: noaniqlik, ishonchsizlik, ikkilanish
+participation | B2 | noun: ishtirok, ishtirok etish, qatnashish
+export | B2 | adj: eksportga oid / noun: eksport, chetga chiqariladigan mol / verb: eksport qilmoq, chetga chiqarmoq
+parental | B1 | adj: ota-onaga oid, ota-onalik
+latter | B2 | adj: keyingi, ikkinchi (ikkitadan), oxirgi / noun: ikkinchisi (aytilgan ikkitadan)
+knit | B1 | verb: to'qimoq, jipslashtirmoq
+genre | B2 | noun: janr, tur
+wondrous | B2 | adj: ajoyib, mo'jizaviy, hayratlanarli
+residential | B1 | adj: turar joy, aholi yashaydigan
+audit | B2 | noun: audit, moliyaviy tekshiruv
+stride | B2 | verb: katta qadam bilan yurmoq / noun: katta qadam, yutuq
+actively | B2 | adv: faol, faollik bilan
+genetics | B1 | noun: genetika
+punctual | B2 | adj: vaqtga rioya qiladigan, o'z vaqtida keladigan
+rebellious | B2 | adj: isyonkor, itoatsiz, bo'ysunmas
+shoplifting | B2 | noun: do'kondan o'g'irlash
+thermometer | B2 | noun: termometr, harorat o'lchagich
+murmur | B2 | noun: shivirlash, shildirash / verb: shivirlamoq, g'o'ldiramoq, shildiramoq
+migration | B2 | noun: migratsiya, ko'chish
+concession | B2 | noun: yon berish, imtiyoz, chegirma
+sightseeing | A2 | noun: diqqatga sazovor joylarni tomosha qilish, shahar aylanish
+calculation | B1 | noun: hisoblash, hisob-kitob
+traveller | A2 | noun: sayohatchi, sayyoh, yo'lovchi
+specialize | B1 | verb: ixtisoslashmoq, mutaxassislashmoq
+preservation | B1 | noun: saqlash, asrash, muhofaza qilish
+visually | B1 | adv: ko'rish orqali, vizual tarzda, ko'rinish jihatidan
+stylist | B2 | noun: stilist, sartarosh, uslub ustasi
+width | B2 | noun: kenglik, en
+newscaster | B2 | noun: yangiliklar boshlovchisi, diktor
+astronomer | B1 | noun: astronom, munajjim olim, falakiyotshunos
+geology | B1 | noun: geologiya
+toothache | A2 | noun: tish og'rig'i
+cooker | A2 | noun: plita, gaz plita, ovqat pishirgich
+overcoat | B2 | noun: palto
+uneven | B2 | adj: notekis, g'adir-budur, teng bo'lmagan
+roundabout | A2 | adj: aylanma, bilvosita / noun: aylanma chorraha, karusel
+lecturer | B2 | noun: ma'ruzachi, universitet o'qituvchisi
+typhoid | B2 | noun: ich terlama / adj: ich terlamaga oid
+voter | B2 | noun: saylovchi
+flunk | B1 | verb: imtihondan yiqilmoq, yiqitmoq
+corona | B2 | noun: koronavirus, quyosh toji
+nomad | B2 | noun: ko'chmanchi / adj: ko'chmanchi
+mumble | B2 | verb: ming'irlamoq, g'o'ldiramoq / noun: ming'irlash, g'o'ldirash
+hemp | B2 | noun: kanop
+mastery | B2 | noun: mahorat, puxta egallash, hukmronlik
+legislative | B2 | adj: qonun chiqaruvchi, qonunchilikka oid
+stair | A2 | noun: zinapoya, zina pog'onasi
+photocopy | B1 | noun: nusxa, fotonusxa / verb: nusxa ko'chirmoq
+pave | B2 | verb: tosh yotqizmoq, yo'l qoplamoq
+economist | B2 | noun: iqtisodchi
+subtract | B2 | verb: ayirmoq, olib tashlamoq
+bookcase | A2 | noun: kitob javoni, kitob shkafi
+stopwatch | B2 | noun: sekundomer
+ecology | B1 | noun: ekologiya
+statesman | B2 | noun: davlat arbobi
+amplifier | B2 | noun: kuchaytirgich, ovoz kuchaytirgich
+nightlife | B1 | noun: tungi hayot, tungi ko'ngilochar hayot
+blurt | B2 | verb: o'ylamay aytib yubormoq, og'zidan chiqarib yubormoq
+dustbin | B1 | noun: axlat qutisi, chiqindi qutisi
+broadcaster | B2 | noun: teleradiokompaniya, boshlovchi, diktor
+flax | B2 | noun: zig'ir
+impressionist | B2 | noun: impressionist (rassom), parodist, taqlidchi
+rectangular | B2 | adj: to'g'ri to'rtburchakli, to'rtburchak
+underline | A1 | noun: tagiga chizilgan chiziq / verb: tagiga chizmoq, ta'kidlamoq
+broadband | B2 | noun: keng polosali internet, tezkor internet
+outgrow | B2 | verb: kichkina kelib qolmoq (kiyim), o'sib ketmoq, ulg'ayib tashlamoq
+hairdryer | B1 | noun: fen
+hand-held | B1 | adj: qo'lda ushlab ishlatiladigan, ixcham
+worldview | B2 | noun: dunyoqarash, dunyoqarash
+self-service | B1 | adj: o'ziga o'zi xizmat ko'rsatadigan, o'z-o'ziga xizmat ko'rsatiladigan / noun: o'ziga o'zi xizmat ko'rsatish
+infinitive | B1 | noun: fe'lning noaniq shakli, infinitiv
+prefix | B1 | noun: old qo'shimcha, prefiks
+tablespoon | A2 | noun: osh qoshiq
+gaol | B1 | noun: qamoqxona / verb: qamamoq
+polity | B2 | noun: davlat tuzumi, siyosiy tuzilma, davlat
+deforestation | B2 | noun: o'rmonlarni kesib yo'q qilish, o'rmonsizlanish
+armful | B2 | noun: bir quchoq
+thickly | B2 | adv: qalin qilib, quyuq, zich
+aborigine | B1 | noun: Avstraliya tub aholisi vakili, aborigen
+latecomer | B1 | noun: kechikib kelgan odam
+wallboard | B2 | noun: devor plitasi, gipsokarton
+drapery | B2 | noun: burma mato, darparda
+preindustrial | B2 | adj: sanoatlashuvdan oldingi
+prejudge | B2 | verb: oldindan hukm chiqarmoq, bilmay turib baho bermoq
+countrywide | B2 | adj: mamlakat miqyosidagi / adv: butun mamlakat bo'ylab

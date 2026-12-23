@@ -1,0 +1,3642 @@
+{
+ "underground": {
+  "adj": [
+   "yer osti",
+   "maxfiy",
+   "yashirin"
+  ],
+  "adv": [
+   "yer ostida",
+   "yashirincha"
+  ],
+  "n": [
+   "metro",
+   "yer osti",
+   "yashirin harakat"
+  ]
+ },
+ "beef": {
+  "n": [
+   "mol go'shti"
+  ],
+  "v": [
+   "noliymoq",
+   "shikoyat qilmoq"
+  ]
+ },
+ "identify": {
+  "v": [
+   "aniqlamoq",
+   "tanimoq",
+   "shaxsini aniqlamoq"
+  ]
+ },
+ "surveillance": {
+  "n": [
+   "kuzatuv",
+   "nazorat"
+  ]
+ },
+ "routine": {
+  "n": [
+   "kun tartibi",
+   "odatiy ish",
+   "tartib"
+  ],
+  "adj": [
+   "odatiy",
+   "kundalik",
+   "muntazam"
+  ]
+ },
+ "underneath": {
+  "adv": [
+   "ostida",
+   "pastda"
+  ],
+  "prep": [
+   "ostida",
+   "tagida"
+  ],
+  "adj": [
+   "pastki",
+   "ostki"
+  ]
+ },
+ "reckon": {
+  "v": [
+   "hisoblamoq",
+   "o'ylamoq",
+   "taxmin qilmoq"
+  ]
+ },
+ "incredibly": {
+  "adv": [
+   "aql bovar qilmas darajada",
+   "nihoyatda",
+   "juda"
+  ]
+ },
+ "chill": {
+  "n": [
+   "sovuq",
+   "salqinlik",
+   "titroq"
+  ],
+  "adj": [
+   "salqin",
+   "sovuq"
+  ],
+  "v": [
+   "sovutmoq",
+   "dam olmoq"
+  ]
+ },
+ "oscar": {
+  "n": [
+   "Oskar (kino mukofoti)"
+  ]
+ },
+ "bug": {
+  "n": [
+   "hasharot",
+   "qo'ng'iz",
+   "xato (dasturda)",
+   "yashirin mikrofon"
+  ],
+  "v": [
+   "bezor qilmoq",
+   "jonga tegmoq"
+  ]
+ },
+ "spirits": {
+  "n": [
+   "spirtli ichimliklar",
+   "kayfiyat",
+   "ruhlar"
+  ]
+ },
+ "stake": {
+  "n": [
+   "qoziq",
+   "ulush",
+   "tikilgan pul"
+  ],
+  "v": [
+   "qoziq qoqmoq",
+   "pul tikmoq",
+   "tavakkal qilmoq"
+  ]
+ },
+ "doorbell": {
+  "n": [
+   "eshik qo'ng'irog'i"
+  ]
+ },
+ "proceed": {
+  "v": [
+   "davom etmoq",
+   "oldinga yurmoq",
+   "kirishmoq"
+  ]
+ },
+ "bail": {
+  "n": [
+   "garov puli",
+   "kafillik"
+  ],
+  "v": [
+   "garov bilan ozod qilmoq",
+   "tashlab ketmoq"
+  ]
+ },
+ "recording": {
+  "n": [
+   "yozuv",
+   "yozib olish",
+   "audioyozuv"
+  ]
+ },
+ "loaded": {
+  "adj": [
+   "yuklangan",
+   "to'la",
+   "o'qlangan",
+   "boy"
+  ]
+ },
+ "injured": {
+  "adj": [
+   "jarohatlangan",
+   "yarador",
+   "shikastlangan"
+  ]
+ },
+ "pet": {
+  "n": [
+   "uy hayvoni",
+   "erka",
+   "sevimli"
+  ],
+  "v": [
+   "silamoq",
+   "erkalamoq"
+  ],
+  "adj": [
+   "sevimli",
+   "uy (hayvoni)"
+  ]
+ },
+ "awkward": {
+  "adj": [
+   "noqulay",
+   "beso'naqay",
+   "qo'pol",
+   "xijolatli"
+  ]
+ },
+ "pattern": {
+  "n": [
+   "naqsh",
+   "andaza",
+   "qolip",
+   "qonuniyat"
+  ],
+  "v": [
+   "naqsh solmoq",
+   "andaza asosida qilmoq"
+  ]
+ },
+ "filthy": {
+  "adj": [
+   "juda iflos",
+   "kir",
+   "jirkanch"
+  ]
+ },
+ "concentrate": {
+  "v": [
+   "diqqatni jamlamoq",
+   "to'plamoq",
+   "quyuqlashtirmoq"
+  ],
+  "n": [
+   "konsentrat",
+   "quyultirilgan modda"
+  ]
+ },
+ "someplace": {
+  "adv": [
+   "qayerdadir",
+   "biror joyda"
+  ],
+  "n": [
+   "biror joy"
+  ]
+ },
+ "basic": {
+  "adj": [
+   "asosiy",
+   "oddiy",
+   "boshlang'ich"
+  ],
+  "n": [
+   "asoslar"
+  ]
+ },
+ "pleasant": {
+  "adj": [
+   "yoqimli",
+   "xush",
+   "maroqli"
+  ]
+ },
+ "cliff": {
+  "n": [
+   "qoya",
+   "jarlik",
+   "tik qoya"
+  ]
+ },
+ "average": {
+  "n": [
+   "o'rtacha",
+   "o'rtacha qiymat"
+  ],
+  "adj": [
+   "o'rtacha",
+   "oddiy"
+  ],
+  "v": [
+   "o'rtacha hisoblamoq",
+   "o'rtacha tashkil qilmoq"
+  ]
+ },
+ "ease": {
+  "n": [
+   "osonlik",
+   "yengillik",
+   "erkinlik"
+  ],
+  "v": [
+   "yengillashtirmoq",
+   "kamaytirmoq",
+   "tinchlantirmoq"
+  ]
+ },
+ "interrupt": {
+  "v": [
+   "gapini bo'lmoq",
+   "to'xtatmoq",
+   "xalal bermoq"
+  ],
+  "n": [
+   "uzilish"
+  ]
+ },
+ "beep": {
+  "n": [
+   "signal",
+   "chiyillash"
+  ],
+  "v": [
+   "signal chalmoq",
+   "chiyillamoq"
+  ]
+ },
+ "starving": {
+  "adj": [
+   "och",
+   "ochlikdan o'layotgan",
+   "juda och"
+  ]
+ },
+ "fetch": {
+  "v": [
+   "olib kelmoq",
+   "chaqirib kelmoq"
+  ]
+ },
+ "timing": {
+  "n": [
+   "vaqtni tanlash",
+   "vaqt",
+   "o'z vaqtida qilish"
+  ]
+ },
+ "frozen": {
+  "adj": [
+   "muzlagan",
+   "muzlatilgan",
+   "qotib qolgan"
+  ]
+ },
+ "replace": {
+  "v": [
+   "almashtirmoq",
+   "o'rnini bosmoq",
+   "joyiga qo'ymoq"
+  ]
+ },
+ "skip": {
+  "v": [
+   "o'tkazib yubormoq",
+   "sakramoq",
+   "tashlab ketmoq"
+  ],
+  "n": [
+   "sakrash",
+   "chiqindi konteyneri"
+  ]
+ },
+ "tune": {
+  "n": [
+   "kuy",
+   "ohang"
+  ],
+  "v": [
+   "sozlamoq",
+   "moslamoq"
+  ]
+ },
+ "woo": {
+  "v": [
+   "oshiq bo'lmoq",
+   "ko'nglini olmoq",
+   "o'ziga og'dirmoq"
+  ]
+ },
+ "determined": {
+  "adj": [
+   "qat'iyatli",
+   "qat'iy",
+   "irodali"
+  ]
+ },
+ "unhappy": {
+  "adj": [
+   "baxtsiz",
+   "norozi",
+   "xafa"
+  ]
+ },
+ "booth": {
+  "n": [
+   "kabina",
+   "do'kon (rasta)",
+   "budka"
+  ]
+ },
+ "pour": {
+  "v": [
+   "quymoq",
+   "to'kmoq",
+   "jala quymoq"
+  ],
+  "n": [
+   "quyish"
+  ]
+ },
+ "packed": {
+  "adj": [
+   "gavjum",
+   "liq to'la",
+   "qadoqlangan",
+   "yig'ilgan"
+  ]
+ },
+ "wrap": {
+  "v": [
+   "o'ramoq",
+   "qadoqlamoq"
+  ],
+  "n": [
+   "o'ram",
+   "lavash (o'ram)",
+   "ro'mol"
+  ]
+ },
+ "behalf": {
+  "n": [
+   "nomidan (on behalf of)",
+   "manfaati"
+  ]
+ },
+ "beside": {
+  "prep": [
+   "yonida",
+   "yonma-yon",
+   "qatorida"
+  ],
+  "adv": [
+   "yonida"
+  ]
+ },
+ "motive": {
+  "n": [
+   "sabab",
+   "motiv",
+   "niyat"
+  ]
+ },
+ "dealer": {
+  "n": [
+   "sotuvchi",
+   "diler",
+   "karta tarqatuvchi"
+  ]
+ },
+ "defendant": {
+  "n": [
+   "sudlanuvchi",
+   "javobgar"
+  ]
+ },
+ "backup": {
+  "n": [
+   "zaxira",
+   "yordam",
+   "zaxira nusxa"
+  ],
+  "adj": [
+   "zaxira",
+   "ehtiyot"
+  ]
+ },
+ "ouch": {
+  "intj": [
+   "voy!",
+   "uh!"
+  ]
+ },
+ "nearby": {
+  "adj": [
+   "yaqindagi",
+   "yaqin"
+  ],
+  "adv": [
+   "yaqinda",
+   "yaqin atrofda"
+  ]
+ },
+ "unlike": {
+  "adj": [
+   "o'xshamagan",
+   "har xil"
+  ],
+  "prep": [
+   "farqli o'laroq",
+   "-dan farqli"
+  ]
+ },
+ "thus": {
+  "adv": [
+   "shunday qilib",
+   "shu tariqa",
+   "demak"
+  ]
+ },
+ "developed": {
+  "adj": [
+   "rivojlangan",
+   "taraqqiy etgan"
+  ]
+ },
+ "favourite": {
+  "adj": [
+   "sevimli",
+   "eng yoqtirgan"
+  ],
+  "n": [
+   "sevimli narsa",
+   "erka",
+   "favorit"
+  ]
+ },
+ "dropping": {
+  "n": [
+   "tushish",
+   "tashlash",
+   "go'ng (hayvon)"
+  ]
+ },
+ "downtown": {
+  "adj": [
+   "shahar markazidagi"
+  ],
+  "adv": [
+   "shahar markaziga",
+   "shahar markazida"
+  ],
+  "n": [
+   "shahar markazi"
+  ]
+ },
+ "pit": {
+  "n": [
+   "chuqur",
+   "o'ra",
+   "danak",
+   "kon"
+  ],
+  "v": [
+   "danagini olmoq",
+   "qarshi qo'ymoq"
+  ]
+ },
+ "rotten": {
+  "adj": [
+   "chirigan",
+   "aynigan",
+   "yomon"
+  ]
+ },
+ "meantime": {
+  "adv": [
+   "shu orada",
+   "bu vaqt ichida"
+  ]
+ },
+ "exam": {
+  "n": [
+   "imtihon"
+  ]
+ },
+ "earl": {
+  "n": [
+   "graf (ingliz zodagoni)"
+  ]
+ },
+ "frame": {
+  "n": [
+   "ramka",
+   "rom",
+   "karkas",
+   "kadr"
+  ],
+  "v": [
+   "ramkaga solmoq",
+   "tuhmat qilmoq",
+   "shakllantirmoq"
+  ]
+ },
+ "testing": {
+  "n": [
+   "sinov",
+   "tekshiruv",
+   "test o'tkazish"
+  ]
+ },
+ "prevent": {
+  "v": [
+   "oldini olmoq",
+   "to'sqinlik qilmoq",
+   "yo'l qo'ymaslik"
+  ]
+ },
+ "cooper": {
+  "n": [
+   "bochkasoz"
+  ]
+ },
+ "sample": {
+  "n": [
+   "namuna",
+   "tanlanma"
+  ],
+  "v": [
+   "tatib ko'rmoq",
+   "sinab ko'rmoq",
+   "namuna olmoq"
+  ]
+ },
+ "strip": {
+  "n": [
+   "tasma",
+   "bo'lak",
+   "yo'lak"
+  ],
+  "v": [
+   "yechintirmoq",
+   "yechinmoq",
+   "shilmoq",
+   "mahrum qilmoq"
+  ]
+ },
+ "buzzing": {
+  "n": [
+   "g'uvillash",
+   "g'ing'illash"
+  ]
+ },
+ "slightly": {
+  "adv": [
+   "biroz",
+   "ozgina",
+   "sal"
+  ]
+ },
+ "produce": {
+  "v": [
+   "ishlab chiqarmoq",
+   "yaratmoq",
+   "taqdim etmoq",
+   "prodyuserlik qilmoq"
+  ],
+  "n": [
+   "mahsulot",
+   "meva-sabzavot"
+  ]
+ },
+ "annoying": {
+  "adj": [
+   "zeriktiradigan",
+   "jonga tegadigan",
+   "g'ashga tegadigan"
+  ]
+ },
+ "judgment": {
+  "n": [
+   "hukm",
+   "fikr",
+   "mulohaza",
+   "sud qarori"
+  ]
+ },
+ "lousy": {
+  "adj": [
+   "yomon",
+   "bema'ni",
+   "sifatsiz"
+  ]
+ },
+ "ward": {
+  "n": [
+   "palata",
+   "vasiylikdagi bola",
+   "tuman (saylov)"
+  ],
+  "v": [
+   "qaytarmoq (xavfni)",
+   "himoya qilmoq"
+  ]
+ },
+ "punk": {
+  "n": [
+   "pank",
+   "bezori"
+  ]
+ },
+ "confident": {
+  "adj": [
+   "o'ziga ishongan",
+   "ishonchli",
+   "amin"
+  ]
+ },
+ "yay": {
+  "intj": [
+   "ura!",
+   "yashasin!"
+  ]
+ },
+ "uncomfortable": {
+  "adj": [
+   "noqulay",
+   "bezovta",
+   "o'ng'aysiz"
+  ]
+ },
+ "policeman": {
+  "n": [
+   "politsiyachi",
+   "militsioner"
+  ]
+ },
+ "precisely": {
+  "adv": [
+   "aniq",
+   "xuddi",
+   "aynan"
+  ]
+ },
+ "merely": {
+  "adv": [
+   "faqat",
+   "shunchaki",
+   "atigi"
+  ]
+ },
+ "reveal": {
+  "v": [
+   "oshkor qilmoq",
+   "fosh qilmoq",
+   "ko'rsatmoq"
+  ],
+  "n": [
+   "oshkor bo'lish"
+  ]
+ },
+ "heavens": {
+  "n": [
+   "osmon",
+   "samo"
+  ]
+ },
+ "colour": {
+  "n": [
+   "rang",
+   "tus"
+  ],
+  "adj": [
+   "rangli"
+  ],
+  "v": [
+   "bo'yamoq",
+   "rang bermoq"
+  ]
+ },
+ "intelligent": {
+  "adj": [
+   "aqlli",
+   "zukko",
+   "ziyoli"
+  ]
+ },
+ "worrying": {
+  "adj": [
+   "xavotirli",
+   "tashvishli"
+  ],
+  "n": [
+   "xavotirlanish",
+   "tashvish"
+  ]
+ },
+ "impact": {
+  "n": [
+   "ta'sir",
+   "zarba",
+   "to'qnashuv"
+  ],
+  "v": [
+   "ta'sir qilmoq",
+   "urilmoq"
+  ]
+ },
+ "relief": {
+  "n": [
+   "yengillik",
+   "yordam",
+   "rel'yef"
+  ]
+ },
+ "footage": {
+  "n": [
+   "video lavha",
+   "kadrlar",
+   "tasvir"
+  ]
+ },
+ "occasion": {
+  "n": [
+   "voqea",
+   "holat",
+   "marosim",
+   "imkoniyat"
+  ],
+  "v": [
+   "sabab bo'lmoq"
+  ]
+ },
+ "ad": {
+  "n": [
+   "reklama",
+   "e'lon"
+  ]
+ },
+ "invented": {
+  "adj": [
+   "ixtiro qilingan",
+   "o'ylab topilgan",
+   "to'qima"
+  ]
+ },
+ "auntie": {
+  "n": [
+   "xola",
+   "amma"
+  ]
+ },
+ "hers": {
+  "pron": [
+   "uniki (ayol kishiga tegishli)"
+  ]
+ },
+ "complain": {
+  "v": [
+   "shikoyat qilmoq",
+   "noliymoq"
+  ]
+ },
+ "blah": {
+  "n": [
+   "bema'ni gap",
+   "safsata"
+  ],
+  "intj": [
+   "va hokazo",
+   "bla-bla"
+  ]
+ },
+ "pat": {
+  "n": [
+   "silash",
+   "qoqish (yengil)"
+  ],
+  "v": [
+   "silamoq",
+   "yengil qoqmoq"
+  ]
+ },
+ "yell": {
+  "v": [
+   "baqirmoq",
+   "qichqirmoq"
+  ],
+  "n": [
+   "qichqiriq",
+   "baqiriq"
+  ]
+ },
+ "resist": {
+  "v": [
+   "qarshilik ko'rsatmoq",
+   "chidamoq",
+   "o'zini tutmoq"
+  ]
+ },
+ "pitch": {
+  "n": [
+   "maydon (futbol)",
+   "ohang balandligi",
+   "taqdimot",
+   "qatron"
+  ],
+  "v": [
+   "otmoq",
+   "tikmoq (chodir)",
+   "taklif qilmoq"
+  ]
+ },
+ "homicide": {
+  "n": [
+   "qotillik",
+   "odam o'ldirish"
+  ]
+ },
+ "dishes": {
+  "n": [
+   "idish-tovoq",
+   "taomlar"
+  ]
+ },
+ "spin": {
+  "v": [
+   "aylanmoq",
+   "aylantirmoq",
+   "yigirmoq"
+  ],
+  "n": [
+   "aylanish",
+   "sayr (mashinada)"
+  ]
+ },
+ "charm": {
+  "n": [
+   "joziba",
+   "maftunkorlik",
+   "tumor",
+   "sehr"
+  ],
+  "v": [
+   "maftun qilmoq",
+   "sehrlamoq"
+  ]
+ },
+ "apply": {
+  "v": [
+   "ariza bermoq",
+   "qo'llamoq",
+   "surtmoq",
+   "tegishli bo'lmoq"
+  ]
+ },
+ "kit": {
+  "n": [
+   "to'plam",
+   "jihozlar",
+   "anjom"
+  ],
+  "v": [
+   "jihozlamoq"
+  ]
+ },
+ "beneath": {
+  "adv": [
+   "pastda",
+   "ostida"
+  ],
+  "prep": [
+   "ostida",
+   "tagida",
+   "loyiq emas"
+  ]
+ },
+ "farewell": {
+  "n": [
+   "xayrlashuv",
+   "vidolashuv"
+  ],
+  "adj": [
+   "xayrlashuv"
+  ],
+  "intj": [
+   "xayr!",
+   "alvido!"
+  ]
+ },
+ "represent": {
+  "v": [
+   "vakillik qilmoq",
+   "ifodalamoq",
+   "tasvirlamoq"
+  ]
+ },
+ "deaf": {
+  "adj": [
+   "kar",
+   "eshitmaydigan"
+  ]
+ },
+ "offense": {
+  "n": [
+   "huquqbuzarlik",
+   "jinoyat",
+   "haqorat",
+   "hujum"
+  ]
+ },
+ "snap": {
+  "n": [
+   "qarsillash",
+   "surat (tezkor)",
+   "chirt"
+  ],
+  "v": [
+   "sindirmoq",
+   "qarsillamoq",
+   "keskin gapirmoq",
+   "suratga olmoq"
+  ],
+  "intj": [
+   "voy!",
+   "qarang-a!"
+  ]
+ },
+ "humanity": {
+  "n": [
+   "insoniyat",
+   "insonparvarlik",
+   "odamiylik"
+  ]
+ },
+ "technically": {
+  "adv": [
+   "texnik jihatdan",
+   "aslida",
+   "rasman"
+  ]
+ },
+ "extreme": {
+  "adj": [
+   "haddan tashqari",
+   "o'ta",
+   "ekstremal"
+  ],
+  "n": [
+   "chek",
+   "haddan oshish"
+  ]
+ },
+ "profile": {
+  "n": [
+   "profil",
+   "yonlama ko'rinish",
+   "tavsif"
+  ],
+  "v": [
+   "tavsiflamoq"
+  ]
+ },
+ "minor": {
+  "adj": [
+   "kichik",
+   "ahamiyatsiz",
+   "minor (musiqa)"
+  ],
+  "n": [
+   "voyaga yetmagan"
+  ]
+ },
+ "ex": {
+  "n": [
+   "sobiq er/xotin",
+   "sobiq sevgili"
+  ]
+ },
+ "theatre": {
+  "n": [
+   "teatr",
+   "operatsiya xonasi"
+  ]
+ },
+ "chaos": {
+  "n": [
+   "tartibsizlik",
+   "betartiblik",
+   "xaos"
+  ]
+ },
+ "math": {
+  "n": [
+   "matematika"
+  ]
+ },
+ "intense": {
+  "adj": [
+   "kuchli",
+   "jiddiy",
+   "shiddatli",
+   "zo'r"
+  ]
+ },
+ "invitation": {
+  "n": [
+   "taklif",
+   "taklifnoma"
+  ]
+ },
+ "respond": {
+  "v": [
+   "javob bermoq",
+   "munosabat bildirmoq"
+  ]
+ },
+ "investigate": {
+  "v": [
+   "tergov qilmoq",
+   "tekshirmoq",
+   "o'rganmoq"
+  ]
+ },
+ "stable": {
+  "n": [
+   "otxona"
+  ],
+  "adj": [
+   "barqaror",
+   "mustahkam",
+   "turg'un"
+  ]
+ },
+ "capture": {
+  "n": [
+   "qo'lga olish",
+   "asirga olish"
+  ],
+  "v": [
+   "qo'lga olmoq",
+   "asirga olmoq",
+   "egallamoq",
+   "aks ettirmoq"
+  ]
+ },
+ "ripped": {
+  "adj": [
+   "yirtilgan",
+   "mushakdor"
+  ]
+ },
+ "stretch": {
+  "v": [
+   "cho'zmoq",
+   "cho'zilmoq",
+   "kerishmoq"
+  ],
+  "n": [
+   "cho'zilish",
+   "masofa",
+   "davr"
+  ]
+ },
+ "unable": {
+  "adj": [
+   "qila olmaydigan",
+   "qodir emas"
+  ]
+ },
+ "increase": {
+  "v": [
+   "oshirmoq",
+   "ko'paytirmoq",
+   "oshmoq"
+  ],
+  "n": [
+   "o'sish",
+   "ko'payish",
+   "oshish"
+  ]
+ },
+ "meanwhile": {
+  "adv": [
+   "shu orada",
+   "bu paytda",
+   "ayni paytda"
+  ],
+  "n": [
+   "shu orada"
+  ]
+ },
+ "chop": {
+  "n": [
+   "qovurg'a go'shti",
+   "chopish zarbasi"
+  ],
+  "v": [
+   "to'g'ramoq",
+   "chopmoq",
+   "kesmoq"
+  ]
+ },
+ "shocked": {
+  "adj": [
+   "hayratda qolgan",
+   "dahshatga tushgan",
+   "larzaga kelgan"
+  ]
+ },
+ "reverend": {
+  "adj": [
+   "muhtaram"
+  ],
+  "n": [
+   "ruhoniy",
+   "pastor"
+  ]
+ },
+ "escort": {
+  "n": [
+   "kuzatuvchi",
+   "qo'riqchi",
+   "hamroh"
+  ],
+  "v": [
+   "kuzatib qo'ymoq",
+   "hamrohlik qilmoq"
+  ]
+ },
+ "worthy": {
+  "adj": [
+   "loyiq",
+   "munosib",
+   "arziydigan"
+  ]
+ },
+ "threatening": {
+  "adj": [
+   "tahdidli",
+   "xavfli",
+   "qo'rqituvchi"
+  ]
+ },
+ "shared": {
+  "adj": [
+   "umumiy",
+   "baham ko'rilgan",
+   "birgalikdagi"
+  ]
+ },
+ "softly": {
+  "adv": [
+   "muloyimlik bilan",
+   "sekin",
+   "ohista"
+  ]
+ },
+ "transport": {
+  "v": [
+   "tashimoq",
+   "olib bormoq"
+  ],
+  "n": [
+   "transport",
+   "tashish"
+  ]
+ },
+ "succeed": {
+  "v": [
+   "muvaffaqiyatga erishmoq",
+   "uddalamoq",
+   "o'rnini egallamoq"
+  ]
+ },
+ "sneak": {
+  "v": [
+   "yashirincha kirmoq",
+   "o'g'rincha yurmoq",
+   "pinhona olib o'tmoq"
+  ],
+  "n": [
+   "chaqimchi",
+   "ayyor"
+  ],
+  "adj": [
+   "kutilmagan",
+   "yashirin"
+  ]
+ },
+ "studies": {
+  "n": [
+   "o'qish",
+   "tadqiqotlar",
+   "fanlar"
+  ]
+ },
+ "destruction": {
+  "n": [
+   "vayronagarchilik",
+   "yo'q qilish",
+   "halokat"
+  ]
+ },
+ "protected": {
+  "adj": [
+   "himoyalangan",
+   "muhofaza qilinadigan"
+  ]
+ },
+ "fascinating": {
+  "adj": [
+   "maftunkor",
+   "juda qiziqarli",
+   "jozibali"
+  ]
+ },
+ "chamber": {
+  "n": [
+   "xona",
+   "palata",
+   "kamera",
+   "bo'lma"
+  ]
+ },
+ "romance": {
+  "n": [
+   "ishqiy munosabat",
+   "romantika",
+   "sevgi romani"
+  ],
+  "v": [
+   "oshiq bo'lmoq"
+  ]
+ },
+ "instance": {
+  "n": [
+   "misol",
+   "holat",
+   "hol"
+  ]
+ },
+ "exhausted": {
+  "adj": [
+   "juda charchagan",
+   "holdan toygan",
+   "tugagan"
+  ]
+ },
+ "testify": {
+  "v": [
+   "guvohlik bermoq",
+   "dalolat bermoq"
+  ]
+ },
+ "walker": {
+  "n": [
+   "piyoda",
+   "sayr qiluvchi",
+   "yurgizgich (moslama)"
+  ]
+ },
+ "pin": {
+  "n": [
+   "to'g'nag'ich",
+   "igna",
+   "nishon",
+   "PIN-kod"
+  ],
+  "v": [
+   "qadamoq",
+   "to'g'nag'ich bilan mahkamlamoq",
+   "bosib qo'ymoq"
+  ]
+ },
+ "ye": {
+  "n": [
+   "siz (eskirgan)",
+   "sizlar"
+  ]
+ },
+ "experienced": {
+  "adj": [
+   "tajribali",
+   "malakali"
+  ]
+ },
+ "junk": {
+  "n": [
+   "eski-tuski",
+   "keraksiz narsalar",
+   "axlat"
+  ],
+  "v": [
+   "tashlab yubormoq"
+  ]
+ },
+ "serving": {
+  "n": [
+   "porsiya",
+   "xizmat"
+  ]
+ },
+ "granted": {
+  "adv": [
+   "to'g'ri",
+   "rost (tan olaman)"
+  ]
+ },
+ "jazz": {
+  "n": [
+   "jaz"
+  ],
+  "v": [
+   "jonlantirmoq"
+  ]
+ },
+ "typical": {
+  "adj": [
+   "odatiy",
+   "tipik",
+   "xos"
+  ]
+ },
+ "remote": {
+  "adj": [
+   "uzoq",
+   "chekka",
+   "masofaviy"
+  ],
+  "n": [
+   "pult",
+   "masofadan boshqarish pulti"
+  ]
+ },
+ "sandy": {
+  "adj": [
+   "qumli",
+   "qum rangli"
+  ]
+ },
+ "parent": {
+  "n": [
+   "ota-ona",
+   "ota yoki ona"
+  ],
+  "v": [
+   "tarbiyalamoq"
+  ]
+ },
+ "rubbish": {
+  "n": [
+   "axlat",
+   "chiqindi",
+   "bema'ni gap"
+  ],
+  "adj": [
+   "yomon",
+   "bema'ni"
+  ],
+  "intj": [
+   "bekor gap!"
+  ]
+ },
+ "helpful": {
+  "adj": [
+   "foydali",
+   "yordam beradigan",
+   "ko'makdosh"
+  ]
+ },
+ "bum": {
+  "n": [
+   "daydi",
+   "sanqi",
+   "dumba"
+  ],
+  "v": [
+   "tilanib olmoq"
+  ]
+ },
+ "fort": {
+  "n": [
+   "qal'a",
+   "istehkom"
+  ]
+ },
+ "alibi": {
+  "n": [
+   "alibi"
+  ]
+ },
+ "coke": {
+  "n": [
+   "koka-kola",
+   "koks",
+   "kokain"
+  ]
+ },
+ "fighter": {
+  "n": [
+   "kurashchi",
+   "jangchi",
+   "qiruvchi samolyot"
+  ]
+ },
+ "alpha": {
+  "n": [
+   "alfa"
+  ]
+ },
+ "liquor": {
+  "n": [
+   "spirtli ichimlik",
+   "aroq"
+  ]
+ },
+ "jet": {
+  "n": [
+   "reaktiv samolyot",
+   "favvora (oqim)",
+   "tazyiqli oqim"
+  ],
+  "v": [
+   "otilib chiqmoq",
+   "samolyotda uchmoq"
+  ],
+  "adj": [
+   "qop-qora"
+  ]
+ },
+ "random": {
+  "adj": [
+   "tasodifiy",
+   "ixtiyoriy"
+  ]
+ },
+ "active": {
+  "adj": [
+   "faol",
+   "harakatchan",
+   "amaldagi"
+  ],
+  "n": [
+   "aniq nisbat (grammatika)"
+  ]
+ },
+ "safely": {
+  "adv": [
+   "xavfsiz",
+   "eson-omon",
+   "bexatar"
+  ]
+ },
+ "invisible": {
+  "adj": [
+   "ko'rinmas",
+   "ko'zga ko'rinmaydigan"
+  ]
+ },
+ "internal": {
+  "adj": [
+   "ichki"
+  ]
+ },
+ "talented": {
+  "adj": [
+   "iste'dodli",
+   "qobiliyatli"
+  ]
+ },
+ "aid": {
+  "n": [
+   "yordam",
+   "ko'mak",
+   "vosita"
+  ],
+  "v": [
+   "yordam bermoq",
+   "ko'maklashmoq"
+  ]
+ },
+ "core": {
+  "n": [
+   "yadro",
+   "o'zak",
+   "mag'iz"
+  ],
+  "adj": [
+   "asosiy",
+   "markaziy"
+  ]
+ },
+ "serial": {
+  "adj": [
+   "ketma-ket",
+   "seriyali"
+  ],
+  "n": [
+   "serial",
+   "teleserial"
+  ]
+ },
+ "divine": {
+  "adj": [
+   "ilohiy",
+   "ajoyib"
+  ],
+  "v": [
+   "oldindan bilmoq",
+   "taxmin qilmoq"
+  ]
+ },
+ "dressing": {
+  "n": [
+   "sous (salat uchun)",
+   "bog'lam (yara uchun)",
+   "kiyinish"
+  ]
+ },
+ "attached": {
+  "adj": [
+   "biriktirilgan",
+   "ilova qilingan",
+   "bog'lanib qolgan"
+  ]
+ },
+ "fabulous": {
+  "adj": [
+   "ajoyib",
+   "afsonaviy",
+   "zo'r"
+  ]
+ },
+ "cooked": {
+  "adj": [
+   "pishgan",
+   "pishirilgan"
+  ]
+ },
+ "naughty": {
+  "adj": [
+   "sho'x",
+   "tantiq",
+   "itoatsiz"
+  ]
+ },
+ "tend": {
+  "v": [
+   "moyil bo'lmoq",
+   "odatda ... qilmoq",
+   "parvarish qilmoq"
+  ]
+ },
+ "tap": {
+  "n": [
+   "jo'mrak",
+   "kran",
+   "yengil urish"
+  ],
+  "v": [
+   "yengil urmoq",
+   "chertmoq",
+   "bosmoq (ekranni)"
+  ]
+ },
+ "locker": {
+  "n": [
+   "shkafcha",
+   "qulfli javon"
+  ]
+ },
+ "prick": {
+  "n": [
+   "sanchish",
+   "teshik (kichik)"
+  ],
+  "v": [
+   "sanchmoq",
+   "teshmoq",
+   "achishtirmoq"
+  ]
+ },
+ "sharing": {
+  "n": [
+   "baham ko'rish",
+   "bo'lishish",
+   "ulashish"
+  ]
+ },
+ "corn": {
+  "n": [
+   "makkajo'xori",
+   "don",
+   "qadoq (oyoqda)"
+  ]
+ },
+ "propose": {
+  "v": [
+   "taklif qilmoq",
+   "uylanish taklifini qilmoq",
+   "niyat qilmoq"
+  ]
+ },
+ "granny": {
+  "n": [
+   "buvi",
+   "momo"
+  ]
+ },
+ "nicely": {
+  "adv": [
+   "yaxshi",
+   "chiroyli",
+   "yoqimli"
+  ]
+ },
+ "abuse": {
+  "n": [
+   "suiiste'mol",
+   "zo'ravonlik",
+   "haqorat"
+  ],
+  "v": [
+   "suiiste'mol qilmoq",
+   "xo'rlamoq",
+   "haqorat qilmoq"
+  ]
+ },
+ "survival": {
+  "n": [
+   "omon qolish",
+   "yashab qolish"
+  ]
+ },
+ "bend": {
+  "v": [
+   "egmoq",
+   "bukmoq",
+   "egilmoq"
+  ],
+  "n": [
+   "burilish",
+   "egilish",
+   "qayrilish"
+  ]
+ },
+ "review": {
+  "n": [
+   "sharh",
+   "taqriz",
+   "ko'rib chiqish",
+   "takrorlash"
+  ],
+  "v": [
+   "ko'rib chiqmoq",
+   "takrorlamoq",
+   "sharh yozmoq"
+  ]
+ },
+ "connect": {
+  "v": [
+   "ulamoq",
+   "bog'lamoq",
+   "ulanmoq"
+  ]
+ },
+ "elder": {
+  "adj": [
+   "katta (yoshda)",
+   "to'ng'ich"
+  ],
+  "n": [
+   "oqsoqol",
+   "katta"
+  ]
+ },
+ "disturb": {
+  "v": [
+   "bezovta qilmoq",
+   "xalaqit bermoq",
+   "buzmoq"
+  ]
+ },
+ "pro": {
+  "n": [
+   "professional",
+   "ustasi",
+   "afzallik (pros and cons)"
+  ],
+  "prep": [
+   "tarafdori"
+  ]
+ },
+ "maintain": {
+  "v": [
+   "saqlamoq",
+   "qo'llab-quvvatlamoq",
+   "ta'mirlab turmoq",
+   "ta'kidlamoq"
+  ]
+ },
+ "burnt": {
+  "adj": [
+   "kuygan",
+   "yongan"
+  ]
+ },
+ "recorded": {
+  "adj": [
+   "yozib olingan",
+   "qayd etilgan"
+  ]
+ },
+ "upper": {
+  "adj": [
+   "yuqori",
+   "ustki"
+  ],
+  "n": [
+   "poyabzal ustki qismi"
+  ]
+ },
+ "insult": {
+  "v": [
+   "haqorat qilmoq",
+   "tahqirlamoq"
+  ],
+  "n": [
+   "haqorat",
+   "tahqir"
+  ]
+ },
+ "heal": {
+  "v": [
+   "davolamoq",
+   "tuzalmoq",
+   "bitmoq (yara)"
+  ]
+ },
+ "honeymoon": {
+  "n": [
+   "asal oyi"
+  ],
+  "v": [
+   "asal oyini o'tkazmoq"
+  ]
+ },
+ "appeal": {
+  "n": [
+   "murojaat",
+   "jozibadorlik",
+   "apellyatsiya"
+  ],
+  "v": [
+   "murojaat qilmoq",
+   "yoqmoq",
+   "shikoyat qilmoq (sudga)"
+  ]
+ },
+ "critical": {
+  "adj": [
+   "muhim",
+   "tanqidiy",
+   "xavfli",
+   "hal qiluvchi"
+  ]
+ },
+ "testimony": {
+  "n": [
+   "guvohlik",
+   "ko'rsatma",
+   "dalil"
+  ]
+ },
+ "praise": {
+  "n": [
+   "maqtov",
+   "olqish"
+  ],
+  "v": [
+   "maqtamoq",
+   "olqishlamoq"
+  ]
+ },
+ "fraud": {
+  "n": [
+   "firibgarlik",
+   "aldov",
+   "firibgar"
+  ]
+ },
+ "happily": {
+  "adv": [
+   "baxtiyor",
+   "xursandchilik bilan",
+   "mamnuniyat bilan"
+  ]
+ },
+ "bout": {
+  "n": [
+   "olishuv",
+   "xuruj (kasallik)",
+   "davr"
+  ]
+ },
+ "assignment": {
+  "n": [
+   "topshiriq",
+   "vazifa",
+   "uy vazifasi"
+  ]
+ },
+ "blonde": {
+  "n": [
+   "sariq sochli ayol"
+  ],
+  "adj": [
+   "sariq sochli",
+   "malla"
+  ]
+ },
+ "catching": {
+  "adj": [
+   "yuqumli",
+   "jalb qiluvchi"
+  ]
+ },
+ "comedy": {
+  "n": [
+   "komediya",
+   "hajviya"
+  ]
+ },
+ "facility": {
+  "n": [
+   "inshoot",
+   "bino",
+   "imkoniyat",
+   "qulaylik"
+  ]
+ },
+ "appropriate": {
+  "adj": [
+   "mos",
+   "munosib",
+   "o'rinli"
+  ],
+  "v": [
+   "o'zlashtirmoq",
+   "ajratmoq (mablag')"
+  ]
+ },
+ "remarkable": {
+  "adj": [
+   "ajoyib",
+   "diqqatga sazovor",
+   "g'ayrioddiy"
+  ]
+ },
+ "pile": {
+  "n": [
+   "uyum",
+   "to'p",
+   "g'aram"
+  ],
+  "v": [
+   "uymoq",
+   "to'plamoq",
+   "taxlamoq"
+  ]
+ },
+ "feeding": {
+  "n": [
+   "ovqatlantirish",
+   "boqish",
+   "emizish"
+  ]
+ },
+ "soda": {
+  "n": [
+   "gazli ichimlik",
+   "soda"
+  ]
+ },
+ "awfully": {
+  "adv": [
+   "juda",
+   "dahshatli darajada",
+   "nihoyatda"
+  ]
+ },
+ "differently": {
+  "adv": [
+   "boshqacha",
+   "turlicha"
+  ]
+ },
+ "magnificent": {
+  "adj": [
+   "ajoyib",
+   "muhtasham",
+   "hashamatli"
+  ]
+ },
+ "superior": {
+  "adj": [
+   "ustun",
+   "yuqori",
+   "a'lo"
+  ],
+  "n": [
+   "boshliq",
+   "rahbar"
+  ]
+ },
+ "pan": {
+  "n": [
+   "tova",
+   "skovoroda",
+   "qozon"
+  ],
+  "v": [
+   "qattiq tanqid qilmoq",
+   "kamerani burmoq"
+  ]
+ },
+ "currently": {
+  "adv": [
+   "hozirda",
+   "ayni paytda"
+  ]
+ },
+ "deadly": {
+  "adj": [
+   "o'limga olib keluvchi",
+   "halokatli",
+   "xavfli"
+  ],
+  "adv": [
+   "o'ta",
+   "juda"
+  ]
+ },
+ "depressed": {
+  "adj": [
+   "tushkun",
+   "ruhan siqilgan",
+   "depressiyadagi"
+  ]
+ },
+ "wicked": {
+  "adj": [
+   "yovuz",
+   "badjahl",
+   "zo'r (so'zlashuvda)"
+  ]
+ },
+ "native": {
+  "adj": [
+   "ona (tili)",
+   "tug'ma",
+   "mahalliy"
+  ],
+  "n": [
+   "mahalliy aholi",
+   "tub joy aholisi"
+  ]
+ },
+ "multiple": {
+  "adj": [
+   "ko'p",
+   "bir nechta",
+   "ko'plab"
+  ],
+  "n": [
+   "karrali son"
+  ]
+ },
+ "shortly": {
+  "adv": [
+   "tez orada",
+   "qisqa vaqtda",
+   "qisqacha"
+  ]
+ },
+ "buzz": {
+  "n": [
+   "g'uvillash",
+   "g'ing'illash",
+   "shov-shuv"
+  ],
+  "v": [
+   "g'uvillamoq",
+   "g'ing'illamoq",
+   "qo'ng'iroq chalmoq"
+  ]
+ },
+ "anxious": {
+  "adj": [
+   "xavotirli",
+   "bezovta",
+   "intiqib kutayotgan"
+  ]
+ },
+ "appearance": {
+  "n": [
+   "tashqi ko'rinish",
+   "paydo bo'lish",
+   "qiyofa"
+  ]
+ },
+ "slide": {
+  "v": [
+   "sirpanmoq",
+   "toymoq",
+   "surmoq"
+  ],
+  "n": [
+   "tepalikdan tushish (bolalar)",
+   "slayd",
+   "pasayish"
+  ]
+ },
+ "ultimate": {
+  "adj": [
+   "yakuniy",
+   "eng oliy",
+   "asosiy"
+  ],
+  "n": [
+   "cho'qqi",
+   "eng yuqori daraja"
+  ]
+ },
+ "payment": {
+  "n": [
+   "to'lov",
+   "haq"
+  ]
+ },
+ "paperwork": {
+  "n": [
+   "hujjatlar",
+   "qog'ozbozlik",
+   "idoraviy ish"
+  ]
+ },
+ "obsessed": {
+  "adj": [
+   "mukkasidan ketgan",
+   "telbalarcha berilgan",
+   "o'ylab qolgan"
+  ]
+ },
+ "lazy": {
+  "adj": [
+   "dangasa",
+   "erinchoq"
+  ],
+  "v": [
+   "dangasalik qilmoq"
+  ]
+ },
+ "squeeze": {
+  "v": [
+   "siqmoq",
+   "qismoq",
+   "suqilib kirmoq"
+  ],
+  "n": [
+   "siqish",
+   "qisish",
+   "sevgili (so'zlashuvda)"
+  ]
+ },
+ "magical": {
+  "adj": [
+   "sehrli",
+   "afsonaviy",
+   "mo'jizaviy"
+  ]
+ },
+ "admire": {
+  "v": [
+   "qoyil qolmoq",
+   "hayratlanmoq",
+   "hurmat qilmoq"
+  ]
+ },
+ "madness": {
+  "n": [
+   "jinnilik",
+   "telbalik",
+   "aqlsizlik"
+  ]
+ },
+ "burden": {
+  "n": [
+   "yuk",
+   "og'irlik",
+   "mas'uliyat"
+  ],
+  "v": [
+   "yuklamoq",
+   "og'irlik solmoq"
+  ]
+ },
+ "racing": {
+  "n": [
+   "poyga",
+   "chopish"
+  ]
+ },
+ "manner": {
+  "n": [
+   "usul",
+   "tarz",
+   "xulq"
+  ]
+ },
+ "freezing": {
+  "adj": [
+   "muzlatadigan",
+   "qahraton",
+   "juda sovuq"
+  ],
+  "n": [
+   "muzlash"
+  ]
+ },
+ "mount": {
+  "n": [
+   "tog'",
+   "ot (minish uchun)",
+   "tagkursi"
+  ],
+  "v": [
+   "minmoq",
+   "chiqmoq",
+   "o'rnatmoq",
+   "ortmoq"
+  ]
+ },
+ "fond": {
+  "adj": [
+   "yaxshi ko'radigan",
+   "mehribon",
+   "shirin (xotira)"
+  ]
+ },
+ "halfway": {
+  "adv": [
+   "yarim yo'lda",
+   "o'rtasida",
+   "qisman"
+  ]
+ },
+ "fridge": {
+  "n": [
+   "muzlatgich",
+   "sovutgich"
+  ]
+ },
+ "abandon": {
+  "v": [
+   "tashlab ketmoq",
+   "voz kechmoq",
+   "tark etmoq"
+  ],
+  "n": [
+   "beparvolik"
+  ]
+ },
+ "lap": {
+  "n": [
+   "tizza (o'tirganda)",
+   "aylana (poygada)",
+   "doira"
+  ],
+  "v": [
+   "yalab ichmoq",
+   "chayqalmoq (to'lqin)"
+  ]
+ },
+ "delay": {
+  "n": [
+   "kechikish",
+   "kechiktirish"
+  ],
+  "v": [
+   "kechiktirmoq",
+   "kechikmoq",
+   "orqaga surmoq"
+  ]
+ },
+ "mall": {
+  "n": [
+   "savdo markazi",
+   "molla"
+  ]
+ },
+ "hip": {
+  "n": [
+   "son",
+   "bel",
+   "chanoq"
+  ],
+  "adj": [
+   "zamonaviy",
+   "moda"
+  ]
+ },
+ "foundation": {
+  "n": [
+   "asos",
+   "poydevor",
+   "jamg'arma",
+   "fond"
+  ]
+ },
+ "homeless": {
+  "adj": [
+   "uysiz",
+   "boshpanasiz"
+  ]
+ },
+ "unfortunate": {
+  "adj": [
+   "baxtsiz",
+   "omadsiz",
+   "afsuslanarli"
+  ],
+  "n": [
+   "bechora"
+  ]
+ },
+ "combat": {
+  "n": [
+   "jang",
+   "kurash",
+   "olishuv"
+  ]
+ },
+ "polish": {
+  "n": [
+   "sayqal",
+   "lak",
+   "jilo"
+  ],
+  "v": [
+   "sayqallamoq",
+   "yaltiratmoq",
+   "mukammallashtirmoq"
+  ]
+ },
+ "weed": {
+  "n": [
+   "yovvoyi o't",
+   "begona o't"
+  ],
+  "v": [
+   "o'toq qilmoq",
+   "chopiq qilmoq"
+  ]
+ },
+ "jersey": {
+  "n": [
+   "sviter",
+   "sport futbolkasi",
+   "trikotaj"
+  ]
+ },
+ "privacy": {
+  "n": [
+   "shaxsiy hayot",
+   "maxfiylik",
+   "yolg'izlik"
+  ]
+ },
+ "wisdom": {
+  "n": [
+   "donolik",
+   "hikmat",
+   "aql-idrok"
+  ]
+ },
+ "flip": {
+  "n": [
+   "chertish",
+   "ag'darilish",
+   "salto"
+  ],
+  "v": [
+   "ag'darmoq",
+   "varaqlamoq",
+   "chertib otmoq"
+  ]
+ },
+ "temporary": {
+  "adj": [
+   "vaqtinchalik",
+   "muvaqqat"
+  ],
+  "n": [
+   "vaqtinchalik xodim"
+  ]
+ },
+ "effective": {
+  "adj": [
+   "samarali",
+   "ta'sirli",
+   "amaldagi"
+  ]
+ },
+ "sonny": {
+  "n": [
+   "o'g'lim",
+   "bolam"
+  ]
+ },
+ "lamb": {
+  "n": [
+   "qo'zichoq",
+   "qo'zi go'shti"
+  ],
+  "v": [
+   "qo'zilamoq"
+  ]
+ },
+ "plot": {
+  "n": [
+   "syujet",
+   "fitna",
+   "yer uchastkasi"
+  ],
+  "v": [
+   "fitna uyushtirmoq",
+   "chizmoq (grafik)",
+   "rejalashtirmoq"
+  ]
+ },
+ "blessing": {
+  "n": [
+   "baraka",
+   "duo",
+   "ne'mat",
+   "rozilik"
+  ]
+ },
+ "rage": {
+  "n": [
+   "g'azab",
+   "qahr",
+   "jahl"
+  ],
+  "v": [
+   "g'azablanmoq",
+   "quturmoq",
+   "avj olmoq"
+  ]
+ },
+ "bothered": {
+  "adj": [
+   "bezovta",
+   "xavotirli",
+   "parvo qiladigan"
+  ]
+ },
+ "basis": {
+  "n": [
+   "asos",
+   "negiz",
+   "zamin"
+  ]
+ },
+ "manners": {
+  "n": [
+   "odob",
+   "xulq-atvor",
+   "adab"
+  ]
+ },
+ "recover": {
+  "v": [
+   "tuzalmoq",
+   "o'ziga kelmoq",
+   "qaytarib olmoq",
+   "tiklamoq"
+  ]
+ },
+ "twist": {
+  "n": [
+   "burilish",
+   "kutilmagan voqea",
+   "buralish"
+  ],
+  "v": [
+   "burmoq",
+   "buramoq",
+   "chalg'itmoq",
+   "lat yemoq (oyoq)"
+  ]
+ },
+ "leak": {
+  "n": [
+   "oqish",
+   "teshik",
+   "sizib chiqish (ma'lumot)"
+  ],
+  "v": [
+   "oqmoq",
+   "sizmoq",
+   "oshkor qilmoq"
+  ]
+ },
+ "retired": {
+  "adj": [
+   "nafaqadagi",
+   "iste'fodagi"
+  ]
+ },
+ "inner": {
+  "adj": [
+   "ichki",
+   "ichkari"
+  ]
+ },
+ "affect": {
+  "v": [
+   "ta'sir qilmoq",
+   "ta'sir ko'rsatmoq"
+  ],
+  "n": [
+   "his-tuyg'u"
+  ]
+ },
+ "forbidden": {
+  "adj": [
+   "taqiqlangan",
+   "man etilgan"
+  ]
+ },
+ "patch": {
+  "n": [
+   "yamoq",
+   "dog'",
+   "parcha",
+   "kichik yer"
+  ],
+  "v": [
+   "yamamoq",
+   "tuzatmoq"
+  ]
+ },
+ "necessarily": {
+  "adv": [
+   "albatta",
+   "shart",
+   "muqarrar ravishda"
+  ]
+ },
+ "provided": {
+  "conj": [
+   "agar ... bo'lsa",
+   "sharti bilan"
+  ]
+ },
+ "rocky": {
+  "adj": [
+   "toshloq",
+   "qoyali",
+   "beqaror"
+  ]
+ },
+ "creative": {
+  "adj": [
+   "ijodiy",
+   "ijodkor",
+   "kreativ"
+  ],
+  "n": [
+   "ijodkor"
+  ]
+ },
+ "delighted": {
+  "adj": [
+   "juda xursand",
+   "mamnun"
+  ]
+ },
+ "vast": {
+  "adj": [
+   "keng",
+   "ulkan",
+   "beqiyos"
+  ]
+ },
+ "valentine": {
+  "n": [
+   "valentinka",
+   "sevgili"
+  ]
+ },
+ "warren": {
+  "n": [
+   "quyon inlari",
+   "chigal joy (tor ko'chalar)"
+  ]
+ },
+ "marine": {
+  "adj": [
+   "dengiz",
+   "dengizga oid"
+  ],
+  "n": [
+   "dengiz piyodasi"
+  ]
+ },
+ "require": {
+  "v": [
+   "talab qilmoq",
+   "muhtoj bo'lmoq",
+   "kerak bo'lmoq"
+  ]
+ },
+ "washing": {
+  "n": [
+   "yuvish",
+   "kir",
+   "kir yuvish"
+  ]
+ },
+ "dope": {
+  "n": [
+   "narkotik",
+   "ahmoq"
+  ],
+  "v": [
+   "doping bermoq"
+  ],
+  "adj": [
+   "zo'r (so'zlashuvda)"
+  ]
+ },
+ "constant": {
+  "adj": [
+   "doimiy",
+   "o'zgarmas",
+   "uzluksiz"
+  ],
+  "n": [
+   "o'zgarmas kattalik",
+   "konstanta"
+  ]
+ },
+ "boo": {
+  "intj": [
+   "bo'!",
+   "u-u-u! (norozilik)"
+  ],
+  "n": [
+   "hushtak (norozilik)"
+  ],
+  "v": [
+   "hushtak chalmoq (norozilik bilan)"
+  ]
+ },
+ "medication": {
+  "n": [
+   "dori",
+   "dori-darmon",
+   "davolash"
+  ]
+ },
+ "gravity": {
+  "n": [
+   "tortishish kuchi",
+   "og'irlik kuchi",
+   "jiddiylik"
+  ]
+ },
+ "booze": {
+  "n": [
+   "ichkilik",
+   "spirtli ichimlik"
+  ],
+  "v": [
+   "ichkilik ichmoq"
+  ]
+ },
+ "abroad": {
+  "adv": [
+   "chet elda",
+   "chet elga",
+   "xorijda"
+  ],
+  "n": [
+   "xorij"
+  ]
+ },
+ "rising": {
+  "adj": [
+   "o'sayotgan",
+   "ko'tarilayotgan",
+   "chiqayotgan"
+  ]
+ },
+ "damaged": {
+  "adj": [
+   "shikastlangan",
+   "buzilgan",
+   "zararlangan"
+  ]
+ },
+ "terrified": {
+  "adj": [
+   "juda qo'rqib ketgan",
+   "dahshatga tushgan"
+  ]
+ },
+ "advanced": {
+  "adj": [
+   "ilg'or",
+   "yuqori darajadagi",
+   "murakkab"
+  ]
+ },
+ "web": {
+  "n": [
+   "o'rgimchak to'ri",
+   "to'r",
+   "internet (veb)"
+  ],
+  "v": [
+   "to'r to'qimoq"
+  ]
+ },
+ "prom": {
+  "n": [
+   "bitiruv kechasi"
+  ]
+ },
+ "amongst": {
+  "prep": [
+   "orasida",
+   "ichida"
+  ]
+ },
+ "temper": {
+  "n": [
+   "jahl",
+   "fe'l",
+   "kayfiyat"
+  ],
+  "v": [
+   "yumshatmoq",
+   "toblamoq (metall)"
+  ]
+ },
+ "operate": {
+  "v": [
+   "ishlatmoq",
+   "boshqarmoq",
+   "ishlamoq",
+   "operatsiya qilmoq"
+  ]
+ },
+ "sunshine": {
+  "n": [
+   "quyosh nuri",
+   "oftob",
+   "shirinim (murojaat)"
+  ]
+ },
+ "smash": {
+  "n": [
+   "zarb",
+   "sinish",
+   "katta muvaffaqiyat"
+  ],
+  "v": [
+   "sindirmoq",
+   "parchalamoq",
+   "urilmoq"
+  ]
+ },
+ "contrary": {
+  "adj": [
+   "qarama-qarshi",
+   "teskari",
+   "o'jar"
+  ],
+  "n": [
+   "aksi",
+   "teskarisi"
+  ]
+ },
+ "poker": {
+  "n": [
+   "poker (karta o'yini)",
+   "kosov (o'choq uchun)"
+  ]
+ },
+ "wrapped": {
+  "adj": [
+   "o'ralgan",
+   "qadoqlangan"
+  ]
+ },
+ "tragic": {
+  "adj": [
+   "fojiali",
+   "ayanchli"
+  ]
+ },
+ "rounds": {
+  "n": [
+   "aylanib chiqish (ko'rik)",
+   "raundlar",
+   "o'q-dorilar"
+  ]
+ },
+ "crossing": {
+  "n": [
+   "o'tish joyi",
+   "chorraha",
+   "kesib o'tish"
+  ]
+ },
+ "limited": {
+  "adj": [
+   "cheklangan",
+   "chegaralangan",
+   "oz"
+  ]
+ },
+ "sober": {
+  "adj": [
+   "hushyor",
+   "mast emas",
+   "jiddiy",
+   "sokin (rang)"
+  ]
+ },
+ "delicate": {
+  "adj": [
+   "nozik",
+   "mo'rt",
+   "noziktabiat"
+  ]
+ },
+ "executive": {
+  "adj": [
+   "ijroiya",
+   "rahbariy"
+  ],
+  "n": [
+   "rahbar",
+   "ijrochi direktor"
+  ]
+ },
+ "recognized": {
+  "adj": [
+   "tan olingan",
+   "e'tirof etilgan"
+  ]
+ },
+ "regarding": {
+  "prep": [
+   "haqida",
+   "to'g'risida",
+   "-ga nisbatan"
+  ]
+ },
+ "weakness": {
+  "n": [
+   "zaiflik",
+   "kuchsizlik",
+   "ojiz joy"
+  ]
+ },
+ "daisy": {
+  "n": [
+   "moychechak",
+   "romashka"
+  ]
+ },
+ "nowadays": {
+  "adv": [
+   "hozirgi kunda",
+   "bugungi kunda",
+   "hozir"
+  ]
+ },
+ "con": {
+  "v": [
+   "aldamoq",
+   "firib bermoq"
+  ],
+  "n": [
+   "firibgarlik",
+   "kamchilik (pros and cons)",
+   "mahbus"
+  ]
+ },
+ "gently": {
+  "adv": [
+   "muloyimlik bilan",
+   "ohista",
+   "yumshoqlik bilan"
+  ]
+ },
+ "bunny": {
+  "n": [
+   "quyoncha"
+  ]
+ },
+ "gunfire": {
+  "n": [
+   "otishma",
+   "o'q ovozi"
+  ]
+ },
+ "shining": {
+  "adj": [
+   "yaltiroq",
+   "porloq",
+   "ajoyib"
+  ]
+ },
+ "backwards": {
+  "adj": [
+   "orqaga qaragan",
+   "qoloq"
+  ],
+  "adv": [
+   "orqaga",
+   "teskari"
+  ]
+ },
+ "skill": {
+  "n": [
+   "mahorat",
+   "ko'nikma",
+   "malaka"
+  ]
+ },
+ "kidnapping": {
+  "n": [
+   "odam o'g'irlash"
+  ]
+ },
+ "marshal": {
+  "n": [
+   "marshal",
+   "sud ijrochisi"
+  ],
+  "v": [
+   "saflamoq",
+   "to'plamoq"
+  ]
+ },
+ "petty": {
+  "adj": [
+   "mayda",
+   "arzimas",
+   "tor fikrli"
+  ]
+ },
+ "wagon": {
+  "n": [
+   "arava",
+   "vagon",
+   "furgon"
+  ]
+ },
+ "audition": {
+  "n": [
+   "tinglov",
+   "kasting",
+   "sinov"
+  ],
+  "v": [
+   "tinglovdan o'tmoq",
+   "sinab ko'rmoq"
+  ]
+ },
+ "promotion": {
+  "n": [
+   "lavozimga ko'tarilish",
+   "reklama",
+   "aksiya"
+  ]
+ },
+ "click": {
+  "n": [
+   "chiqillash",
+   "bosish (sichqoncha)"
+  ],
+  "v": [
+   "bosmoq",
+   "chiqillamoq",
+   "tushunib qolmoq"
+  ],
+  "intj": [
+   "chiq!"
+  ]
+ },
+ "burst": {
+  "v": [
+   "yorilmoq",
+   "portlamoq",
+   "otilib kirmoq"
+  ],
+  "n": [
+   "portlash",
+   "to'satdan avj olish"
+  ]
+ },
+ "permanent": {
+  "adj": [
+   "doimiy",
+   "abadiy",
+   "o'zgarmas"
+  ],
+  "n": [
+   "jingalak soch (kimyoviy)"
+  ]
+ },
+ "interfere": {
+  "v": [
+   "aralashmoq",
+   "xalaqit bermoq",
+   "to'sqinlik qilmoq"
+  ]
+ },
+ "dammit": {
+  "intj": [
+   "la'nat!",
+   "jin ursin!"
+  ]
+ },
+ "sunny": {
+  "adj": [
+   "quyoshli",
+   "quvnoq",
+   "ochiq"
+  ]
+ },
+ "packing": {
+  "n": [
+   "narsalarni yig'ish",
+   "qadoqlash",
+   "joylash"
+  ]
+ },
+ "superman": {
+  "n": [
+   "supermen",
+   "g'ayrioddiy kuchli odam"
+  ]
+ },
+ "questioning": {
+  "n": [
+   "so'roq",
+   "so'roq qilish"
+  ]
+ },
+ "unfair": {
+  "adj": [
+   "adolatsiz",
+   "nohaq",
+   "insofsiz"
+  ]
+ },
+ "completed": {
+  "adj": [
+   "tugallangan",
+   "yakunlangan",
+   "bajarilgan"
+  ]
+ },
+ "conduct": {
+  "n": [
+   "xulq",
+   "xatti-harakat",
+   "olib borish"
+  ],
+  "v": [
+   "olib bormoq",
+   "o'tkazmoq",
+   "dirijyorlik qilmoq",
+   "o'tkazmoq (tok)"
+  ]
+ },
+ "fried": {
+  "adj": [
+   "qovurilgan",
+   "qovurma"
+  ]
+ },
+ "poisoned": {
+  "adj": [
+   "zaharlangan"
+  ]
+ },
+ "reverse": {
+  "adj": [
+   "teskari",
+   "orqa"
+  ],
+  "n": [
+   "teskarisi",
+   "orqa tomon",
+   "orqaga yurish"
+  ],
+  "v": [
+   "orqaga yurmoq",
+   "bekor qilmoq",
+   "teskari qilmoq"
+  ]
+ },
+ "absurd": {
+  "adj": [
+   "bema'ni",
+   "kulgili",
+   "mantiqsiz"
+  ],
+  "n": [
+   "bema'nilik",
+   "absurd"
+  ]
+ },
+ "tag": {
+  "n": [
+   "yorliq",
+   "teg",
+   "quvlashmachoq (o'yin)"
+  ],
+  "v": [
+   "yorliq yopishtirmoq",
+   "belgilamoq"
+  ]
+ },
+ "bonnie": {
+  "adj": [
+   "chiroyli",
+   "go'zal"
+  ]
+ },
+ "hooked": {
+  "adj": [
+   "qayrilgan",
+   "ilmoqli",
+   "berilib ketgan"
+  ]
+ },
+ "ranch": {
+  "n": [
+   "ferma",
+   "rancho"
+  ]
+ },
+ "worn": {
+  "adj": [
+   "eskirgan",
+   "titilgan",
+   "charchagan"
+  ]
+ },
+ "grounds": {
+  "n": [
+   "hudud",
+   "asos",
+   "sabab",
+   "quyqa (qahva)"
+  ]
+ },
+ "conspiracy": {
+  "n": [
+   "fitna",
+   "til biriktirish"
+  ]
+ },
+ "thanksgiving": {
+  "n": [
+   "Shukrona kuni (bayram)",
+   "minnatdorchilik"
+  ]
+ },
+ "misunderstanding": {
+  "n": [
+   "tushunmovchilik",
+   "anglashilmovchilik"
+  ]
+ },
+ "tire": {
+  "v": [
+   "charchamoq",
+   "charchatmoq",
+   "zerikmoq"
+  ],
+  "n": [
+   "shina",
+   "g'ildirak rezinasi"
+  ]
+ },
+ "halt": {
+  "v": [
+   "to'xtamoq",
+   "to'xtatmoq"
+  ]
+ },
+ "immunity": {
+  "n": [
+   "immunitet",
+   "daxlsizlik",
+   "ozodlik (majburiyatdan)"
+  ]
+ },
+ "closely": {
+  "adv": [
+   "diqqat bilan",
+   "yaqindan",
+   "zich"
+  ]
+ },
+ "struggling": {
+  "n": [
+   "kurash",
+   "qiynalish"
+  ]
+ },
+ "sore": {
+  "adj": [
+   "og'riyotgan",
+   "achiydigan",
+   "xafa"
+  ],
+  "n": [
+   "yara",
+   "jarohat"
+  ]
+ },
+ "unconscious": {
+  "adj": [
+   "hushsiz",
+   "behush",
+   "ongsiz"
+  ],
+  "n": [
+   "ong osti"
+  ]
+ },
+ "fairly": {
+  "adv": [
+   "ancha",
+   "anchagina",
+   "adolatli ravishda"
+  ]
+ },
+ "wade": {
+  "v": [
+   "kechib o'tmoq",
+   "suvda yurmoq"
+  ]
+ },
+ "register": {
+  "n": [
+   "ro'yxat",
+   "jurnal",
+   "kassa apparati"
+  ],
+  "v": [
+   "ro'yxatdan o'tmoq",
+   "ro'yxatga olmoq",
+   "qayd etmoq"
+  ]
+ },
+ "ideal": {
+  "adj": [
+   "ideal",
+   "mukammal",
+   "eng mos"
+  ],
+  "n": [
+   "ideal",
+   "orzu",
+   "namuna"
+  ]
+ },
+ "spoil": {
+  "v": [
+   "buzmoq",
+   "aynimoq",
+   "erkalatib yubormoq"
+  ],
+  "n": [
+   "o'lja"
+  ]
+ },
+ "lance": {
+  "n": [
+   "nayza"
+  ],
+  "v": [
+   "yorib qo'ymoq (yarani)"
+  ]
+ },
+ "bloke": {
+  "n": [
+   "yigit",
+   "odam",
+   "kishi"
+  ]
+ },
+ "explode": {
+  "v": [
+   "portlamoq",
+   "yorilmoq",
+   "jahli chiqmoq"
+  ]
+ },
+ "immediate": {
+  "adj": [
+   "darhol",
+   "zudlik bilan",
+   "bevosita",
+   "eng yaqin"
+  ]
+ },
+ "combination": {
+  "n": [
+   "birikma",
+   "kombinatsiya",
+   "uyg'unlik"
+  ]
+ },
+ "develop": {
+  "v": [
+   "rivojlantirmoq",
+   "rivojlanmoq",
+   "ishlab chiqmoq",
+   "paydo bo'lmoq"
+  ]
+ },
+ "severe": {
+  "adj": [
+   "og'ir",
+   "qattiq",
+   "jiddiy",
+   "qahraton"
+  ]
+ },
+ "organized": {
+  "adj": [
+   "uyushgan",
+   "tartibli",
+   "tashkillashtirilgan"
+  ]
+ },
+ "gut": {
+  "n": [
+   "ichak",
+   "qorin",
+   "ichki sezgi"
+  ],
+  "v": [
+   "ichagini olmoq",
+   "ichini yondirib bitirmoq"
+  ]
+ },
+ "splendid": {
+  "adj": [
+   "ajoyib",
+   "zo'r",
+   "hashamatli"
+  ]
+ },
+ "vulnerable": {
+  "adj": [
+   "zaif",
+   "himoyasiz",
+   "ojiz"
+  ]
+ },
+ "retreat": {
+  "n": [
+   "chekinish",
+   "panoh joy",
+   "dam olish maskani"
+  ],
+  "v": [
+   "chekinmoq",
+   "orqaga qaytmoq"
+  ]
+ },
+ "nap": {
+  "v": [
+   "mizg'imoq",
+   "qisqa uxlamoq"
+  ],
+  "n": [
+   "mizg'ish",
+   "qisqa uyqu"
+  ]
+ },
+ "announce": {
+  "v": [
+   "e'lon qilmoq",
+   "ma'lum qilmoq"
+  ]
+ },
+ "jewelry": {
+  "n": [
+   "zargarlik buyumlari",
+   "taqinchoqlar"
+  ]
+ },
+ "groom": {
+  "n": [
+   "kuyov",
+   "otboqar"
+  ],
+  "v": [
+   "parvarish qilmoq",
+   "tayyorlamoq"
+  ]
+ },
+ "oops": {
+  "intj": [
+   "voy!",
+   "ey!"
+  ]
+ },
+ "drown": {
+  "v": [
+   "cho'kmoq",
+   "cho'ktirmoq",
+   "bosib ketmoq (ovozni)"
+  ]
+ },
+ "alike": {
+  "adj": [
+   "o'xshash",
+   "bir xil"
+  ],
+  "adv": [
+   "bir xilda",
+   "birdek"
+  ]
+ },
+ "burger": {
+  "n": [
+   "burger",
+   "gamburger"
+  ]
+ },
+ "wreck": {
+  "n": [
+   "vayrona",
+   "halokat",
+   "cho'kkan kema"
+  ],
+  "v": [
+   "vayron qilmoq",
+   "buzmoq",
+   "barbod qilmoq"
+  ]
+ },
+ "physically": {
+  "adv": [
+   "jismonan",
+   "jismoniy jihatdan"
+  ]
+ },
+ "sire": {
+  "n": [
+   "janobi oliylari",
+   "ota (hayvon)"
+  ],
+  "v": [
+   "otalik qilmoq (nasl)"
+  ]
+ },
+ "unexpected": {
+  "adj": [
+   "kutilmagan",
+   "to'satdan"
+  ]
+ },
+ "stink": {
+  "v": [
+   "sasimoq",
+   "badbo'y hid chiqarmoq"
+  ],
+  "n": [
+   "sassiq hid",
+   "badbo'y hid",
+   "janjal"
+  ]
+ },
+ "shooter": {
+  "n": [
+   "otuvchi",
+   "o'q uzuvchi",
+   "mergan"
+  ]
+ },
+ "instant": {
+  "n": [
+   "lahza",
+   "on"
+  ],
+  "adj": [
+   "bir zumda",
+   "darhol",
+   "tezpishar"
+  ]
+ },
+ "disturbing": {
+  "adj": [
+   "bezovta qiluvchi",
+   "tashvishli",
+   "qo'rqinchli"
+  ]
+ },
+ "scan": {
+  "v": [
+   "skanerlamoq",
+   "ko'zdan kechirmoq",
+   "tekshirmoq"
+  ],
+  "n": [
+   "skanerlash",
+   "tekshiruv"
+  ]
+ },
+ "electronic": {
+  "adj": [
+   "elektron"
+  ]
+ },
+ "overnight": {
+  "adv": [
+   "tunda",
+   "bir kechada",
+   "to'satdan"
+  ],
+  "adj": [
+   "tungi",
+   "bir kechalik",
+   "to'satdan"
+  ],
+  "v": [
+   "tunamoq"
+  ]
+ },
+ "counsel": {
+  "n": [
+   "maslahat",
+   "advokat"
+  ],
+  "v": [
+   "maslahat bermoq"
+  ]
+ },
+ "bait": {
+  "n": [
+   "xo'rak",
+   "yem",
+   "tuzoq"
+  ]
+ },
+ "heroin": {
+  "n": [
+   "geroin"
+  ]
+ },
+ "humble": {
+  "adj": [
+   "kamtar",
+   "oddiy",
+   "kamtarin"
+  ],
+  "v": [
+   "kamsitmoq",
+   "kamtar qilmoq"
+  ]
+ },
+ "tissue": {
+  "n": [
+   "salfetka",
+   "to'qima"
+  ]
+ },
+ "threaten": {
+  "v": [
+   "tahdid qilmoq",
+   "do'q qilmoq",
+   "xavf solmoq"
+  ]
+ },
+ "supreme": {
+  "adj": [
+   "oliy",
+   "eng yuqori",
+   "olamshumul"
+  ]
+ },
+ "bingo": {
+  "n": [
+   "bingo (o'yin)"
+  ],
+  "intj": [
+   "topdim!",
+   "mana!"
+  ]
+ },
+ "excitement": {
+  "n": [
+   "hayajon",
+   "zavq",
+   "to'lqinlanish"
+  ]
+ },
+ "broad": {
+  "adj": [
+   "keng",
+   "umumiy",
+   "yalpi"
+  ]
+ },
+ "lit": {
+  "adj": [
+   "yoritilgan",
+   "yoqilgan",
+   "zo'r (so'zlashuvda)"
+  ]
+ },
+ "dale": {
+  "n": [
+   "vodiy",
+   "soy"
+  ]
+ },
+ "foul": {
+  "adj": [
+   "badbo'y",
+   "iflos",
+   "qo'pol",
+   "yomon"
+  ],
+  "v": [
+   "ifloslantirmoq",
+   "qoidani buzmoq"
+  ],
+  "n": [
+   "qoidabuzarlik",
+   "faul"
+  ]
+ }
+}

@@ -1,0 +1,8860 @@
+{
+ "unbreakable": {
+  "l": "B2",
+  "uz": {
+   "adj": [
+    "sinmas",
+    "buzilmas",
+    "mustahkam"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "buzilmas, mustahkam",
+    "up": [
+     "indestructible",
+     "shatterproof"
+    ]
+   }
+  ],
+  "ex": "These plates are unbreakable, so they are perfect for picnics.",
+  "exuz": "Bu likopchalar sinmaydi, shuning uchun sayrga juda mos."
+ },
+ "imperishable": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "o'lmas",
+    "abadiy",
+    "buzilmas"
+   ]
+  },
+  "easy": [
+   "lasting"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "o'lmas, abadiy",
+    "up": [
+     "indestructible",
+     "undying",
+     "everlasting"
+    ]
+   }
+  ],
+  "ex": "The poet left behind an imperishable legacy for his people.",
+  "exuz": "Shoir o'z xalqiga o'lmas meros qoldirdi."
+ },
+ "impeach": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "rasman ayblamoq (mansabdor shaxsni)",
+    "impichment e'lon qilmoq"
+   ]
+  },
+  "easy": [
+   "accuse"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "rasman ayblamoq",
+    "up": [
+     "arraign",
+     "indict"
+    ]
+   }
+  ],
+  "ex": "Parliament voted to impeach the president for abuse of power.",
+  "exuz": "Parlament hokimiyatni suiiste'mol qilgani uchun prezidentga impichment e'lon qilishga ovoz berdi."
+ },
+ "apathy": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "loqaydlik",
+    "befarqlik",
+    "beparvolik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "loqaydlik, befarqlik",
+    "up": [
+     "indifference",
+     "lethargy",
+     "passivity"
+    ]
+   }
+  ],
+  "ex": "Voter apathy led to a very low turnout this year.",
+  "exuz": "Saylovchilarning loqaydligi bu yil ishtirok juda past bo'lishiga olib keldi."
+ },
+ "unconcern": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "befarqlik",
+    "beparvolik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "befarqlik",
+    "up": [
+     "indifference",
+     "nonchalance",
+     "insouciance"
+    ]
+   }
+  ],
+  "ex": "He looked at the broken window with complete unconcern.",
+  "exuz": "U singan derazaga mutlaqo befarqlik bilan qaradi."
+ },
+ "nonchalance": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "beparvolik",
+    "xotirjamlik",
+    "o'zini bee'tibor tutish"
+   ]
+  },
+  "easy": [
+   "calmness",
+   "coolness"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "beparvolik",
+    "up": [
+     "insouciance",
+     "unconcern"
+    ]
+   }
+  ],
+  "ex": "She hid her fear behind an air of nonchalance.",
+  "exuz": "U qo'rquvini beparvo ko'rinish ortiga yashirdi."
+ },
+ "dyspepsia": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "hazm buzilishi",
+    "dispepsiya"
+   ]
+  },
+  "easy": [
+   "indigestion"
+  ],
+  "ex": "The doctor said that eating too fast had caused his dyspepsia.",
+  "exuz": "Shifokor uning hazmi buzilishiga juda tez ovqatlanish sabab bo'lganini aytdi."
+ },
+ "obliquely": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "bilvosita",
+    "shama bilan",
+    "qiyalab"
+   ]
+  },
+  "easy": [
+   "indirectly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "bilvosita, ochiq aytmasdan",
+    "up": [
+     "circuitously",
+     "tangentially"
+    ]
+   }
+  ],
+  "ex": "She referred only obliquely to the problems in her family.",
+  "exuz": "U oilasidagi muammolarga faqat shama bilan to'xtalib o'tdi."
+ },
+ "self-reliance": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "o'z kuchiga tayanish",
+    "mustaqillik"
+   ]
+  },
+  "easy": [
+   "independence"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "o'z kuchiga tayanish",
+    "up": [
+     "self-sufficiency",
+     "autonomy"
+    ]
+   }
+  ],
+  "ex": "Living alone at university taught him self-reliance.",
+  "exuz": "Universitetda yolg'iz yashash unga o'z kuchiga tayanishni o'rgatdi."
+ },
+ "nonconformity": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "umumiy qoidalarga bo'ysunmaslik",
+    "ko'pchilikka moslashmaslik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "umumqabul qilingan qoidalarga bo'ysunmaslik",
+    "up": [
+     "unconventionality",
+     "dissent",
+     "heterodoxy"
+    ]
+   }
+  ],
+  "ex": "The artist was admired for his nonconformity and bold ideas.",
+  "exuz": "Rassom umumiy qoliplarga bo'ysunmasligi va dadil g'oyalari uchun qadrlanardi."
+ },
+ "uniqueness": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "noyoblik",
+    "betakrorlik",
+    "o'ziga xoslik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "betakrorlik, o'ziga xoslik",
+    "up": [
+     "distinctiveness",
+     "singularity",
+     "individuality"
+    ]
+   }
+  ],
+  "ex": "The uniqueness of each snowflake amazes scientists and children alike.",
+  "exuz": "Har bir qor uchqunining betakrorligi olimlarni ham, bolalarni ham hayratga soladi."
+ },
+ "distinctiveness": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "o'ziga xoslik",
+    "ajralib turish"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "o'ziga xoslik",
+    "up": [
+     "singularity",
+     "individuality"
+    ]
+   }
+  ],
+  "ex": "The distinctiveness of her voice makes every song memorable.",
+  "exuz": "Ovozining o'ziga xosligi har bir qo'shiqni esda qolarli qiladi."
+ },
+ "singly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "yakka-yakka",
+    "bittadan",
+    "alohida"
+   ]
+  },
+  "easy": [
+   "separately"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "yakka tartibda, alohida",
+    "up": [
+     "individually",
+     "severally"
+    ]
+   }
+  ],
+  "ex": "The guests arrived singly or in small groups.",
+  "exuz": "Mehmonlar yakka-yakka yoki kichik guruhlar bo'lib kelishdi."
+ },
+ "pamper": {
+  "l": "C1",
+  "uz": {
+   "v": [
+    "erkalamoq",
+    "taltaytirmoq",
+    "arzandalab parvarish qilmoq"
+   ]
+  },
+  "easy": [
+   "spoil"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "erkalamoq, taltaytirmoq",
+    "up": [
+     "indulge",
+     "cosset",
+     "mollycoddle"
+    ]
+   }
+  ],
+  "ex": "My grandparents always pamper us with sweets and presents.",
+  "exuz": "Bobom va buvim bizni doim shirinlik va sovg'alar bilan erkalatishadi."
+ },
+ "gratify": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "mamnun qilmoq",
+    "xursand qilmoq",
+    "qondirmoq (istakni)"
+   ]
+  },
+  "easy": [
+   "please",
+   "satisfy"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "mamnun qilmoq",
+    "up": [
+     "gladden",
+     "delight"
+    ]
+   },
+   {
+    "pos": "verb",
+    "uz": "istakni qondirmoq",
+    "up": [
+     "indulge",
+     "appease"
+    ]
+   }
+  ],
+  "ex": "It gratified the teacher to see her pupils succeed.",
+  "exuz": "O'quvchilarining muvaffaqiyatini ko'rish o'qituvchini mamnun qildi."
+ },
+ "leniency": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "yumshoqlik",
+    "muloyimlik",
+    "rahmdillik"
+   ]
+  },
+  "easy": [
+   "mercy"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "yumshoqlik, rahmdillik",
+    "up": [
+     "clemency",
+     "forbearance",
+     "indulgence"
+    ]
+   }
+  ],
+  "ex": "The judge showed leniency because the boy was so young.",
+  "exuz": "Bola juda yosh bo'lgani uchun sudya yumshoqlik ko'rsatdi."
+ },
+ "leniently": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "yumshoqlik bilan",
+    "qattiqqo'llik qilmasdan"
+   ]
+  },
+  "easy": [
+   "gently"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "yumshoqlik bilan, rahm qilib",
+    "up": [
+     "mercifully",
+     "indulgently"
+    ]
+   }
+  ],
+  "ex": "First-time offenders are usually treated more leniently.",
+  "exuz": "Birinchi marta qonun buzganlarga odatda yumshoqroq munosabatda bo'lishadi."
+ },
+ "permissively": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "erkinlik berib",
+    "ortiqcha yumshoqlik bilan"
+   ]
+  },
+  "easy": [
+   "freely"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "erkinlik berib",
+    "up": [
+     "indulgently",
+     "leniently"
+    ]
+   }
+  ],
+  "ex": "Children raised too permissively may struggle with rules later.",
+  "exuz": "Haddan tashqari erkin tarbiyalangan bolalar keyinchalik qoidalarga qiynalib ko'nikishi mumkin."
+ },
+ "inefficient": {
+  "l": "B2",
+  "uz": {
+   "adj": [
+    "samarasiz",
+    "unumsiz",
+    "ishni eplay olmaydigan"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "samarasiz, unumsiz",
+    "up": [
+     "ineffectual",
+     "unproductive",
+     "wasteful"
+    ]
+   }
+  ],
+  "ex": "The old heating system is inefficient and wastes a lot of energy.",
+  "exuz": "Eski isitish tizimi samarasiz va ko'p energiyani isrof qiladi."
+ },
+ "unavoidably": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "noiloj",
+    "muqarrar ravishda",
+    "chorasiz"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "muqarrar ravishda",
+    "up": [
+     "inevitably",
+     "inescapably",
+     "ineluctably"
+    ]
+   }
+  ],
+  "ex": "The flight was unavoidably delayed because of thick fog.",
+  "exuz": "Quyuq tuman tufayli reys noiloj kechiktirildi."
+ },
+ "indefensible": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "oqlab bo'lmaydigan",
+    "kechirib bo'lmas",
+    "himoyalab bo'lmaydigan"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "oqlab bo'lmaydigan",
+    "up": [
+     "unjustifiable",
+     "inexcusable",
+     "untenable"
+    ]
+   }
+  ],
+  "ex": "Such cruelty to animals is morally indefensible.",
+  "exuz": "Hayvonlarga bunday shafqatsizlikni axloqan oqlab bo'lmaydi."
+ },
+ "unforgivably": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "kechirib bo'lmas darajada"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "kechirib bo'lmas darajada",
+    "up": [
+     "inexcusably",
+     "unpardonably"
+    ]
+   }
+  ],
+  "ex": "He had been unforgivably rude to his own mother.",
+  "exuz": "U o'z onasiga kechirib bo'lmas darajada qo'pollik qilgan edi."
+ },
+ "unpardonably": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "kechirib bo'lmas darajada"
+   ]
+  },
+  "easy": [
+   "unforgivably"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "kechirib bo'lmas darajada",
+    "up": [
+     "inexcusably",
+     "indefensibly"
+    ]
+   }
+  ],
+  "ex": "The guard was unpardonably careless with the museum keys.",
+  "exuz": "Qorovul muzey kalitlariga kechirib bo'lmas darajada beparvo bo'lgan."
+ },
+ "unjustifiably": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "asossiz ravishda",
+    "nohaq"
+   ]
+  },
+  "easy": [
+   "unfairly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "asossiz ravishda",
+    "up": [
+     "unwarrantedly",
+     "indefensibly"
+    ]
+   }
+  ],
+  "ex": "The company raised its prices unjustifiably during the crisis.",
+  "exuz": "Kompaniya inqiroz paytida narxlarni asossiz ravishda oshirdi."
+ },
+ "inevitability": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "muqarrarlik",
+    "qochib qutulib bo'lmaslik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "muqarrarlik",
+    "up": [
+     "inescapability",
+     "ineluctability"
+    ]
+   }
+  ],
+  "ex": "Many people find it hard to accept the inevitability of change.",
+  "exuz": "Ko'pchilikka o'zgarishlarning muqarrarligini qabul qilish qiyin."
+ },
+ "ineluctability": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "muqarrarlik",
+    "qochib qutulib bo'lmaslik"
+   ]
+  },
+  "easy": [
+   "inevitability"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "muqarrarlik",
+    "up": [
+     "inescapability",
+     "inexorability"
+    ]
+   }
+  ],
+  "ex": "The tragedy shows the ineluctability of the hero's fate.",
+  "exuz": "Fojia qahramon taqdirining muqarrarligini ko'rsatadi."
+ },
+ "ineluctable": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "muqarrar",
+    "qochib bo'lmaydigan"
+   ]
+  },
+  "easy": [
+   "unavoidable",
+   "certain"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "muqarrar",
+    "up": [
+     "inescapable",
+     "inexorable"
+    ]
+   }
+  ],
+  "ex": "Growing old is an ineluctable part of human life.",
+  "exuz": "Qarish inson hayotining muqarrar qismidir."
+ },
+ "ineluctably": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "muqarrar ravishda"
+   ]
+  },
+  "easy": [
+   "inevitably"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "muqarrar ravishda",
+    "up": [
+     "inexorably",
+     "inescapably"
+    ]
+   }
+  ],
+  "ex": "One small lie led ineluctably to another.",
+  "exuz": "Bitta kichik yolg'on muqarrar ravishda boshqasiga olib keldi."
+ },
+ "unseasoned": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "tajribasiz",
+    "ziravorsiz"
+   ]
+  },
+  "easy": [
+   "inexperienced",
+   "plain"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "tajribasiz",
+    "up": [
+     "untried",
+     "callow",
+     "untested"
+    ]
+   }
+  ],
+  "ex": "The coach sent a team of unseasoned players onto the field.",
+  "exuz": "Murabbiy maydonga tajribasiz o'yinchilardan iborat jamoani tushirdi."
+ },
+ "callow": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "g'o'r",
+    "tajribasiz",
+    "pishmagan"
+   ]
+  },
+  "easy": [
+   "inexperienced",
+   "immature"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "g'o'r, tajribasiz",
+    "up": [
+     "unseasoned",
+     "puerile",
+     "unfledged"
+    ]
+   }
+  ],
+  "ex": "He was a callow youth when he first left home.",
+  "exuz": "Uyidan ilk bor ketganida u g'o'r yigitcha edi."
+ },
+ "unaccountably": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "tushunib bo'lmas tarzda",
+    "negadir"
+   ]
+  },
+  "easy": [
+   "strangely"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "tushunib bo'lmas tarzda",
+    "up": [
+     "inexplicably",
+     "unfathomably"
+    ]
+   }
+  ],
+  "ex": "The dog was unaccountably afraid of the empty room.",
+  "exuz": "It negadir bo'sh xonadan qo'rqardi."
+ },
+ "inerrancy": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "xatosizlik",
+    "yanglishmaslik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "xatosizlik",
+    "up": [
+     "infallibility",
+     "faultlessness"
+    ]
+   }
+  ],
+  "ex": "Some scholars debate the inerrancy of ancient texts.",
+  "exuz": "Ba'zi olimlar qadimgi matnlarning xatosizligi haqida bahslashadi."
+ },
+ "faultlessness": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "benuqsonlik",
+    "bekamu ko'stlik"
+   ]
+  },
+  "easy": [
+   "perfection"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "benuqsonlik",
+    "up": [
+     "flawlessness",
+     "impeccability"
+    ]
+   }
+  ],
+  "ex": "The judges praised the faultlessness of her performance.",
+  "exuz": "Hakamlar uning ijrosi benuqsonligini maqtashdi."
+ },
+ "unerring": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "xatosiz",
+    "yanglishmas",
+    "aniq"
+   ]
+  },
+  "easy": [
+   "accurate"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "xatosiz, yanglishmas",
+    "up": [
+     "infallible",
+     "unfailing"
+    ]
+   }
+  ],
+  "ex": "She has an unerring sense of direction, even in the mountains.",
+  "exuz": "U hatto tog'larda ham yo'nalishni xatosiz sezadi."
+ },
+ "foolproof": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "ishonchli",
+    "xato qilib bo'lmaydigan",
+    "juda sodda"
+   ]
+  },
+  "easy": [
+   "reliable"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "xatosiz ishlaydigan, ishonchli",
+    "up": [
+     "infallible",
+     "unfailing"
+    ]
+   }
+  ],
+  "ex": "There is no foolproof method for learning a language quickly.",
+  "exuz": "Tilni tez o'rganishning hech qanday xatosiz usuli yo'q."
+ },
+ "unerringly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "xatosiz",
+    "yanglishmasdan"
+   ]
+  },
+  "easy": [
+   "accurately"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "xatosiz, yanglishmasdan",
+    "up": [
+     "infallibly",
+     "unfailingly"
+    ]
+   }
+  ],
+  "ex": "The birds fly unerringly back to the same nest.",
+  "exuz": "Qushlar yanglishmasdan yana o'sha uyaga uchib qaytadi."
+ },
+ "extrapolation": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "mavjud ma'lumotga tayanib taxmin qilish",
+    "ekstrapolyatsiya"
+   ]
+  },
+  "easy": [
+   "estimate"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "ma'lumotga asoslangan taxmin",
+    "up": [
+     "projection",
+     "inference"
+    ]
+   }
+  ],
+  "ex": "The population forecast is only an extrapolation from past data.",
+  "exuz": "Aholi soni prognozi o'tgan ma'lumotlarga asoslangan taxmin, xolos."
+ },
+ "second-rate": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "past sifatli",
+    "o'rtamiyona",
+    "ikkinchi darajali"
+   ]
+  },
+  "easy": [
+   "poor"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "o'rtamiyona, past sifatli",
+    "up": [
+     "mediocre",
+     "inferior",
+     "substandard"
+    ]
+   }
+  ],
+  "ex": "Nobody wants to pay so much for a second-rate hotel.",
+  "exuz": "Hech kim past sifatli mehmonxona uchun buncha pul to'lashni istamaydi."
+ },
+ "insufferably": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "chidab bo'lmas darajada"
+   ]
+  },
+  "easy": [
+   "terribly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "chidab bo'lmas darajada",
+    "up": [
+     "unbearably",
+     "intolerably",
+     "insupportably"
+    ]
+   }
+  ],
+  "ex": "He became insufferably proud after winning one small prize.",
+  "exuz": "U bitta kichik sovrin yutgach, chidab bo'lmas darajada kibrli bo'lib qoldi."
+ },
+ "unfaithfulness": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "vafosizlik",
+    "bevafolik",
+    "xiyonat"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "vafosizlik, xiyonat",
+    "up": [
+     "disloyalty",
+     "infidelity",
+     "perfidy"
+    ]
+   }
+  ],
+  "ex": "In the legend, the king is punished for his unfaithfulness.",
+  "exuz": "Rivoyatda shoh vafosizligi uchun jazolanadi."
+ },
+ "betrayal": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "xiyonat",
+    "sotqinlik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "xiyonat, sotqinlik",
+    "up": [
+     "treachery",
+     "disloyalty",
+     "perfidy"
+    ]
+   }
+  ],
+  "ex": "Telling my secret to everyone was a betrayal of our friendship.",
+  "exuz": "Sirimni hammaga aytish do'stligimizga xiyonat edi."
+ },
+ "immeasurable": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "o'lchab bo'lmas",
+    "beqiyos",
+    "cheksiz"
+   ]
+  },
+  "easy": [
+   "huge"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "beqiyos, cheksiz",
+    "up": [
+     "incalculable",
+     "inestimable",
+     "boundless"
+    ]
+   }
+  ],
+  "ex": "Clean water has brought immeasurable benefits to the village.",
+  "exuz": "Toza suv qishloqqa beqiyos foyda keltirdi."
+ },
+ "immeasurably": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "beqiyos darajada",
+    "o'lchab bo'lmas darajada"
+   ]
+  },
+  "easy": [
+   "greatly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "beqiyos darajada",
+    "up": [
+     "incalculably",
+     "infinitely",
+     "inestimably"
+    ]
+   }
+  ],
+  "ex": "My English has improved immeasurably since I began reading novels.",
+  "exuz": "Roman o'qishni boshlaganimdan beri ingliz tilim beqiyos darajada yaxshilandi."
+ },
+ "boundlessly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "cheksiz",
+    "behad",
+    "benihoya"
+   ]
+  },
+  "easy": [
+   "endlessly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "cheksiz, behad",
+    "up": [
+     "limitlessly",
+     "infinitely",
+     "immeasurably"
+    ]
+   }
+  ],
+  "ex": "Little children are boundlessly curious about the world.",
+  "exuz": "Kichkina bolalar dunyoga cheksiz qiziqish bilan qaraydi."
+ },
+ "incomparably": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "beqiyos",
+    "tengsiz darajada"
+   ]
+  },
+  "easy": [
+   "far"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "beqiyos darajada",
+    "up": [
+     "immeasurably",
+     "inimitably"
+    ]
+   }
+  ],
+  "ex": "The view from the top was incomparably beautiful.",
+  "exuz": "Cho'qqidan ko'ringan manzara beqiyos go'zal edi."
+ },
+ "boundlessness": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "cheksizlik",
+    "bepoyonlik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "cheksizlik, bepoyonlik",
+    "up": [
+     "infinity",
+     "immensity",
+     "limitlessness"
+    ]
+   }
+  ],
+  "ex": "Standing on the shore, he felt the boundlessness of the ocean.",
+  "exuz": "Sohilda turib, u ummonning bepoyonligini his qildi."
+ },
+ "whistle-blower": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "tashkilotdagi qonunbuzarlikni fosh qiluvchi xodim"
+   ]
+  },
+  "ex": "A whistle-blower revealed that the factory was polluting the river.",
+  "exuz": "Bir xodim zavod daryoni ifloslantirayotganini fosh qildi."
+ },
+ "instructive": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "ibratli",
+    "o'rgatuvchi",
+    "foydali"
+   ]
+  },
+  "easy": [
+   "useful"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "ibratli, bilim beruvchi",
+    "up": [
+     "enlightening",
+     "edifying",
+     "illuminating"
+    ]
+   }
+  ],
+  "ex": "The visit to the science museum was both enjoyable and instructive.",
+  "exuz": "Fan muzeyiga tashrif ham maroqli, ham ibratli bo'ldi."
+ },
+ "resourcefulness": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "topqirlik",
+    "uddaburonlik",
+    "ishbilarmonlik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "topqirlik, uddaburonlik",
+    "up": [
+     "ingenuity",
+     "inventiveness"
+    ]
+   }
+  ],
+  "ex": "The lost climbers survived thanks to their resourcefulness.",
+  "exuz": "Adashib qolgan alpinistlar topqirligi tufayli omon qolishdi."
+ },
+ "artless": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "samimiy",
+    "soddadil",
+    "tabiiy"
+   ]
+  },
+  "easy": [
+   "simple",
+   "natural"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "samimiy, soddadil",
+    "up": [
+     "ingenuous",
+     "guileless",
+     "unaffected"
+    ]
+   }
+  ],
+  "ex": "The child's artless question made everyone smile.",
+  "exuz": "Bolaning soddadil savoli hammani jilmaytirdi."
+ },
+ "artlessly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "soddadillik bilan",
+    "samimiy"
+   ]
+  },
+  "easy": [
+   "simply"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "soddadillik bilan",
+    "up": [
+     "ingenuously",
+     "guilelessly"
+    ]
+   }
+  ],
+  "ex": "\"You look old,\" said the little girl artlessly.",
+  "exuz": "«Siz qari ko'rinasiz», dedi qizcha soddadillik bilan."
+ },
+ "obsequious": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "laganbardor",
+    "xushomadgo'y"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "laganbardor, xushomadgo'y",
+    "up": [
+     "sycophantic",
+     "servile",
+     "fawning"
+    ]
+   }
+  ],
+  "ex": "The obsequious waiter bowed at every word the rich man said.",
+  "exuz": "Laganbardor ofitsiant boy odamning har bir so'ziga ta'zim qilardi."
+ },
+ "sycophantic": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "xushomadgo'y",
+    "laganbardor"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "xushomadgo'y, laganbardor",
+    "up": [
+     "obsequious",
+     "servile",
+     "fawning"
+    ]
+   }
+  ],
+  "ex": "The dictator was surrounded by sycophantic advisers.",
+  "exuz": "Diktator atrofini xushomadgo'y maslahatchilar o'rab olgan edi."
+ },
+ "fawning": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "laganbardor",
+    "xushomadgo'y"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "laganbardor, xushomadgo'y",
+    "up": [
+     "obsequious",
+     "sycophantic",
+     "servile"
+    ]
+   }
+  ],
+  "ex": "The actor soon grew tired of his fawning admirers.",
+  "exuz": "Aktyor xushomadgo'y muxlislaridan tez orada charchadi."
+ },
+ "unctuous": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "soxta xushmuomala",
+    "yaltoqi",
+    "yog'li"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "soxta xushmuomala, yaltoqi",
+    "up": [
+     "oleaginous",
+     "obsequious",
+     "ingratiating"
+    ]
+   }
+  ],
+  "ex": "I did not trust the salesman's unctuous smile.",
+  "exuz": "Men sotuvchining yaltoqi tabassumiga ishonmadim."
+ },
+ "obsequiously": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "laganbardorlik bilan",
+    "yaltoqlanib"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "laganbardorlik bilan",
+    "up": [
+     "sycophantically",
+     "servilely"
+    ]
+   }
+  ],
+  "ex": "The servants bowed obsequiously before the visiting prince.",
+  "exuz": "Xizmatkorlar tashrif buyurgan shahzoda oldida laganbardorlik bilan ta'zim qilishdi."
+ },
+ "populate": {
+  "l": "C1",
+  "uz": {
+   "v": [
+    "yashamoq (hududda)",
+    "makon qilmoq",
+    "aholi bilan to'ldirmoq"
+   ]
+  },
+  "easy": [
+   "live in"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "yashamoq, makon qilmoq",
+    "up": [
+     "inhabit",
+     "colonize"
+    ]
+   }
+  ],
+  "ex": "The island is populated mainly by fishermen and their families.",
+  "exuz": "Orolda asosan baliqchilar va ularning oilalari yashaydi."
+ },
+ "birthright": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "tug'ma huquq",
+    "tug'ilgandan berilgan haq"
+   ]
+  },
+  "easy": [
+   "right"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "tug'ma huquq",
+    "up": [
+     "entitlement",
+     "prerogative"
+    ]
+   }
+  ],
+  "ex": "Many people believe that education is every child's birthright.",
+  "exuz": "Ko'pchilik ta'lim har bir bolaning tug'ma huquqi deb hisoblaydi."
+ },
+ "instigate": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "qo'zg'atmoq",
+    "gijgijlamoq",
+    "boshlab bermoq"
+   ]
+  },
+  "easy": [
+   "start",
+   "cause"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "qo'zg'atmoq, gijgijlamoq",
+    "up": [
+     "incite",
+     "provoke",
+     "foment"
+    ]
+   }
+  ],
+  "ex": "He was accused of trying to instigate a riot.",
+  "exuz": "U tartibsizlik qo'zg'atishga uringanlikda ayblandi."
+ },
+ "infuse": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "singdirmoq",
+    "to'ldirmoq (his bilan)",
+    "damlamoq"
+   ]
+  },
+  "easy": [
+   "fill"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "singdirmoq, to'ldirmoq",
+    "up": [
+     "imbue",
+     "instil",
+     "suffuse"
+    ]
+   }
+  ],
+  "ex": "The new teacher infused the whole class with energy.",
+  "exuz": "Yangi o'qituvchi butun sinfga g'ayrat bag'ishladi."
+ },
+ "inequity": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "adolatsizlik",
+    "tengsizlik"
+   ]
+  },
+  "easy": [
+   "unfairness"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "adolatsizlik",
+    "up": [
+     "injustice",
+     "partiality"
+    ]
+   }
+  ],
+  "ex": "The report describes inequity in access to health care.",
+  "exuz": "Hisobotda tibbiy xizmatdan foydalanishdagi adolatsizlik tasvirlangan."
+ },
+ "detainee": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "hibsga olingan shaxs",
+    "ushlab turilgan shaxs"
+   ]
+  },
+  "easy": [
+   "prisoner"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "hibsdagi shaxs",
+    "up": [
+     "captive",
+     "internee"
+    ]
+   }
+  ],
+  "ex": "Each detainee has the right to speak to a lawyer.",
+  "exuz": "Har bir hibsga olingan shaxs advokat bilan gaplashish huquqiga ega."
+ },
+ "blameless": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "beayb",
+    "begunoh"
+   ]
+  },
+  "easy": [
+   "innocent"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "beayb, begunoh",
+    "up": [
+     "irreproachable",
+     "guiltless",
+     "unimpeachable"
+    ]
+   }
+  ],
+  "ex": "She has led a quiet and blameless life.",
+  "exuz": "U sokin va beayb hayot kechirgan."
+ },
+ "guiltless": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "begunoh",
+    "aybsiz"
+   ]
+  },
+  "easy": [
+   "innocent"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "begunoh, aybsiz",
+    "up": [
+     "irreproachable",
+     "inculpable"
+    ]
+   }
+  ],
+  "ex": "The court finally declared the prisoner guiltless.",
+  "exuz": "Sud nihoyat mahbusni begunoh deb e'lon qildi."
+ },
+ "unsuspecting": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "hech narsadan shubhalanmagan",
+    "bexabar"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "bexabar, shubhalanmagan",
+    "up": [
+     "unwary",
+     "unwitting"
+    ]
+   }
+  ],
+  "ex": "The thief sold fake tickets to unsuspecting tourists.",
+  "exuz": "O'g'ri hech narsadan shubhalanmagan sayyohlarga soxta chiptalar sotdi."
+ },
+ "groundbreaking": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "yangi davr ochuvchi",
+    "inqilobiy",
+    "kashfiyotga teng"
+   ]
+  },
+  "easy": [
+   "new"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "inqilobiy, yangilik ochuvchi",
+    "up": [
+     "pioneering",
+     "innovative",
+     "revolutionary"
+    ]
+   }
+  ],
+  "ex": "Her groundbreaking research changed the way we treat cancer.",
+  "exuz": "Uning inqilobiy tadqiqoti saratonni davolash usulini o'zgartirdi."
+ },
+ "pioneering": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "ilk",
+    "yangi yo'l ochgan",
+    "peshqadam"
+   ]
+  },
+  "easy": [
+   "first",
+   "new"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "yangi yo'l ochgan",
+    "up": [
+     "groundbreaking",
+     "innovative",
+     "trailblazing"
+    ]
+   }
+  ],
+  "ex": "He is famous for his pioneering work in heart surgery.",
+  "exuz": "U yurak jarrohligida yangi yo'l ochgan ishlari bilan mashhur."
+ },
+ "groundbreaker": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "yo'l ochuvchi",
+    "kashshof"
+   ]
+  },
+  "easy": [
+   "pioneer"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "kashshof, yo'l ochuvchi",
+    "up": [
+     "trailblazer",
+     "innovator"
+    ]
+   }
+  ],
+  "ex": "As the first woman pilot in the country, she was a groundbreaker.",
+  "exuz": "Mamlakatdagi birinchi ayol uchuvchi sifatida u kashshof edi."
+ },
+ "imputation": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "ayb qo'yish",
+    "nisbat berish",
+    "ayblov"
+   ]
+  },
+  "easy": [
+   "accusation"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "ayb qo'yish",
+    "up": [
+     "attribution",
+     "ascription",
+     "insinuation"
+    ]
+   }
+  ],
+  "ex": "The minister angrily rejected any imputation of dishonesty.",
+  "exuz": "Vazir uni insofsizlikda ayblashlarini g'azab bilan rad etdi."
+ },
+ "inquest": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "o'lim sababini aniqlash bo'yicha sud tergovi",
+    "surishtiruv"
+   ]
+  },
+  "easy": [
+   "investigation"
+  ],
+  "ex": "An inquest was held to find the cause of his death.",
+  "exuz": "Uning o'limi sababini aniqlash uchun sud tergovi o'tkazildi."
+ },
+ "probing": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "sinchkov",
+    "teran",
+    "tub mohiyatni ochuvchi"
+   ],
+   "n": [
+    "sinchiklab surishtirish"
+   ]
+  },
+  "easy": [
+   "deep"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "sinchkov, teran",
+    "up": [
+     "searching",
+     "penetrating",
+     "incisive"
+    ]
+   }
+  ],
+  "ex": "The journalist asked the mayor some probing questions.",
+  "exuz": "Jurnalist hokimga bir nechta sinchkov savol berdi."
+ },
+ "lunacy": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "telbalik",
+    "aqlsizlik",
+    "jinnilik"
+   ]
+  },
+  "easy": [
+   "madness"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "telbalik, aqlsizlik",
+    "up": [
+     "insanity",
+     "folly",
+     "idiocy"
+    ]
+   }
+  ],
+  "ex": "It would be lunacy to swim in the sea during a storm.",
+  "exuz": "Bo'ron paytida dengizda suzish telbalik bo'lardi."
+ },
+ "derangement": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "aqldan ozish",
+    "ruhiy buzilish",
+    "tartibsizlik"
+   ]
+  },
+  "easy": [
+   "madness"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "ruhiy buzilish",
+    "up": [
+     "insanity",
+     "lunacy"
+    ]
+   }
+  ],
+  "ex": "In the novel, grief drives the king to derangement.",
+  "exuz": "Romanda qayg'u shohni aqldan ozdiradi."
+ },
+ "unquenchable": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "qondirib bo'lmas",
+    "so'nmas"
+   ]
+  },
+  "easy": [
+   "endless"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "qondirib bo'lmas",
+    "up": [
+     "insatiable",
+     "inexhaustible"
+    ]
+   }
+  ],
+  "ex": "She has an unquenchable thirst for knowledge.",
+  "exuz": "Unda bilimga so'nmas chanqoqlik bor."
+ },
+ "engraving": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "o'yma rasm",
+    "o'ymakorlik",
+    "gravyura"
+   ]
+  },
+  "ex": "The old book contains a fine engraving of the city.",
+  "exuz": "Eski kitobda shaharning nafis gravyurasi bor."
+ },
+ "precariously": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "omonat",
+    "xavfli holatda"
+   ]
+  },
+  "easy": [
+   "dangerously"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "omonat, xavfli holatda",
+    "up": [
+     "perilously",
+     "insecurely",
+     "unstably"
+    ]
+   }
+  ],
+  "ex": "A pile of books was balanced precariously on the chair.",
+  "exuz": "Bir uyum kitob stul ustida omonat turardi."
+ },
+ "unsteadily": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "gandiraklab",
+    "beqaror",
+    "qaltirab"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "gandiraklab, beqaror",
+    "up": [
+     "shakily",
+     "falteringly"
+    ]
+   }
+  ],
+  "ex": "The old man rose unsteadily and reached for his stick.",
+  "exuz": "Chol gandiraklab o'rnidan turdi va hassasiga qo'l uzatdi."
+ },
+ "tactlessly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "odobsizlarcha",
+    "andishasizlik bilan"
+   ]
+  },
+  "easy": [
+   "rudely"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "andishasizlik bilan",
+    "up": [
+     "insensitively",
+     "indiscreetly"
+    ]
+   }
+  ],
+  "ex": "He tactlessly asked her how old she was.",
+  "exuz": "U andishasizlik bilan ayolning yoshini so'radi."
+ },
+ "thoughtlessly": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "o'ylamasdan",
+    "beparvolik bilan"
+   ]
+  },
+  "easy": [
+   "carelessly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "o'ylamasdan, beparvolik bilan",
+    "up": [
+     "inconsiderately",
+     "heedlessly",
+     "unthinkingly"
+    ]
+   }
+  ],
+  "ex": "Someone had thoughtlessly left glass on the beach.",
+  "exuz": "Kimdir o'ylamasdan sohilda shisha qoldirib ketibdi."
+ },
+ "indivisible": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "bo'linmas",
+    "ajralmas"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "bo'linmas, ajralmas",
+    "up": [
+     "inseparable",
+     "indissoluble"
+    ]
+   }
+  ],
+  "ex": "The president called the nation one and indivisible.",
+  "exuz": "Prezident millatni yagona va bo'linmas deb atadi."
+ },
+ "inextricable": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "chambarchas",
+    "ajratib bo'lmas"
+   ]
+  },
+  "easy": [
+   "inseparable"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "ajratib bo'lmas",
+    "up": [
+     "indissoluble",
+     "indivisible"
+    ]
+   }
+  ],
+  "ex": "There is an inextricable link between language and culture.",
+  "exuz": "Til va madaniyat o'rtasida chambarchas bog'liqlik bor."
+ },
+ "perspicacity": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "ziyraklik",
+    "farosat",
+    "o'tkir fahm"
+   ]
+  },
+  "easy": [
+   "insight"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "ziyraklik, o'tkir fahm",
+    "up": [
+     "acumen",
+     "discernment",
+     "perceptiveness"
+    ]
+   }
+  ],
+  "ex": "Her perspicacity helped her see through his lies at once.",
+  "exuz": "Ziyrakligi uning yolg'onini darhol payqashga yordam berdi."
+ },
+ "impertinence": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "surbetlik",
+    "betakalluflik",
+    "odobsizlik"
+   ]
+  },
+  "easy": [
+   "rudeness",
+   "cheek"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "surbetlik",
+    "up": [
+     "insolence",
+     "impudence",
+     "effrontery"
+    ]
+   }
+  ],
+  "ex": "The headmaster would not tolerate such impertinence from pupils.",
+  "exuz": "Direktor o'quvchilarning bunday surbetligiga chidab turmasdi."
+ },
+ "sleeplessness": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "uyqusizlik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "uyqusizlik",
+    "up": [
+     "insomnia",
+     "wakefulness"
+    ]
+   }
+  ],
+  "ex": "Too much coffee can cause headaches and sleeplessness.",
+  "exuz": "Haddan ortiq qahva bosh og'rig'i va uyqusizlikka olib kelishi mumkin."
+ },
+ "wakefulness": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "uyg'oqlik",
+    "bedorlik"
+   ]
+  },
+  "ex": "The bright light of screens increases wakefulness at night.",
+  "exuz": "Ekranlarning yorqin nuri kechasi uyg'oqlikni kuchaytiradi."
+ },
+ "precariousness": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "beqarorlik",
+    "omonatlik"
+   ]
+  },
+  "easy": [
+   "insecurity"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "beqarorlik, omonatlik",
+    "up": [
+     "instability",
+     "uncertainty"
+    ]
+   }
+  ],
+  "ex": "Farmers know the precariousness of life in dry regions.",
+  "exuz": "Dehqonlar qurg'oqchil hududlardagi hayotning omonatligini yaxshi bilishadi."
+ },
+ "contributory": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "sabab bo'luvchi",
+    "ta'sir ko'rsatuvchi",
+    "badalli"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "sabab bo'luvchi",
+    "up": [
+     "conducive",
+     "instrumental"
+    ]
+   }
+  ],
+  "ex": "Stress was a contributory factor in his illness.",
+  "exuz": "Stress uning kasalligiga sabab bo'lgan omillardan biri edi."
+ },
+ "rebelliousness": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "isyonkorlik",
+    "itoatsizlik"
+   ]
+  },
+  "easy": [
+   "disobedience"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "isyonkorlik, itoatsizlik",
+    "up": [
+     "defiance",
+     "insubordination"
+    ]
+   }
+  ],
+  "ex": "A little rebelliousness is normal in teenagers.",
+  "exuz": "O'smirlarda biroz itoatsizlik bo'lishi odatiy hol."
+ },
+ "insupportable": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "chidab bo'lmas",
+    "toqat qilib bo'lmas"
+   ]
+  },
+  "easy": [
+   "unbearable"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "chidab bo'lmas",
+    "up": [
+     "intolerable",
+     "insufferable"
+    ]
+   }
+  ],
+  "ex": "The heat in the crowded room became insupportable.",
+  "exuz": "Gavjum xonadagi issiq chidab bo'lmas darajaga yetdi."
+ },
+ "scant": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "juda oz",
+    "yetarli bo'lmagan",
+    "arzimas"
+   ]
+  },
+  "easy": [
+   "little"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "juda oz, yetarli bo'lmagan",
+    "up": [
+     "meagre",
+     "sparse",
+     "insufficient"
+    ]
+   }
+  ],
+  "ex": "The driver paid scant attention to the road signs.",
+  "exuz": "Haydovchi yo'l belgilariga juda kam e'tibor berdi."
+ },
+ "unimpaired": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "zarar ko'rmagan",
+    "susaymagan"
+   ]
+  },
+  "easy": [
+   "undamaged"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "zarar ko'rmagan",
+    "up": [
+     "intact",
+     "undiminished"
+    ]
+   }
+  ],
+  "ex": "At ninety, his memory remains completely unimpaired.",
+  "exuz": "To'qson yoshida ham uning xotirasi mutlaqo susaymagan."
+ },
+ "coordinated": {
+  "l": "B2",
+  "uz": {
+   "adj": [
+    "muvofiqlashtirilgan",
+    "uyg'un",
+    "chaqqon"
+   ]
+  },
+  "easy": [
+   "organized"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "muvofiqlashtirilgan",
+    "up": [
+     "orchestrated",
+     "synchronized",
+     "concerted"
+    ]
+   }
+  ],
+  "ex": "The rescue required a coordinated effort by three teams.",
+  "exuz": "Qutqaruv ishlari uch guruhning muvofiqlashtirilgan harakatini talab qildi."
+ },
+ "unification": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "birlashish",
+    "birlashtirish"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "birlashish",
+    "up": [
+     "consolidation",
+     "amalgamation"
+    ]
+   }
+  ],
+  "ex": "The unification of Germany took place in 1990.",
+  "exuz": "Germaniyaning birlashishi 1990-yilda yuz bergan."
+ },
+ "probity": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "halollik",
+    "vijdonlilik"
+   ]
+  },
+  "easy": [
+   "honesty"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "halollik, vijdonlilik",
+    "up": [
+     "integrity",
+     "rectitude",
+     "uprightness"
+    ]
+   }
+  ],
+  "ex": "We need judges of absolute probity.",
+  "exuz": "Bizga mutlaqo halol sudyalar kerak."
+ },
+ "uprightness": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "halollik",
+    "to'g'rilik",
+    "tik turish"
+   ]
+  },
+  "easy": [
+   "honesty"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "halollik, to'g'rilik",
+    "up": [
+     "rectitude",
+     "probity",
+     "integrity"
+    ]
+   }
+  ],
+  "ex": "The old teacher was respected for his moral uprightness.",
+  "exuz": "Keksa o'qituvchini halolligi uchun hurmat qilishardi."
+ },
+ "erudition": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "bilimdonlik",
+    "chuqur ilm"
+   ]
+  },
+  "easy": [
+   "knowledge",
+   "learning"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "bilimdonlik, chuqur ilm",
+    "up": [
+     "scholarship",
+     "learnedness"
+    ]
+   }
+  ],
+  "ex": "The professor's lectures were full of wit and erudition.",
+  "exuz": "Professorning ma'ruzalari hazil va chuqur ilmga boy edi."
+ },
+ "meddling": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "birovning ishiga aralashish"
+   ],
+   "adj": [
+    "birovning ishiga aralashadigan"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "birovning ishiga aralashish",
+    "up": [
+     "interference",
+     "intrusion"
+    ]
+   },
+   {
+    "pos": "adj",
+    "uz": "hamma narsaga aralashadigan",
+    "up": [
+     "interfering",
+     "officious",
+     "intrusive"
+    ]
+   }
+  ],
+  "ex": "She was tired of her neighbour's constant meddling.",
+  "exuz": "U qo'shnisining doimiy aralashuvidan charchagan edi."
+ },
+ "intertwined": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "chirmashgan",
+    "chambarchas bog'liq"
+   ]
+  },
+  "easy": [
+   "linked",
+   "connected"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "chambarchas bog'liq",
+    "up": [
+     "interwoven",
+     "entwined",
+     "interconnected"
+    ]
+   }
+  ],
+  "ex": "The histories of the two nations are closely intertwined.",
+  "exuz": "Ikki xalqning tarixi o'zaro chambarchas bog'liq."
+ },
+ "interconnected": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "o'zaro bog'langan"
+   ]
+  },
+  "easy": [
+   "linked"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "o'zaro bog'langan",
+    "up": [
+     "interrelated",
+     "intertwined",
+     "interdependent"
+    ]
+   }
+  ],
+  "ex": "In nature, all living things are interconnected.",
+  "exuz": "Tabiatda barcha tirik mavjudotlar o'zaro bog'langan."
+ },
+ "meshing": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "o'zaro ilashish",
+    "bir-biriga mos tushish"
+   ]
+  },
+  "easy": [
+   "matching"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "bir-biriga mos tushish",
+    "up": [
+     "interlocking",
+     "dovetailing"
+    ]
+   }
+  ],
+  "ex": "The smooth meshing of the gears keeps the machine quiet.",
+  "exuz": "Tishli g'ildiraklarning silliq ilashishi mashinaning shovqinsiz ishlashini ta'minlaydi."
+ },
+ "intervening": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "oradagi",
+    "oraliqdagi"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "oradagi, oraliqdagi",
+    "up": [
+     "intermediate",
+     "interim"
+    ]
+   }
+  ],
+  "ex": "They met again in 2010 and discussed the intervening years.",
+  "exuz": "Ular 2010-yilda yana uchrashib, oradagi yillar haqida gaplashishdi."
+ },
+ "inquisition": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "qattiq so'roq",
+    "inkvizitsiya",
+    "tergov"
+   ]
+  },
+  "easy": [
+   "questioning"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "qattiq so'roq, tergov",
+    "up": [
+     "interrogation",
+     "cross-examination"
+    ]
+   }
+  ],
+  "ex": "I came home late and faced an inquisition from my parents.",
+  "exuz": "Uyga kech keldim va ota-onamning qattiq so'rog'iga uchradim."
+ },
+ "inquiring": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "qiziquvchan",
+    "savol nazari bilan qaragan"
+   ]
+  },
+  "easy": [
+   "curious"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "qiziquvchan",
+    "up": [
+     "inquisitive",
+     "probing"
+    ]
+   }
+  ],
+  "ex": "Good science books are written for inquiring minds.",
+  "exuz": "Yaxshi ilmiy kitoblar qiziquvchan kishilar uchun yoziladi."
+ },
+ "quizzical": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "savolomuz",
+    "hayron",
+    "biroz kulgili"
+   ]
+  },
+  "easy": [
+   "puzzled"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "savolomuz, hayron",
+    "up": [
+     "questioning",
+     "perplexed"
+    ]
+   }
+  ],
+  "ex": "She gave him a quizzical look when he began to sing.",
+  "exuz": "U kuylay boshlaganida, qiz unga savolomuz qaradi."
+ },
+ "inquiringly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "savolomuz",
+    "savol nazari bilan"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "savolomuz",
+    "up": [
+     "questioningly",
+     "quizzically"
+    ]
+   }
+  ],
+  "ex": "The waiter looked inquiringly at the empty chair.",
+  "exuz": "Ofitsiant bo'sh stulga savolomuz qaradi."
+ },
+ "quizzically": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "savolomuz",
+    "hayron bo'lib"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "savolomuz, hayron bo'lib",
+    "up": [
+     "questioningly",
+     "inquiringly"
+    ]
+   }
+  ],
+  "ex": "He raised one eyebrow quizzically and waited for an answer.",
+  "exuz": "U bir qoshini savolomuz ko'tarib, javob kutdi."
+ },
+ "intertwine": {
+  "l": "C1",
+  "uz": {
+   "v": [
+    "chirmashmoq",
+    "o'ralib ketmoq",
+    "chambarchas bog'lanmoq"
+   ]
+  },
+  "easy": [
+   "link",
+   "twist"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "chirmashmoq, bog'lanib ketmoq",
+    "up": [
+     "interweave",
+     "entwine",
+     "interlace"
+    ]
+   }
+  ],
+  "ex": "In this novel, the lives of two families intertwine.",
+  "exuz": "Bu romanda ikki oilaning hayoti bir-biriga bog'lanib ketadi."
+ },
+ "interlace": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "chalishtirmoq",
+    "o'rib birlashtirmoq",
+    "chirmashmoq"
+   ]
+  },
+  "easy": [
+   "cross"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "chalishtirmoq, chirmashmoq",
+    "up": [
+     "interweave",
+     "entwine"
+    ]
+   }
+  ],
+  "ex": "The tall branches interlace above the path like a roof.",
+  "exuz": "Baland shoxlar yo'lak ustida tom kabi chirmashib turadi."
+ },
+ "illiberal": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "erkinlikni cheklovchi",
+    "tor fikrli",
+    "murosasiz"
+   ]
+  },
+  "easy": [
+   "intolerant"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "erkinlikni cheklovchi, murosasiz",
+    "up": [
+     "repressive",
+     "bigoted",
+     "authoritarian"
+    ]
+   }
+  ],
+  "ex": "Critics called the new press law illiberal and dangerous.",
+  "exuz": "Tanqidchilar yangi matbuot qonunini erkinlikni cheklovchi va xavfli deb atashdi."
+ },
+ "dogmatic": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "aqidaparast",
+    "fikrida qotib qolgan",
+    "dogmatik"
+   ]
+  },
+  "easy": [
+   "stubborn"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "fikrida qotib qolgan",
+    "up": [
+     "doctrinaire",
+     "opinionated",
+     "inflexible"
+    ]
+   }
+  ],
+  "ex": "He is so dogmatic that he never listens to other opinions.",
+  "exuz": "U fikrida shunchalik qotib qolganki, boshqa fikrlarga hech quloq solmaydi."
+ },
+ "conspiracy": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "fitna",
+    "til biriktirish"
+   ]
+  },
+  "easy": [
+   "plot"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "fitna, til biriktirish",
+    "up": [
+     "collusion",
+     "intrigue",
+     "machination"
+    ]
+   }
+  ],
+  "ex": "The police discovered a conspiracy to rob the bank.",
+  "exuz": "Politsiya bankni talash bo'yicha fitnani fosh qildi."
+ },
+ "immanent": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "ichki tabiatiga xos",
+    "ichdan mavjud",
+    "immanent"
+   ]
+  },
+  "easy": [
+   "natural"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "ichki tabiatiga xos",
+    "up": [
+     "inherent",
+     "intrinsic",
+     "indwelling"
+    ]
+   }
+  ],
+  "ex": "The philosopher believed that beauty is immanent in nature.",
+  "exuz": "Faylasuf go'zallik tabiatning o'ziga xos, deb hisoblardi."
+ },
+ "preface": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "so'zboshi",
+    "muqaddima"
+   ],
+   "v": [
+    "muqaddima bilan boshlamoq"
+   ]
+  },
+  "easy": [
+   "introduction"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "so'zboshi, muqaddima",
+    "up": [
+     "foreword",
+     "prologue",
+     "preamble"
+    ]
+   }
+  ],
+  "ex": "In the preface, the author thanks everyone who helped her.",
+  "exuz": "So'zboshida muallif o'ziga yordam bergan barchaga minnatdorlik bildiradi."
+ },
+ "foreword": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "so'zboshi (ko'pincha boshqa kishi yozgan)"
+   ]
+  },
+  "easy": [
+   "introduction"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "so'zboshi",
+    "up": [
+     "preface",
+     "preamble"
+    ]
+   }
+  ],
+  "ex": "A famous scientist wrote the foreword to his book.",
+  "exuz": "Uning kitobiga so'zboshini mashhur olim yozgan."
+ },
+ "prologue": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "muqaddima",
+    "debocha",
+    "prolog"
+   ]
+  },
+  "easy": [
+   "introduction"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "muqaddima, debocha",
+    "up": [
+     "preamble",
+     "prelude"
+    ]
+   }
+  ],
+  "ex": "The prologue tells us what happened before the story begins.",
+  "exuz": "Prolog voqea boshlanishidan oldin nima bo'lganini aytib beradi."
+ },
+ "impinge": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "salbiy ta'sir qilmoq",
+    "daxl qilmoq",
+    "cheklamoq"
+   ]
+  },
+  "easy": [
+   "affect"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "daxl qilmoq",
+    "up": [
+     "encroach",
+     "infringe",
+     "trespass"
+    ]
+   }
+  ],
+  "ex": "Your work should not impinge on your family life.",
+  "exuz": "Ishingiz oilaviy hayotingizga salbiy ta'sir qilmasligi kerak."
+ },
+ "trespasser": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "birovning yeriga ruxsatsiz kirgan kishi"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "ruxsatsiz kirgan kishi",
+    "up": [
+     "intruder",
+     "interloper"
+    ]
+   }
+  ],
+  "ex": "The farmer put up a sign to warn trespassers.",
+  "exuz": "Fermer ruxsatsiz kiruvchilarni ogohlantirish uchun belgi o'rnatdi."
+ },
+ "interloper": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "chaqirilmagan begona",
+    "suqilib kirgan kishi"
+   ]
+  },
+  "easy": [
+   "outsider"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "chaqirilmagan begona",
+    "up": [
+     "intruder",
+     "gatecrasher"
+    ]
+   }
+  ],
+  "ex": "The villagers treated the newcomer as an interloper.",
+  "exuz": "Qishloq ahli yangi kelgan kishiga chaqirilmagan begonadek munosabatda bo'ldi."
+ },
+ "encroachment": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "tajovuz",
+    "bosib kirish",
+    "daxl qilish"
+   ]
+  },
+  "easy": [
+   "invasion"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "tajovuz, daxl qilish",
+    "up": [
+     "intrusion",
+     "infringement",
+     "incursion"
+    ]
+   }
+  ],
+  "ex": "The forest must be protected from the encroachment of the city.",
+  "exuz": "O'rmonni shaharning bostirib kelishidan himoya qilish kerak."
+ },
+ "unvarying": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "o'zgarmas",
+    "doimiy",
+    "bir xil"
+   ]
+  },
+  "easy": [
+   "constant"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "o'zgarmas, bir xil",
+    "up": [
+     "invariable",
+     "immutable",
+     "uniform"
+    ]
+   }
+  ],
+  "ex": "He followed the same unvarying routine every single day.",
+  "exuz": "U har kuni bir xil, o'zgarmas tartibga amal qilardi."
+ },
+ "temptingly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "jozibali tarzda",
+    "ishtahani qo'zg'atib"
+   ]
+  },
+  "easy": [
+   "attractively"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "jozibali tarzda",
+    "up": [
+     "alluringly",
+     "enticingly",
+     "invitingly"
+    ]
+   }
+  ],
+  "ex": "The fresh bread smelled temptingly of butter and honey.",
+  "exuz": "Yangi nondan sariyog' va asalning ishtaha qo'zg'atuvchi hidi kelardi."
+ },
+ "reflexively": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "beixtiyor",
+    "refleks tarzida"
+   ]
+  },
+  "easy": [
+   "automatically"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "beixtiyor",
+    "up": [
+     "instinctively",
+     "involuntarily"
+    ]
+   }
+  ],
+  "ex": "She reflexively closed her eyes when the ball came near.",
+  "exuz": "To'p yaqinlashganda u beixtiyor ko'zini yumdi."
+ },
+ "reflexive": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "o'zlik (grammatikada)",
+    "beixtiyor",
+    "refleksiv"
+   ]
+  },
+  "ex": "\"Myself\" and \"yourself\" are reflexive pronouns in English.",
+  "exuz": "Ingliz tilida «myself» va «yourself» o'zlik olmoshlaridir."
+ },
+ "unintentional": {
+  "l": "B2",
+  "uz": {
+   "adj": [
+    "beixtiyor",
+    "bexosdan qilingan",
+    "qasddan bo'lmagan"
+   ]
+  },
+  "easy": [
+   "accidental"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "bexosdan qilingan",
+    "up": [
+     "inadvertent",
+     "unwitting",
+     "unpremeditated"
+    ]
+   }
+  ],
+  "ex": "I'm sorry; the mistake was completely unintentional.",
+  "exuz": "Kechirasiz, bu xato mutlaqo bexosdan bo'ldi."
+ },
+ "asymmetrical": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "nosimmetrik",
+    "ikki tomoni teng bo'lmagan"
+   ]
+  },
+  "easy": [
+   "uneven"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "nosimmetrik",
+    "up": [
+     "lopsided",
+     "irregular",
+     "disproportionate"
+    ]
+   }
+  ],
+  "ex": "Her asymmetrical haircut is short on one side only.",
+  "exuz": "Uning nosimmetrik soch turmagi faqat bir tomondan kalta."
+ },
+ "immateriality": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "ahamiyatsizlik",
+    "nomoddiylik"
+   ]
+  },
+  "easy": [
+   "unimportance"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "ahamiyatsizlik",
+    "up": [
+     "irrelevance",
+     "insignificance"
+    ]
+   }
+  ],
+  "ex": "The lawyer argued for the immateriality of this evidence.",
+  "exuz": "Advokat bu dalilning ahamiyatsizligini isbotlashga urindi."
+ },
+ "inapplicability": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "qo'llab bo'lmaslik",
+    "mos kelmaslik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "mos kelmaslik",
+    "up": [
+     "irrelevance",
+     "unsuitability"
+    ]
+   }
+  ],
+  "ex": "Teachers complained about the inapplicability of the theory to real classrooms.",
+  "exuz": "O'qituvchilar nazariyani haqiqiy darslarda qo'llab bo'lmasligidan shikoyat qilishdi."
+ },
+ "immaterial": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "ahamiyatsiz",
+    "muhim emas",
+    "nomoddiy"
+   ]
+  },
+  "easy": [
+   "unimportant"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "ahamiyatsiz",
+    "up": [
+     "irrelevant",
+     "inconsequential"
+    ]
+   },
+   {
+    "pos": "adj",
+    "uz": "nomoddiy",
+    "up": [
+     "incorporeal",
+     "intangible"
+    ]
+   }
+  ],
+  "ex": "Whether he was tired or not is immaterial.",
+  "exuz": "Uning charchagan yoki charchamagani ahamiyatsiz."
+ },
+ "inimitable": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "betakror",
+    "taqlid qilib bo'lmas"
+   ]
+  },
+  "easy": [
+   "unique"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "betakror",
+    "up": [
+     "matchless",
+     "peerless",
+     "incomparable"
+    ]
+   }
+  ],
+  "ex": "The comedian told the story in his own inimitable style.",
+  "exuz": "Qiziqchi voqeani o'zining betakror uslubida aytib berdi."
+ },
+ "feckless": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "mas'uliyatsiz",
+    "uquvsiz",
+    "noshud"
+   ]
+  },
+  "easy": [
+   "irresponsible",
+   "lazy"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "noshud, mas'uliyatsiz",
+    "up": [
+     "shiftless",
+     "inept",
+     "ineffectual"
+    ]
+   }
+  ],
+  "ex": "His feckless brother never kept a job for long.",
+  "exuz": "Uning mas'uliyatsiz akasi hech bir ishda uzoq ishlamasdi."
+ },
+ "irreparable": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "tuzatib bo'lmaydigan",
+    "o'rnini to'ldirib bo'lmas"
+   ]
+  },
+  "easy": [
+   "permanent"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "tuzatib bo'lmaydigan",
+    "up": [
+     "irreversible",
+     "irremediable",
+     "irretrievable"
+    ]
+   }
+  ],
+  "ex": "The oil spill caused irreparable damage to the coast.",
+  "exuz": "Neft to'kilishi sohilga tuzatib bo'lmaydigan zarar yetkazdi."
+ },
+ "irreversibly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "ortga qaytarib bo'lmas darajada",
+    "butunlay"
+   ]
+  },
+  "easy": [
+   "permanently"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "ortga qaytarib bo'lmas darajada",
+    "up": [
+     "irrevocably",
+     "irreparably",
+     "irretrievably"
+    ]
+   }
+  ],
+  "ex": "The internet has irreversibly changed the way we communicate.",
+  "exuz": "Internet muloqot usulimizni butunlay, ortga qaytmas tarzda o'zgartirdi."
+ },
+ "irretrievably": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "qaytarib bo'lmas darajada",
+    "butunlay"
+   ]
+  },
+  "easy": [
+   "permanently"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "qaytarib bo'lmas darajada",
+    "up": [
+     "irrevocably",
+     "irreversibly",
+     "irreparably"
+    ]
+   }
+  ],
+  "ex": "Without a backup, all the files were irretrievably lost.",
+  "exuz": "Zaxira nusxa bo'lmagani uchun barcha fayllar butunlay yo'qoldi."
+ },
+ "vexed": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "bezovta",
+    "achchiqlangan",
+    "bahsli (masala)"
+   ]
+  },
+  "easy": [
+   "annoyed"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "achchiqlangan",
+    "up": [
+     "exasperated",
+     "irked",
+     "piqued"
+    ]
+   },
+   {
+    "pos": "adj",
+    "uz": "bahsli",
+    "up": [
+     "contentious",
+     "contested"
+    ]
+   }
+  ],
+  "ex": "She was vexed by the endless delays at the airport.",
+  "exuz": "Aeroportdagi tinimsiz kechikishlar uning jahlini chiqardi."
+ },
+ "infuriating": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "g'azabni qo'zg'atadigan",
+    "jahlni chiqaradigan"
+   ]
+  },
+  "easy": [
+   "annoying"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "jahlni chiqaradigan",
+    "up": [
+     "exasperating",
+     "maddening",
+     "galling"
+    ]
+   }
+  ],
+  "ex": "It is infuriating when people talk loudly in the cinema.",
+  "exuz": "Kinoteatrda odamlar baland gapirsa, juda jahl chiqadi."
+ },
+ "aggravating": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "og'irlashtiruvchi",
+    "asabga tegadigan"
+   ]
+  },
+  "easy": [
+   "annoying"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "asabga tegadigan",
+    "up": [
+     "exasperating",
+     "vexing",
+     "infuriating"
+    ]
+   }
+  ],
+  "ex": "The constant noise from the street is very aggravating.",
+  "exuz": "Ko'chadan keladigan tinimsiz shovqin asabga juda tegadi."
+ },
+ "segregate": {
+  "l": "C1",
+  "uz": {
+   "v": [
+    "ajratib qo'ymoq",
+    "alohida saqlamoq",
+    "kamsitib ajratmoq"
+   ]
+  },
+  "easy": [
+   "separate"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "ajratib qo'ymoq",
+    "up": [
+     "isolate",
+     "sequester"
+    ]
+   }
+  ],
+  "ex": "In the past, some schools segregated children by race.",
+  "exuz": "O'tmishda ayrim maktablar bolalarni irqiga qarab ajratgan."
+ },
+ "seclude": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "odamlardan ajratmoq",
+    "xilvatga olmoq"
+   ]
+  },
+  "easy": [
+   "isolate"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "odamlardan ajratmoq",
+    "up": [
+     "sequester",
+     "cloister"
+    ]
+   }
+  ],
+  "ex": "The writer secluded himself in a cabin to finish his novel.",
+  "exuz": "Yozuvchi romanini tugatish uchun kulbada odamlardan ajralib yashadi."
+ },
+ "serrated": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "tishli",
+    "arrasimon"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "tishli, arrasimon",
+    "up": [
+     "jagged",
+     "notched"
+    ]
+   }
+  ],
+  "ex": "A knife with a serrated edge cuts bread best.",
+  "exuz": "Nonni tig'i tishli pichoq eng yaxshi kesadi."
+ },
+ "terminology": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "atamalar",
+    "terminologiya"
+   ]
+  },
+  "easy": [
+   "terms"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "soha atamalari",
+    "up": [
+     "nomenclature",
+     "jargon"
+    ]
+   }
+  ],
+  "ex": "Medical terminology is difficult for most patients to understand.",
+  "exuz": "Tibbiy atamalarni ko'pchilik bemorlar qiyin tushunadi."
+ },
+ "dissonant": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "nohamohang",
+    "uyg'un bo'lmagan",
+    "quloqqa yoqimsiz"
+   ]
+  },
+  "easy": [
+   "harsh"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "nohamohang",
+    "up": [
+     "discordant",
+     "cacophonous",
+     "inharmonious"
+    ]
+   }
+  ],
+  "ex": "The film opens with loud, dissonant music.",
+  "exuz": "Film baland va nohamohang musiqa bilan boshlanadi."
+ },
+ "grating": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "g'ijirlagan",
+    "quloqqa yoqimsiz",
+    "asabga tegadigan"
+   ],
+   "n": [
+    "temir panjara"
+   ]
+  },
+  "easy": [
+   "unpleasant"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "quloqqa yoqimsiz",
+    "up": [
+     "jarring",
+     "strident",
+     "raucous"
+    ]
+   }
+  ],
+  "ex": "The old door opened with a grating sound.",
+  "exuz": "Eski eshik yoqimsiz g'ijirlab ochildi."
+ },
+ "enviously": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "hasad bilan",
+    "havas bilan"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "hasad bilan",
+    "up": [
+     "jealously",
+     "covetously"
+    ]
+   }
+  ],
+  "ex": "He looked enviously at his friend's new bicycle.",
+  "exuz": "U do'stining yangi velosipediga havas bilan qaradi."
+ },
+ "covetously": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "ko'z olaytirib",
+    "ochko'zlik bilan"
+   ]
+  },
+  "easy": [
+   "enviously"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "ochko'zlik bilan",
+    "up": [
+     "avariciously",
+     "acquisitively"
+    ]
+   }
+  ],
+  "ex": "The prince gazed covetously at his neighbour's lands.",
+  "exuz": "Shahzoda qo'shnisining yerlariga ochko'zlik bilan tikildi."
+ },
+ "spasmodic": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "uzuq-yuluq",
+    "vaqti-vaqti bilan bo'ladigan",
+    "talvasali"
+   ]
+  },
+  "easy": [
+   "irregular"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "uzuq-yuluq",
+    "up": [
+     "sporadic",
+     "intermittent",
+     "fitful"
+    ]
+   }
+  ],
+  "ex": "His spasmodic efforts to study brought no real progress.",
+  "exuz": "Uning uzuq-yuluq o'qishga urinishlari sezilarli natija bermadi."
+ },
+ "malediction": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "qarg'ish",
+    "la'nat"
+   ]
+  },
+  "easy": [
+   "curse"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "qarg'ish, la'nat",
+    "up": [
+     "imprecation",
+     "anathema"
+    ]
+   }
+  ],
+  "ex": "The witch in the story uttered a terrible malediction.",
+  "exuz": "Ertakdagi jodugar dahshatli qarg'ish aytdi."
+ },
+ "prankster": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "hazilkash",
+    "shumtaka"
+   ]
+  },
+  "easy": [
+   "joker"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "hazilkash",
+    "up": [
+     "trickster",
+     "jester"
+    ]
+   }
+  ],
+  "ex": "Some prankster had put salt in the sugar bowl.",
+  "exuz": "Qaysidir hazilkash shakardonga tuz solib qo'yibdi."
+ },
+ "scrapyard": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "temir-tersak maydoni",
+    "eski mashinalar tashlandiqxonasi"
+   ]
+  },
+  "easy": [
+   "dump"
+  ],
+  "ex": "The old car was finally taken to the scrapyard.",
+  "exuz": "Eski mashina nihoyat temir-tersak maydoniga olib borildi."
+ },
+ "equitably": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "adolatli",
+    "teng ravishda"
+   ]
+  },
+  "easy": [
+   "fairly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "adolatli ravishda",
+    "up": [
+     "even-handedly",
+     "justly"
+    ]
+   }
+  ],
+  "ex": "The money should be shared equitably among all the schools.",
+  "exuz": "Pul barcha maktablar o'rtasida adolatli taqsimlanishi kerak."
+ },
+ "impartially": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "xolis",
+    "betaraf",
+    "adolatli"
+   ]
+  },
+  "easy": [
+   "fairly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "xolis",
+    "up": [
+     "objectively",
+     "equitably",
+     "dispassionately"
+    ]
+   }
+  ],
+  "ex": "A referee must treat both teams impartially.",
+  "exuz": "Hakam ikkala jamoaga ham xolis munosabatda bo'lishi shart."
+ },
+ "rightfully": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "haqli ravishda",
+    "qonunan"
+   ]
+  },
+  "easy": [
+   "rightly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "haqli ravishda",
+    "up": [
+     "legitimately",
+     "deservedly",
+     "justifiably"
+    ]
+   }
+  ],
+  "ex": "The painting rightfully belongs to the family who lost it.",
+  "exuz": "Rasm haqli ravishda uni yo'qotgan oilaga tegishli."
+ },
+ "abductor": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "odam o'g'risi"
+   ]
+  },
+  "easy": [
+   "kidnapper"
+  ],
+  "ex": "The boy managed to escape from his abductors at night.",
+  "exuz": "Bola tunda odam o'g'rilaridan qochib qutulishga muvaffaq bo'ldi."
+ },
+ "captor": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "asir oluvchi",
+    "tutqunlikda ushlab turuvchi"
+   ]
+  },
+  "easy": [
+   "kidnapper"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "tutqunlikda ushlab turuvchi",
+    "up": [
+     "abductor",
+     "jailer"
+    ]
+   }
+  ],
+  "ex": "The hostages were treated kindly by their captors.",
+  "exuz": "Garovdagilarga ularni ushlab turganlar yaxshi munosabatda bo'lishdi."
+ },
+ "cognate": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "qarindosh (tillar)",
+    "bir ildizdan kelib chiqqan"
+   ],
+   "n": [
+    "o'zakdosh so'z"
+   ]
+  },
+  "easy": [
+   "related"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "qarindosh, turdosh",
+    "up": [
+     "kindred",
+     "allied",
+     "akin"
+    ]
+   }
+  ],
+  "ex": "English \"mother\" and German \"Mutter\" are cognate words.",
+  "exuz": "Inglizcha «mother» va nemischa «Mutter» o'zakdosh so'zlardir."
+ },
+ "wittingly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "bila turib",
+    "ataylab"
+   ]
+  },
+  "easy": [
+   "knowingly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "bila turib, ataylab",
+    "up": [
+     "intentionally",
+     "consciously"
+    ]
+   }
+  ],
+  "ex": "He would never wittingly hurt another person's feelings.",
+  "exuz": "U hech qachon bila turib birovning ko'ngliga ozor bermasdi."
+ },
+ "well-informed": {
+  "l": "B2",
+  "uz": {
+   "adj": [
+    "yaxshi xabardor",
+    "bilimdon"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "xabardor, bilimdon",
+    "up": [
+     "knowledgeable",
+     "conversant",
+     "erudite"
+    ]
+   }
+  ],
+  "ex": "She reads several newspapers and is always well-informed.",
+  "exuz": "U bir nechta gazeta o'qiydi va doim yaxshi xabardor bo'ladi."
+ },
+ "minion": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "malay",
+    "dastyor",
+    "xizmatkor"
+   ]
+  },
+  "easy": [
+   "servant"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "malay, dastyor",
+    "up": [
+     "underling",
+     "lackey",
+     "henchman"
+    ]
+   }
+  ],
+  "ex": "The boss sent one of his minions to fetch the papers.",
+  "exuz": "Boshliq hujjatlarni olib kelishga dastyorlaridan birini yubordi."
+ },
+ "flunkey": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "malay",
+    "laganbardor",
+    "xizmatkor"
+   ]
+  },
+  "easy": [
+   "servant"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "malay, laganbardor",
+    "up": [
+     "lackey",
+     "minion",
+     "underling"
+    ]
+   }
+  ],
+  "ex": "The rich man was followed everywhere by his flunkeys.",
+  "exuz": "Boy odamning ortidan hamma joyda malaylari ergashib yurardi."
+ },
+ "sycophant": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "laganbardor",
+    "xushomadgo'y"
+   ]
+  },
+  "easy": [
+   "flatterer"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "laganbardor, xushomadgo'y",
+    "up": [
+     "toady",
+     "lackey"
+    ]
+   }
+  ],
+  "ex": "The king could not tell true friends from sycophants.",
+  "exuz": "Shoh chin do'stlarini laganbardorlardan ajrata olmasdi."
+ },
+ "uninspired": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "zavqsiz",
+    "zerikarli",
+    "ilhomsiz"
+   ]
+  },
+  "easy": [
+   "dull"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "zerikarli, ilhomsiz",
+    "up": [
+     "unimaginative",
+     "pedestrian",
+     "lacklustre"
+    ]
+   }
+  ],
+  "ex": "The team lost after another uninspired performance.",
+  "exuz": "Jamoa navbatdagi zavqsiz o'yinidan so'ng yutqazdi."
+ },
+ "bewail": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "nola qilmoq",
+    "oh-voh qilib yig'lamoq",
+    "zorlanmoq"
+   ]
+  },
+  "easy": [
+   "mourn"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "nola qilmoq, qayg'urmoq",
+    "up": [
+     "lament",
+     "bemoan",
+     "deplore"
+    ]
+   }
+  ],
+  "ex": "The old man bewailed the loss of his village.",
+  "exuz": "Chol qishlog'idan ayrilganiga nola qildi."
+ },
+ "wailing": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "nola",
+    "faryod",
+    "dod-voy"
+   ]
+  },
+  "easy": [
+   "crying"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "nola, faryod",
+    "up": [
+     "lamentation",
+     "howling",
+     "keening"
+    ]
+   }
+  ],
+  "ex": "We could hear the wailing of the hungry baby.",
+  "exuz": "Biz och qolgan chaqaloqning chinqirib yig'laganini eshitdik."
+ },
+ "pilfering": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "mayda o'g'irlik"
+   ]
+  },
+  "easy": [
+   "stealing"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "mayda o'g'irlik",
+    "up": [
+     "pilferage",
+     "larceny"
+    ]
+   }
+  ],
+  "ex": "The shop installed cameras to stop pilfering by staff.",
+  "exuz": "Do'kon xodimlarning mayda o'g'irliklarini to'xtatish uchun kamera o'rnatdi."
+ },
+ "delayed": {
+  "l": "B1",
+  "uz": {
+   "adj": [
+    "kechiktirilgan",
+    "kechikkan"
+   ]
+  },
+  "easy": [
+   "late"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "kechikkan",
+    "up": [
+     "overdue",
+     "belated"
+    ]
+   }
+  ],
+  "ex": "Our delayed train finally arrived at midnight.",
+  "exuz": "Kechikkan poyezdimiz nihoyat yarim tunda keldi."
+ },
+ "tardy": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "kechikkan",
+    "sust",
+    "imillagan"
+   ]
+  },
+  "easy": [
+   "late",
+   "slow"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "kechikkan",
+    "up": [
+     "belated",
+     "dilatory"
+    ]
+   }
+  ],
+  "ex": "He apologized for his tardy reply to my letter.",
+  "exuz": "U xatimga kech javob bergani uchun uzr so'radi."
+ },
+ "untapped": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "foydalanilmagan",
+    "ishga solinmagan"
+   ]
+  },
+  "easy": [
+   "unused"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "foydalanilmagan",
+    "up": [
+     "unexploited",
+     "unexplored"
+    ]
+   }
+  ],
+  "ex": "The country has huge untapped reserves of natural gas.",
+  "exuz": "Mamlakatda tabiiy gazning foydalanilmagan ulkan zaxiralari bor."
+ },
+ "eulogistic": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "maqtovga to'la",
+    "madhiyaviy"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "maqtovga to'la",
+    "up": [
+     "laudatory",
+     "panegyric",
+     "adulatory"
+    ]
+   }
+  ],
+  "ex": "The newspaper printed a eulogistic article about the late poet.",
+  "exuz": "Gazeta marhum shoir haqida maqtovga to'la maqola chop etdi."
+ },
+ "adulatory": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "haddan ortiq maqtovli",
+    "xushomadli"
+   ]
+  },
+  "easy": [
+   "flattering"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "haddan ortiq maqtovli",
+    "up": [
+     "fawning",
+     "eulogistic",
+     "sycophantic"
+    ]
+   }
+  ],
+  "ex": "The adulatory reviews made the young singer too proud.",
+  "exuz": "Haddan ortiq maqtovli taqrizlar yosh xonandani manmansitib yubordi."
+ },
+ "permissible": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "ruxsat etilgan",
+    "joiz"
+   ]
+  },
+  "easy": [
+   "allowed"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "ruxsat etilgan, joiz",
+    "up": [
+     "admissible",
+     "allowable",
+     "licit"
+    ]
+   }
+  ],
+  "ex": "What is the maximum permissible speed on this road?",
+  "exuz": "Bu yo'lda ruxsat etilgan eng yuqori tezlik qancha?"
+ },
+ "parliamentarian": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "parlament a'zosi",
+    "deputat"
+   ]
+  },
+  "easy": [
+   "politician"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "parlament a'zosi",
+    "up": [
+     "legislator",
+     "lawmaker"
+    ]
+   }
+  ],
+  "ex": "A group of parliamentarians visited our school last week.",
+  "exuz": "O'tgan hafta maktabimizga bir guruh parlament a'zolari keldi."
+ },
+ "layperson": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "nomutaxassis",
+    "soha bilan tanish bo'lmagan kishi"
+   ]
+  },
+  "easy": [
+   "non-expert"
+  ],
+  "ex": "The doctor explained the operation in terms a layperson could understand.",
+  "exuz": "Shifokor operatsiyani nomutaxassis ham tushunadigan qilib tushuntirdi."
+ },
+ "torpid": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "lanj",
+    "karaxt",
+    "sust"
+   ]
+  },
+  "easy": [
+   "inactive",
+   "sleepy"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "lanj, karaxt",
+    "up": [
+     "lethargic",
+     "sluggish",
+     "somnolent"
+    ]
+   }
+  ],
+  "ex": "The heavy lunch and the heat made us torpid.",
+  "exuz": "To'yimli tushlik va issiq bizni lanj qilib qo'ydi."
+ },
+ "listlessly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "lanjlik bilan",
+    "hafsalasizlik bilan"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "lanjlik bilan",
+    "up": [
+     "lethargically",
+     "languidly",
+     "apathetically"
+    ]
+   }
+  ],
+  "ex": "She stared listlessly out of the window all afternoon.",
+  "exuz": "U tushdan keyin hafsalasizlik bilan derazadan tikilib o'tirdi."
+ },
+ "sluggishly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "sust",
+    "imillab",
+    "lanj"
+   ]
+  },
+  "easy": [
+   "slowly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "sust, lanj",
+    "up": [
+     "lethargically",
+     "languidly",
+     "torpidly"
+    ]
+   }
+  ],
+  "ex": "The economy grew sluggishly in the first half of the year.",
+  "exuz": "Yilning birinchi yarmida iqtisodiyot sust o'sdi."
+ },
+ "listlessness": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "lanjlik",
+    "hafsalasizlik",
+    "behollik"
+   ]
+  },
+  "easy": [
+   "tiredness"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "lanjlik, behollik",
+    "up": [
+     "lethargy",
+     "languor",
+     "torpor"
+    ]
+   }
+  ],
+  "ex": "Lack of sleep often causes listlessness and poor concentration.",
+  "exuz": "Uyqusizlik ko'pincha lanjlik va diqqat susayishiga olib keladi."
+ },
+ "behemoth": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "ulkan narsa",
+    "bahaybat maxluq",
+    "gigant"
+   ]
+  },
+  "easy": [
+   "giant"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "gigant, ulkan narsa",
+    "up": [
+     "colossus",
+     "leviathan",
+     "juggernaut"
+    ]
+   }
+  ],
+  "ex": "The small shop cannot compete with that retail behemoth.",
+  "exuz": "Kichik do'kon o'sha savdo giganti bilan raqobatlasha olmaydi."
+ },
+ "emancipation": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "ozodlikka chiqarish",
+    "ozod bo'lish",
+    "qaramlikdan qutulish"
+   ]
+  },
+  "easy": [
+   "freedom"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "ozodlikka chiqarish",
+    "up": [
+     "liberation",
+     "manumission",
+     "enfranchisement"
+    ]
+   }
+  ],
+  "ex": "The emancipation of slaves changed American history forever.",
+  "exuz": "Qullarning ozod qilinishi Amerika tarixini butunlay o'zgartirdi."
+ },
+ "overlord": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "hukmdor",
+    "oliy xo'jayin"
+   ]
+  },
+  "easy": [
+   "ruler"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "hukmdor",
+    "up": [
+     "suzerain",
+     "sovereign"
+    ]
+   }
+  ],
+  "ex": "The peasants paid heavy taxes to their overlord.",
+  "exuz": "Dehqonlar o'z hukmdoriga og'ir soliqlar to'lashardi."
+ },
+ "lifespan": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "umr davomiyligi",
+    "xizmat muddati"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "umr davomiyligi",
+    "up": [
+     "longevity",
+     "life expectancy"
+    ]
+   }
+  ],
+  "ex": "The average lifespan of a dog is about twelve years.",
+  "exuz": "Itning o'rtacha umri taxminan o'n ikki yil."
+ },
+ "liveliness": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "jo'shqinlik",
+    "serg'ayratlik",
+    "jonlilik"
+   ]
+  },
+  "easy": [
+   "energy"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "jo'shqinlik, jonlilik",
+    "up": [
+     "vivacity",
+     "vitality",
+     "animation"
+    ]
+   }
+  ],
+  "ex": "Everyone loved the liveliness of the street market.",
+  "exuz": "Hammaga ko'cha bozorining jo'shqinligi yoqdi."
+ },
+ "similitude": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "o'xshashlik"
+   ]
+  },
+  "easy": [
+   "similarity"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "o'xshashlik",
+    "up": [
+     "resemblance",
+     "likeness",
+     "semblance"
+    ]
+   }
+  ],
+  "ex": "The painter noticed a strange similitude between the two faces.",
+  "exuz": "Rassom ikki yuz orasida g'alati o'xshashlikni payqadi."
+ },
+ "tarry": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "hayallamoq",
+    "to'xtalib qolmoq"
+   ]
+  },
+  "easy": [
+   "wait",
+   "stay"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "hayallamoq",
+    "up": [
+     "linger",
+     "dawdle",
+     "loiter"
+    ]
+   }
+  ],
+  "ex": "Do not tarry, for the night is coming.",
+  "exuz": "Hayallamang, tun yaqinlashmoqda."
+ },
+ "word-for-word": {
+  "l": "B2",
+  "uz": {
+   "adj": [
+    "so'zma-so'z"
+   ]
+  },
+  "easy": [
+   "exact"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "so'zma-so'z",
+    "up": [
+     "verbatim",
+     "literal"
+    ]
+   }
+  ],
+  "ex": "A word-for-word translation often sounds unnatural.",
+  "exuz": "So'zma-so'z tarjima ko'pincha g'ayritabiiy eshitiladi."
+ },
+ "real-time": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "real vaqtdagi",
+    "ayni vaqtning o'zidagi"
+   ]
+  },
+  "easy": [
+   "live"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "ayni vaqtning o'zidagi",
+    "up": [
+     "instantaneous",
+     "simultaneous"
+    ]
+   }
+  ],
+  "ex": "The app gives real-time information about bus arrivals.",
+  "exuz": "Ilova avtobuslar kelishi haqida real vaqtda ma'lumot beradi."
+ },
+ "abominate": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "nafratlanmoq",
+    "jirkanmoq"
+   ]
+  },
+  "easy": [
+   "hate"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "nafratlanmoq, jirkanmoq",
+    "up": [
+     "abhor",
+     "loathe",
+     "detest"
+    ]
+   }
+  ],
+  "ex": "She abominates cruelty in all its forms.",
+  "exuz": "U shafqatsizlikning har qanday ko'rinishidan nafratlanadi."
+ },
+ "felling": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "daraxt kesish"
+   ]
+  },
+  "easy": [
+   "cutting"
+  ],
+  "ex": "The felling of old trees angered local residents.",
+  "exuz": "Eski daraxtlarning kesilishi mahalliy aholining g'azabini keltirdi."
+ },
+ "introvert": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "introvert",
+    "ichimdagini top odam"
+   ]
+  },
+  "ex": "As an introvert, he prefers reading at home to parties.",
+  "exuz": "Introvert bo'lgani uchun u bazmlardan ko'ra uyda kitob o'qishni afzal ko'radi."
+ },
+ "ransacking": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "talon-toroj",
+    "ostin-ustun qilib tintish"
+   ]
+  },
+  "easy": [
+   "robbery"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "talon-toroj",
+    "up": [
+     "pillaging",
+     "plundering",
+     "looting"
+    ]
+   }
+  ],
+  "ex": "The ransacking of the museum shocked the whole country.",
+  "exuz": "Muzeyning talon-toroj qilinishi butun mamlakatni larzaga soldi."
+ },
+ "mislaid": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "qayergadir qo'yib yo'qotilgan",
+    "topilmayotgan"
+   ]
+  },
+  "easy": [
+   "lost"
+  ],
+  "ex": "He found the mislaid keys under a pile of newspapers.",
+  "exuz": "U yo'qotib qo'ygan kalitlarini gazetalar uyumi ostidan topdi."
+ },
+ "loll": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "yastanib yotmoq",
+    "yalpayib o'tirmoq",
+    "osilib turmoq (til)"
+   ]
+  },
+  "easy": [
+   "relax",
+   "lie"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "yastanib yotmoq",
+    "up": [
+     "lounge",
+     "sprawl",
+     "recline"
+    ]
+   }
+  ],
+  "ex": "We lolled on the grass all afternoon and ate cherries.",
+  "exuz": "Biz tushdan keyin o't ustida yastanib yotib, gilos yedik."
+ },
+ "winsome": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "jozibali",
+    "yoqimtoy",
+    "dilbar"
+   ]
+  },
+  "easy": [
+   "charming"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "yoqimtoy, dilbar",
+    "up": [
+     "engaging",
+     "beguiling",
+     "endearing"
+    ]
+   }
+  ],
+  "ex": "The little girl won everybody over with her winsome smile.",
+  "exuz": "Qizcha yoqimtoy tabassumi bilan hammani o'ziga rom etdi."
+ },
+ "blessed": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "muborak",
+    "baxtli",
+    "barakali"
+   ]
+  },
+  "easy": [
+   "holy"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "muborak",
+    "up": [
+     "hallowed",
+     "sanctified",
+     "consecrated"
+    ]
+   }
+  ],
+  "ex": "We felt blessed to have such kind neighbours.",
+  "exuz": "Shunday mehribon qo'shnilarimiz borligi uchun o'zimizni baxtli his qilardik."
+ },
+ "gainful": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "foydali",
+    "daromadli"
+   ]
+  },
+  "easy": [
+   "paid"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "daromadli",
+    "up": [
+     "remunerative",
+     "lucrative"
+    ]
+   }
+  ],
+  "ex": "The programme helps young people find gainful employment.",
+  "exuz": "Dastur yoshlarga daromadli ish topishga yordam beradi."
+ },
+ "absurdly": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "kulgili darajada",
+    "bema'ni tarzda"
+   ]
+  },
+  "easy": [
+   "ridiculously"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "kulgili, bema'ni darajada",
+    "up": [
+     "preposterously",
+     "ludicrously",
+     "farcically"
+    ]
+   }
+  ],
+  "ex": "The tickets were absurdly expensive for such a short film.",
+  "exuz": "Bunday qisqa film uchun chiptalar kulgili darajada qimmat edi."
+ },
+ "preposterously": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "mutlaqo bema'ni tarzda",
+    "aqlga sig'mas darajada"
+   ]
+  },
+  "easy": [
+   "absurdly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "aqlga sig'mas darajada",
+    "up": [
+     "ludicrously",
+     "outrageously"
+    ]
+   }
+  ],
+  "ex": "The hero of the story is preposterously strong.",
+  "exuz": "Hikoya qahramoni aqlga sig'mas darajada kuchli."
+ },
+ "garishly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "ko'zni oladigan darajada yaltiroq",
+    "didsiz tarzda"
+   ]
+  },
+  "easy": [
+   "brightly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "didsiz, haddan ortiq yorqin tarzda",
+    "up": [
+     "gaudily",
+     "luridly",
+     "flashily"
+    ]
+   }
+  ],
+  "ex": "The café was garishly painted in pink and orange.",
+  "exuz": "Qahvaxona pushti va to'q sariq rangga didsizlarcha bo'yalgan edi."
+ },
+ "gaudily": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "olabula",
+    "didsiz tarzda bezanib"
+   ]
+  },
+  "easy": [
+   "brightly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "olabula, didsiz tarzda",
+    "up": [
+     "garishly",
+     "flashily",
+     "ostentatiously"
+    ]
+   }
+  ],
+  "ex": "The gaudily dressed clown danced in the street.",
+  "exuz": "Olabula kiyingan masxaraboz ko'chada raqsga tushdi."
+ },
+ "enormity": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "og'irlik (jinoyat yoki xatoning)",
+    "dahshatlilik",
+    "ulkanlik"
+   ]
+  },
+  "easy": [
+   "seriousness"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "dahshatlilik, og'irlik",
+    "up": [
+     "heinousness",
+     "monstrousness"
+    ]
+   },
+   {
+    "pos": "noun",
+    "uz": "ulkanlik",
+    "up": [
+     "immensity",
+     "magnitude"
+    ]
+   }
+  ],
+  "ex": "He slowly realized the enormity of what he had done.",
+  "exuz": "U qilgan ishining naqadar og'irligini asta-sekin angladi."
+ },
+ "immensity": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "bepoyonlik",
+    "ulkanlik"
+   ]
+  },
+  "easy": [
+   "size"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "bepoyonlik, ulkanlik",
+    "up": [
+     "vastness",
+     "magnitude",
+     "enormousness"
+    ]
+   }
+  ],
+  "ex": "Looking at the stars, we felt the immensity of space.",
+  "exuz": "Yulduzlarga boqib, biz koinotning bepoyonligini his qildik."
+ },
+ "upkeep": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "ta'mirlab turish",
+    "parvarish",
+    "saqlash xarajati"
+   ]
+  },
+  "easy": [
+   "maintenance"
+  ],
+  "ex": "The upkeep of such a large house costs a fortune.",
+  "exuz": "Bunday katta uyni saqlab turish juda qimmatga tushadi."
+ },
+ "infirmity": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "zaiflik",
+    "xastalik",
+    "darmonsizlik"
+   ]
+  },
+  "easy": [
+   "weakness",
+   "illness"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "zaiflik, xastalik",
+    "up": [
+     "frailty",
+     "debility",
+     "ailment"
+    ]
+   }
+  ],
+  "ex": "Despite the infirmity of old age, she still travels.",
+  "exuz": "Qarilik zaifligiga qaramay, u hali ham sayohat qiladi."
+ },
+ "plasticity": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "plastiklik",
+    "egiluvchanlik",
+    "moslashuvchanlik"
+   ]
+  },
+  "easy": [
+   "flexibility"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "egiluvchanlik, moslashuvchanlik",
+    "up": [
+     "malleability",
+     "pliability",
+     "adaptability"
+    ]
+   }
+  ],
+  "ex": "The plasticity of a child's brain makes learning easier.",
+  "exuz": "Bola miyasining moslashuvchanligi o'rganishni osonlashtiradi."
+ },
+ "ductile": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "cho'ziluvchan",
+    "egiluvchan (metall)"
+   ]
+  },
+  "easy": [
+   "flexible"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "cho'ziluvchan, egiluvchan",
+    "up": [
+     "malleable",
+     "pliable",
+     "tensile"
+    ]
+   }
+  ],
+  "ex": "Copper is ductile, so it is easily drawn into wire.",
+  "exuz": "Mis cho'ziluvchan, shuning uchun undan oson sim tortiladi."
+ },
+ "humankind": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "insoniyat",
+    "bashariyat"
+   ]
+  },
+  "easy": [
+   "people"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "insoniyat",
+    "up": [
+     "humanity",
+     "mankind"
+    ]
+   }
+  ],
+  "ex": "Climate change is a threat to all humankind.",
+  "exuz": "Iqlim o'zgarishi butun insoniyat uchun tahdiddir."
+ },
+ "mutilate": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "mayib qilmoq",
+    "badanini nogiron qilmoq",
+    "buzib tashlamoq"
+   ]
+  },
+  "easy": [
+   "damage",
+   "injure"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "mayib qilmoq",
+    "up": [
+     "maim",
+     "disfigure"
+    ]
+   }
+  ],
+  "ex": "Someone had mutilated the ancient statue with a hammer.",
+  "exuz": "Kimdir qadimiy haykalni bolg'a bilan buzib tashlagan edi."
+ },
+ "disfigure": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "xunuk qilib qo'ymoq",
+    "badbashara qilmoq"
+   ]
+  },
+  "easy": [
+   "spoil",
+   "damage"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "xunuk qilib qo'ymoq",
+    "up": [
+     "deface",
+     "mar",
+     "mutilate"
+    ]
+   }
+  ],
+  "ex": "Ugly advertisements disfigure the old town centre.",
+  "exuz": "Xunuk reklamalar eski shahar markazining ko'rkini buzadi."
+ },
+ "maul": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "tashlanib yaralamoq (yirtqich haqida)",
+    "tilka-pora qilmoq"
+   ]
+  },
+  "easy": [
+   "attack"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "tilka-pora qilmoq",
+    "up": [
+     "savage",
+     "lacerate",
+     "mangle"
+    ]
+   }
+  ],
+  "ex": "A shepherd was mauled by a bear in the mountains.",
+  "exuz": "Tog'da bir cho'ponga ayiq tashlanib, og'ir yaraladi."
+ },
+ "moth-eaten": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "kuya yegan",
+    "eskirib ketgan"
+   ]
+  },
+  "easy": [
+   "old",
+   "worn"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "eskirib ketgan",
+    "up": [
+     "threadbare",
+     "shabby",
+     "dilapidated"
+    ]
+   }
+  ],
+  "ex": "Grandfather still wears his moth-eaten winter coat.",
+  "exuz": "Bobom hali ham kuya yegan qishki paltosini kiyadi."
+ },
+ "hyperactive": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "haddan tashqari faol",
+    "giperaktiv",
+    "tinib-tinchimas"
+   ]
+  },
+  "easy": [
+   "restless"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "haddan tashqari faol",
+    "up": [
+     "overactive",
+     "frenetic"
+    ]
+   }
+  ],
+  "ex": "The hyperactive boy could not sit still for a minute.",
+  "exuz": "Giperaktiv bola bir daqiqa ham tinch o'tira olmasdi."
+ },
+ "evince": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "namoyon qilmoq",
+    "ochiq ko'rsatmoq"
+   ]
+  },
+  "easy": [
+   "show"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "namoyon qilmoq",
+    "up": [
+     "manifest",
+     "exhibit",
+     "betoken"
+    ]
+   }
+  ],
+  "ex": "From an early age, she evinced a great love of music.",
+  "exuz": "Yoshligidanoq u musiqaga katta mehrini namoyon qilgan."
+ },
+ "calculating": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "hisob-kitobli",
+    "o'z manfaatini ko'zlaydigan",
+    "sovuqqon"
+   ]
+  },
+  "easy": [
+   "cunning"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "o'z manfaatini ko'zlaydigan",
+    "up": [
+     "scheming",
+     "conniving",
+     "manipulative"
+    ]
+   }
+  ],
+  "ex": "He is a cold, calculating man who trusts nobody.",
+  "exuz": "U hech kimga ishonmaydigan sovuqqon, hisob-kitobli odam."
+ },
+ "conniving": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "fitnachi",
+    "makkor",
+    "hiylakor"
+   ]
+  },
+  "easy": [
+   "sly"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "fitnachi, makkor",
+    "up": [
+     "scheming",
+     "calculating",
+     "devious"
+    ]
+   }
+  ],
+  "ex": "The conniving minister secretly planned to take the throne.",
+  "exuz": "Makkor vazir yashirincha taxtni egallashni rejalashtirardi."
+ },
+ "minimally": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "minimal darajada",
+    "juda oz"
+   ]
+  },
+  "easy": [
+   "slightly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "juda oz darajada",
+    "up": [
+     "marginally",
+     "negligibly"
+    ]
+   }
+  ],
+  "ex": "Prices have changed only minimally since last year.",
+  "exuz": "Narxlar o'tgan yildan beri juda oz o'zgardi."
+ },
+ "signifier": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "belgi",
+    "ma'no bildiruvchi vosita"
+   ]
+  },
+  "easy": [
+   "sign"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "belgi, ifodalovchi",
+    "up": [
+     "marker",
+     "emblem"
+    ]
+   }
+  ],
+  "ex": "In many cultures, an expensive watch is a signifier of success.",
+  "exuz": "Ko'p madaniyatlarda qimmat soat muvaffaqiyat belgisidir."
+ },
+ "wedded": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "nikohdagi",
+    "qattiq bog'langan (g'oyaga)"
+   ]
+  },
+  "easy": [
+   "married"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "qattiq bog'langan",
+    "up": [
+     "devoted",
+     "committed"
+    ]
+   }
+  ],
+  "ex": "They have been a happily wedded couple for fifty years.",
+  "exuz": "Ular ellik yildan beri baxtli er-xotin."
+ },
+ "warlike": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "jangovar",
+    "urushqoq",
+    "jangari"
+   ]
+  },
+  "easy": [
+   "aggressive"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "jangovar, urushqoq",
+    "up": [
+     "belligerent",
+     "bellicose",
+     "martial"
+    ]
+   }
+  ],
+  "ex": "The valley was once home to a warlike tribe.",
+  "exuz": "Bu vodiyda bir vaqtlar jangovar qabila yashagan."
+ },
+ "sufferer": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "aziyat chekuvchi",
+    "bemor",
+    "jabrdiyda"
+   ]
+  },
+  "easy": [
+   "patient",
+   "victim"
+  ],
+  "ex": "This new medicine brings relief to many asthma sufferers.",
+  "exuz": "Bu yangi dori astmadan aziyat chekuvchi ko'p kishilarga yengillik beradi."
+ },
+ "populace": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "oddiy xalq",
+    "aholi",
+    "omma"
+   ]
+  },
+  "easy": [
+   "people",
+   "public"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "oddiy xalq, omma",
+    "up": [
+     "citizenry",
+     "multitude"
+    ]
+   }
+  ],
+  "ex": "The new tax angered the entire populace.",
+  "exuz": "Yangi soliq butun xalqning g'azabini qo'zg'atdi."
+ },
+ "acquisitiveness": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "mol-dunyoga o'chlik",
+    "ochko'zlik"
+   ]
+  },
+  "easy": [
+   "greed"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "mol-dunyoga o'chlik",
+    "up": [
+     "avarice",
+     "cupidity",
+     "covetousness"
+    ]
+   }
+  ],
+  "ex": "The writer criticizes the acquisitiveness of modern society.",
+  "exuz": "Yozuvchi zamonaviy jamiyatning mol-dunyoga o'chligini tanqid qiladi."
+ },
+ "consumerism": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "iste'molchilik",
+    "ko'p sotib olishga ruju qo'yish"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "mol-dunyoga berilish",
+    "up": [
+     "materialism",
+     "acquisitiveness"
+    ]
+   }
+  ],
+  "ex": "Advertising encourages consumerism, especially among young people.",
+  "exuz": "Reklama, ayniqsa, yoshlar orasida iste'molchilikni kuchaytiradi."
+ },
+ "acquisitive": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "mol-dunyoga o'ch",
+    "ochko'z"
+   ]
+  },
+  "easy": [
+   "greedy"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "mol-dunyoga o'ch",
+    "up": [
+     "avaricious",
+     "covetous",
+     "grasping"
+    ]
+   }
+  ],
+  "ex": "In an acquisitive society, people are judged by what they own.",
+  "exuz": "Mol-dunyoga o'ch jamiyatda odamlarga boyligiga qarab baho beriladi."
+ },
+ "eventuate": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "natija bo'lib chiqmoq",
+    "sodir bo'lmoq"
+   ]
+  },
+  "easy": [
+   "happen",
+   "result"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "sodir bo'lmoq, natija bo'lmoq",
+    "up": [
+     "materialize",
+     "transpire",
+     "ensue"
+    ]
+   }
+  ],
+  "ex": "The disaster that everyone feared did not eventuate.",
+  "exuz": "Hamma qo'rqqan falokat sodir bo'lmadi."
+ },
+ "ripeness": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "pishganlik",
+    "yetilganlik"
+   ]
+  },
+  "ex": "Press the melon gently to check its ripeness.",
+  "exuz": "Qovunning pishganini tekshirish uchun uni sekin bosib ko'ring."
+ },
+ "individualist": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "individualist",
+    "o'z yo'lidan yuradigan kishi"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "o'z yo'lidan yuradigan kishi",
+    "up": [
+     "nonconformist",
+     "maverick"
+    ]
+   }
+  ],
+  "ex": "She is an individualist who never follows fashion.",
+  "exuz": "U hech qachon modaga ergashmaydigan, o'z yo'lidan yuradigan qiz."
+ },
+ "iconoclast": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "eski aqidalarga qarshi chiquvchi",
+    "an'analarni buzuvchi"
+   ]
+  },
+  "easy": [
+   "rebel"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "aqidalarga qarshi chiquvchi",
+    "up": [
+     "heretic",
+     "dissenter",
+     "nonconformist"
+    ]
+   }
+  ],
+  "ex": "An iconoclast in his youth, the architect rejected every tradition.",
+  "exuz": "Yoshligida an'analarga qarshi chiqqan me'mor barcha urf-odatlarni rad etgan."
+ },
+ "adage": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "hikmatli so'z",
+    "maqol",
+    "naql"
+   ]
+  },
+  "easy": [
+   "saying",
+   "proverb"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "hikmatli so'z, naql",
+    "up": [
+     "maxim",
+     "aphorism",
+     "axiom"
+    ]
+   }
+  ],
+  "ex": "Remember the old adage: practice makes perfect.",
+  "exuz": "Eski naqlni eslang: takror mahoratni oshiradi."
+ },
+ "aphorism": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "hikmatli so'z",
+    "aforizm"
+   ]
+  },
+  "easy": [
+   "saying"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "hikmatli so'z",
+    "up": [
+     "maxim",
+     "adage",
+     "epigram"
+    ]
+   }
+  ],
+  "ex": "His books are full of witty aphorisms about life.",
+  "exuz": "Uning kitoblari hayot haqidagi o'tkir hikmatli so'zlarga to'la."
+ },
+ "warren": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "quyonlar ini",
+    "chalkash yo'laklar (ko'chalar)"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "chalkash yo'laklar",
+    "up": [
+     "labyrinth",
+     "maze"
+    ]
+   }
+  ],
+  "ex": "The old town is a warren of narrow streets.",
+  "exuz": "Eski shahar chalkash tor ko'chalardan iborat."
+ },
+ "pointlessly": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "behuda",
+    "foydasiz",
+    "maqsadsiz"
+   ]
+  },
+  "easy": [
+   "uselessly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "behuda, foydasiz",
+    "up": [
+     "futilely",
+     "fruitlessly"
+    ]
+   }
+  ],
+  "ex": "They argued pointlessly for an hour about nothing.",
+  "exuz": "Ular arzimas narsa ustida bir soat behuda bahslashishdi."
+ },
+ "senselessly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "bema'ni ravishda",
+    "besabab",
+    "maqsadsiz"
+   ]
+  },
+  "easy": [
+   "stupidly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "bema'ni ravishda, besabab",
+    "up": [
+     "gratuitously",
+     "irrationally"
+    ]
+   }
+  ],
+  "ex": "Many young lives were senselessly lost in the war.",
+  "exuz": "Urushda ko'plab yosh umrlar besabab xazon bo'ldi."
+ },
+ "quantification": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "miqdoriy ifodalash",
+    "son bilan o'lchash"
+   ]
+  },
+  "easy": [
+   "measurement"
+  ],
+  "ex": "The quantification of happiness is a difficult task for scientists.",
+  "exuz": "Baxtni sonlar bilan o'lchash olimlar uchun qiyin vazifa."
+ },
+ "workings": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "ishlash tartibi",
+    "ichki mexanizm"
+   ]
+  },
+  "easy": [
+   "mechanism"
+  ],
+  "ex": "This book explains the workings of the human brain.",
+  "exuz": "Bu kitob inson miyasi qanday ishlashini tushuntiradi."
+ },
+ "arbitrate": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "hakamlik qilmoq",
+    "nizoni hal qilmoq"
+   ]
+  },
+  "easy": [
+   "judge",
+   "settle"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "hakamlik qilmoq",
+    "up": [
+     "adjudicate",
+     "mediate"
+    ]
+   }
+  ],
+  "ex": "A retired judge was asked to arbitrate in the dispute.",
+  "exuz": "Nafaqadagi sudyadan nizoda hakamlik qilish so'raldi."
+ },
+ "arbitration": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "arbitraj",
+    "hakamlik",
+    "nizoni uchinchi tomon hal qilishi"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "hakamlik",
+    "up": [
+     "adjudication",
+     "mediation"
+    ]
+   }
+  ],
+  "ex": "The two companies agreed to settle the matter by arbitration.",
+  "exuz": "Ikki kompaniya masalani arbitraj orqali hal qilishga kelishdi."
+ },
+ "ordinariness": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "oddiylik",
+    "odatiylik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "oddiylik, odatiylik",
+    "up": [
+     "mundanity",
+     "banality",
+     "commonplaceness"
+    ]
+   }
+  ],
+  "ex": "I like the ordinariness of the characters in her stories.",
+  "exuz": "Menga uning hikoyalaridagi qahramonlarning oddiyligi yoqadi."
+ },
+ "inferiority": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "pastlik",
+    "o'zini kam his qilish",
+    "quyi darajalilik"
+   ]
+  },
+  "ex": "Constant criticism can give children a feeling of inferiority.",
+  "exuz": "Doimiy tanqid bolalarda o'zini past his qilish tuyg'usini uyg'otishi mumkin."
+ },
+ "introspection": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "o'z ichki dunyosini tahlil qilish",
+    "o'zini kuzatish"
+   ]
+  },
+  "easy": [
+   "self-examination"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "o'zini tahlil qilish",
+    "up": [
+     "contemplation",
+     "self-analysis"
+    ]
+   }
+  ],
+  "ex": "After a period of introspection, he decided to change his career.",
+  "exuz": "O'z ichki dunyosini tahlil qilgach, u kasbini o'zgartirishga qaror qildi."
+ },
+ "get-together": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "yig'ilish",
+    "gurung",
+    "davra"
+   ]
+  },
+  "easy": [
+   "party",
+   "meeting"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "yig'ilish, gurung",
+    "up": [
+     "gathering",
+     "reunion"
+    ]
+   }
+  ],
+  "ex": "We have a family get-together every summer.",
+  "exuz": "Biz har yozda oilaviy yig'ilish o'tkazamiz."
+ },
+ "euphonious": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "quloqqa yoqimli",
+    "ohangdor"
+   ]
+  },
+  "easy": [
+   "pleasant"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "ohangdor",
+    "up": [
+     "mellifluous",
+     "melodious",
+     "dulcet"
+    ]
+   }
+  ],
+  "ex": "The poet chose the most euphonious words he could find.",
+  "exuz": "Shoir topa olgan eng ohangdor so'zlarni tanladi."
+ },
+ "harmoniously": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "ahil",
+    "totuv",
+    "uyg'un holda"
+   ]
+  },
+  "easy": [
+   "peacefully"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "totuv, uyg'un holda",
+    "up": [
+     "amicably",
+     "congenially"
+    ]
+   }
+  ],
+  "ex": "People of different religions live harmoniously in this town.",
+  "exuz": "Bu shaharda turli dindagi odamlar totuv yashaydi."
+ },
+ "tunefully": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "ohangdor",
+    "yoqimli kuyda"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "ohangdor",
+    "up": [
+     "melodiously",
+     "mellifluously"
+    ]
+   }
+  ],
+  "ex": "Birds were singing tunefully in the garden at sunrise.",
+  "exuz": "Quyosh chiqayotganda bog'da qushlar yoqimli sayrardi."
+ },
+ "thawing": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "erish",
+    "muzdan tushish",
+    "iliqlashish (munosabat)"
+   ]
+  },
+  "easy": [
+   "melting"
+  ],
+  "ex": "The thawing of the ice caused floods in the valley.",
+  "exuz": "Muzning erishi vodiyda toshqinlarga sabab bo'ldi."
+ },
+ "liquefaction": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "suyuqlikka aylanish",
+    "suyulish"
+   ]
+  },
+  "easy": [
+   "melting"
+  ],
+  "ex": "Cooling and pressure are needed for the liquefaction of gas.",
+  "exuz": "Gazni suyuqlikka aylantirish uchun sovitish va bosim kerak."
+ },
+ "keepsake": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "esdalik",
+    "yodgorlik"
+   ]
+  },
+  "easy": [
+   "souvenir"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "esdalik, yodgorlik",
+    "up": [
+     "memento",
+     "token"
+    ]
+   }
+  ],
+  "ex": "Grandmother gave me her ring as a keepsake.",
+  "exuz": "Buvim menga uzugini esdalik qilib berdi."
+ },
+ "ominously": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "mash'um tarzda",
+    "yomonlikdan darak berib"
+   ]
+  },
+  "easy": [
+   "threateningly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "mash'um tarzda",
+    "up": [
+     "menacingly",
+     "forebodingly",
+     "portentously"
+    ]
+   }
+  ],
+  "ex": "Dark clouds gathered ominously above the harbour.",
+  "exuz": "Bandargoh ustida qora bulutlar mash'um tarzda to'plandi."
+ },
+ "intellectually": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "aqliy jihatdan",
+    "intellektual jihatdan"
+   ]
+  },
+  "easy": [
+   "mentally"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "aqliy jihatdan",
+    "up": [
+     "cognitively",
+     "cerebrally"
+    ]
+   }
+  ],
+  "ex": "Chess is an intellectually demanding game.",
+  "exuz": "Shaxmat aqliy jihatdan katta kuch talab qiladigan o'yin."
+ },
+ "grasping": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "ochko'z",
+    "tamagir"
+   ]
+  },
+  "easy": [
+   "greedy"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "ochko'z, tamagir",
+    "up": [
+     "avaricious",
+     "rapacious",
+     "acquisitive"
+    ]
+   }
+  ],
+  "ex": "The grasping landlord raised the rent again.",
+  "exuz": "Ochko'z uy egasi ijara haqini yana oshirdi."
+ },
+ "gaily": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "quvnoq",
+    "shod-xurram",
+    "yorqin"
+   ]
+  },
+  "easy": [
+   "happily"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "quvnoq, shod-xurram",
+    "up": [
+     "merrily",
+     "jovially",
+     "blithely"
+    ]
+   }
+  ],
+  "ex": "The children ran gaily through the snow.",
+  "exuz": "Bolalar qorda quvnoq yugurib yurishdi."
+ },
+ "netting": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "to'r",
+    "to'r mato"
+   ]
+  },
+  "easy": [
+   "net"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "to'r",
+    "up": [
+     "mesh",
+     "lattice"
+    ]
+   }
+  ],
+  "ex": "We covered the cherry tree with netting to stop the birds.",
+  "exuz": "Qushlardan saqlash uchun gilos daraxtini to'r bilan yopdik."
+ },
+ "lattice": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "panjara",
+    "panjarasimon to'r"
+   ]
+  },
+  "easy": [
+   "frame"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "panjara",
+    "up": [
+     "trellis",
+     "latticework",
+     "grille"
+    ]
+   }
+  ],
+  "ex": "Roses climbed up the wooden lattice by the door.",
+  "exuz": "Atirgullar eshik yonidagi yog'och panjaraga chirmashib o'sgan edi."
+ },
+ "saviour": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "xaloskor",
+    "najotkor"
+   ]
+  },
+  "easy": [
+   "rescuer"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "xaloskor, najotkor",
+    "up": [
+     "redeemer",
+     "deliverer",
+     "liberator"
+    ]
+   }
+  ],
+  "ex": "The villagers welcomed the doctor as their saviour.",
+  "exuz": "Qishloq ahli shifokorni xaloskor sifatida kutib oldi."
+ },
+ "fastidiously": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "o'ta sinchkovlik bilan",
+    "injiqlik bilan"
+   ]
+  },
+  "easy": [
+   "carefully"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "o'ta sinchkovlik bilan",
+    "up": [
+     "meticulously",
+     "scrupulously",
+     "punctiliously"
+    ]
+   }
+  ],
+  "ex": "He folded his clothes fastidiously before going to bed.",
+  "exuz": "U uxlashdan oldin kiyimlarini o'ta sinchkovlik bilan taxladi."
+ },
+ "yardstick": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "mezon",
+    "o'lchov"
+   ]
+  },
+  "easy": [
+   "measure",
+   "standard"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "mezon, o'lchov",
+    "up": [
+     "criterion",
+     "benchmark",
+     "touchstone"
+    ]
+   }
+  ],
+  "ex": "Money is not the only yardstick of success.",
+  "exuz": "Pul muvaffaqiyatning yagona mezoni emas."
+ },
+ "megalopolis": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "megapolis",
+    "qo'shilib ketgan ulkan shaharlar"
+   ]
+  },
+  "easy": [
+   "city"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "ulkan shahar hududi",
+    "up": [
+     "conurbation",
+     "metropolis"
+    ]
+   }
+  ],
+  "ex": "Several cities have grown together into one huge megalopolis.",
+  "exuz": "Bir necha shahar qo'shilib, bitta ulkan megapolisga aylangan."
+ },
+ "conurbation": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "qo'shilib ketgan shaharlar hududi",
+    "shahar aglomeratsiyasi"
+   ]
+  },
+  "easy": [
+   "city"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "shahar aglomeratsiyasi",
+    "up": [
+     "megalopolis",
+     "metropolis"
+    ]
+   }
+  ],
+  "ex": "Millions of commuters live in this vast conurbation.",
+  "exuz": "Bu ulkan shahar aglomeratsiyasida ishga qatnaydigan millionlab kishi yashaydi."
+ },
+ "midpoint": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "o'rta nuqta",
+    "o'rtasi"
+   ]
+  },
+  "easy": [
+   "middle",
+   "centre"
+  ],
+  "ex": "We stopped to rest at the midpoint of our journey.",
+  "exuz": "Safarimizning yarmida dam olish uchun to'xtadik."
+ },
+ "demeanour": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "o'zini tutish",
+    "xulq-atvor",
+    "muomala"
+   ]
+  },
+  "easy": [
+   "behaviour",
+   "manner"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "o'zini tutish, xulq-atvor",
+    "up": [
+     "bearing",
+     "comportment",
+     "deportment"
+    ]
+   }
+  ],
+  "ex": "Her calm demeanour helped the nervous patients relax.",
+  "exuz": "Uning o'zini xotirjam tutishi asabiylashgan bemorlarni tinchlantirdi."
+ },
+ "pantomime": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "pantomima",
+    "so'zsiz tomosha",
+    "bolalar bayram tomoshasi"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "so'zsiz tomosha",
+    "up": [
+     "mime",
+     "dumbshow"
+    ]
+   }
+  ],
+  "ex": "Every winter our family goes to see a pantomime.",
+  "exuz": "Har qishda oilamiz pantomima ko'rgani boradi."
+ },
+ "intermingle": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "aralashib ketmoq",
+    "qo'shilib ketmoq"
+   ]
+  },
+  "easy": [
+   "mix"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "aralashib ketmoq",
+    "up": [
+     "commingle",
+     "intermix"
+    ]
+   }
+  ],
+  "ex": "In the market, smells of spices and fruit intermingle.",
+  "exuz": "Bozorda ziravorlar va mevalar hidi aralashib ketadi."
+ },
+ "intermix": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "aralashtirmoq",
+    "o'zaro qorishtirmoq"
+   ]
+  },
+  "easy": [
+   "mix"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "aralashtirmoq",
+    "up": [
+     "intermingle",
+     "commingle",
+     "amalgamate"
+    ]
+   }
+  ],
+  "ex": "The artist intermixes photographs with painted scenes.",
+  "exuz": "Rassom fotosuratlarni bo'yoqda chizilgan manzaralar bilan aralashtiradi."
+ },
+ "downplay": {
+  "l": "C1",
+  "uz": {
+   "v": [
+    "ahamiyatini kamaytirib ko'rsatmoq",
+    "kichraytirib ko'rsatmoq"
+   ]
+  },
+  "easy": [
+   "minimize"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "ahamiyatini kamaytirib ko'rsatmoq",
+    "up": [
+     "understate",
+     "de-emphasize",
+     "trivialize"
+    ]
+   }
+  ],
+  "ex": "The government tried to downplay the seriousness of the crisis.",
+  "exuz": "Hukumat inqiroz jiddiyligini kamaytirib ko'rsatishga urindi."
+ },
+ "understate": {
+  "l": "C1",
+  "uz": {
+   "v": [
+    "kamaytirib aytmoq",
+    "kamaytirib ko'rsatmoq"
+   ]
+  },
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "kamaytirib ko'rsatmoq",
+    "up": [
+     "downplay",
+     "underplay",
+     "minimize"
+    ]
+   }
+  ],
+  "ex": "The report understates the real cost of the project.",
+  "exuz": "Hisobotda loyihaning haqiqiy xarajati kamaytirib ko'rsatilgan."
+ },
+ "naughtiness": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "sho'xlik",
+    "to'polonchilik",
+    "quloqsizlik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "sho'xlik",
+    "up": [
+     "mischief",
+     "misbehaviour",
+     "waywardness"
+    ]
+   }
+  ],
+  "ex": "His parents punished him for his naughtiness at school.",
+  "exuz": "Ota-onasi uni maktabdagi to'polonchiligi uchun jazoladi."
+ },
+ "misapprehension": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "noto'g'ri tushunish",
+    "yanglish fikr"
+   ]
+  },
+  "easy": [
+   "misunderstanding"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "yanglish fikr",
+    "up": [
+     "misconception",
+     "delusion",
+     "fallacy"
+    ]
+   }
+  ],
+  "ex": "He was under the misapprehension that the museum was free.",
+  "exuz": "U muzeyga kirish bepul, degan yanglish fikrda edi."
+ },
+ "infraction": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "qoidabuzarlik",
+    "buzish"
+   ]
+  },
+  "easy": [
+   "breach"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "qoidabuzarlik",
+    "up": [
+     "infringement",
+     "transgression",
+     "contravention"
+    ]
+   }
+  ],
+  "ex": "Speaking in the library is only a minor infraction.",
+  "exuz": "Kutubxonada gaplashish kichik qoidabuzarlik, xolos."
+ },
+ "skinflint": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "xasis",
+    "ziqna"
+   ]
+  },
+  "easy": [
+   "miser"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "xasis, ziqna",
+    "up": [
+     "cheapskate",
+     "tightwad"
+    ]
+   }
+  ],
+  "ex": "The old skinflint never gave his workers a present.",
+  "exuz": "Keksa xasis ishchilariga hech qachon sovg'a bermagan."
+ },
+ "misadventure": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "baxtsiz hodisa",
+    "ko'ngilsiz voqea"
+   ]
+  },
+  "easy": [
+   "accident"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "ko'ngilsiz voqea",
+    "up": [
+     "mishap",
+     "misfortune",
+     "calamity"
+    ]
+   }
+  ],
+  "ex": "After many misadventures, the travellers finally reached home.",
+  "exuz": "Ko'p ko'ngilsizliklardan so'ng sayohatchilar nihoyat uyga yetib kelishdi."
+ },
+ "delude": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "aldamoq",
+    "chalg'itmoq"
+   ]
+  },
+  "easy": [
+   "deceive",
+   "trick"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "aldamoq, chalg'itmoq",
+    "up": [
+     "beguile",
+     "hoodwink",
+     "dupe"
+    ]
+   }
+  ],
+  "ex": "Do not delude yourself: success requires hard work.",
+  "exuz": "O'zingizni aldamang: muvaffaqiyat mashaqqatli mehnat talab qiladi."
+ },
+ "misinform": {
+  "l": "C1",
+  "uz": {
+   "v": [
+    "noto'g'ri ma'lumot bermoq",
+    "chalg'itmoq"
+   ]
+  },
+  "easy": [
+   "mislead"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "noto'g'ri ma'lumot bermoq",
+    "up": [
+     "misguide",
+     "delude"
+    ]
+   }
+  ],
+  "ex": "I was misinformed about the date of the exam.",
+  "exuz": "Menga imtihon sanasi haqida noto'g'ri ma'lumot berishgan."
+ },
+ "maltreat": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "yomon muomala qilmoq",
+    "qiynamoq",
+    "azob bermoq"
+   ]
+  },
+  "easy": [
+   "abuse"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "yomon muomala qilmoq",
+    "up": [
+     "ill-treat",
+     "brutalize"
+    ]
+   }
+  ],
+  "ex": "Anyone who maltreats animals should be punished.",
+  "exuz": "Hayvonlarga yomon muomala qilgan har kim jazolanishi kerak."
+ },
+ "racketeer": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "reketchi",
+    "tovlamachi",
+    "firibgar"
+   ]
+  },
+  "easy": [
+   "criminal"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "tovlamachi, firibgar",
+    "up": [
+     "gangster",
+     "extortionist",
+     "swindler"
+    ]
+   }
+  ],
+  "ex": "Racketeers forced shopkeepers to pay them every month.",
+  "exuz": "Reketchilar do'kondorlarni har oy pul to'lashga majburlardi."
+ },
+ "feigned": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "soxta",
+    "yasama",
+    "yolg'ondakam"
+   ]
+  },
+  "easy": [
+   "false",
+   "fake"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "soxta, yasama",
+    "up": [
+     "simulated",
+     "sham",
+     "counterfeit"
+    ]
+   }
+  ],
+  "ex": "She listened to his long story with feigned interest.",
+  "exuz": "U uning uzun hikoyasini yasama qiziqish bilan tingladi."
+ },
+ "self-effacing": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "kamtar",
+    "o'zini ko'rsatmaydigan"
+   ]
+  },
+  "easy": [
+   "modest"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "kamtar",
+    "up": [
+     "unassuming",
+     "diffident",
+     "unpretentious"
+    ]
+   }
+  ],
+  "ex": "The self-effacing scientist gave all the credit to her team.",
+  "exuz": "Kamtar olima barcha yutuqlarni jamoasiga nisbat berdi."
+ },
+ "consequential": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "muhim",
+    "jiddiy oqibatli",
+    "oqibatda kelib chiqqan"
+   ]
+  },
+  "easy": [
+   "important"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "muhim, jiddiy oqibatli",
+    "up": [
+     "momentous",
+     "weighty",
+     "far-reaching"
+    ]
+   }
+  ],
+  "ex": "Choosing a career is one of life's most consequential decisions.",
+  "exuz": "Kasb tanlash hayotdagi eng muhim qarorlardan biridir."
+ },
+ "epoch-making": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "yangi davr ochgan",
+    "tarixiy ahamiyatga ega"
+   ]
+  },
+  "easy": [
+   "historic"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "yangi davr ochgan",
+    "up": [
+     "momentous",
+     "revolutionary"
+    ]
+   }
+  ],
+  "ex": "The first landing on the Moon was an epoch-making event.",
+  "exuz": "Oyga ilk bor qo'nish yangi davr ochgan voqea bo'ldi."
+ },
+ "potentate": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "qudratli hukmdor",
+    "hukmron"
+   ]
+  },
+  "easy": [
+   "ruler"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "qudratli hukmdor",
+    "up": [
+     "sovereign",
+     "monarch",
+     "autocrat"
+    ]
+   }
+  ],
+  "ex": "The palace was built for an eastern potentate.",
+  "exuz": "Saroy sharqlik bir qudratli hukmdor uchun qurilgan."
+ },
+ "pecuniary": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "pul bilan bog'liq",
+    "moliyaviy"
+   ]
+  },
+  "easy": [
+   "financial"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "pul bilan bog'liq, moliyaviy",
+    "up": [
+     "monetary",
+     "fiscal"
+    ]
+   }
+  ],
+  "ex": "He helped us without any thought of pecuniary reward.",
+  "exuz": "U hech qanday pul mukofotini o'ylamay bizga yordam berdi."
+ },
+ "repetitive": {
+  "l": "B2",
+  "uz": {
+   "adj": [
+    "bir xil takrorlanadigan",
+    "zerikarli"
+   ]
+  },
+  "easy": [
+   "boring"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "bir xil takrorlanadigan",
+    "up": [
+     "monotonous",
+     "unvarying"
+    ]
+   }
+  ],
+  "ex": "Factory work can be repetitive and very tiring.",
+  "exuz": "Zavoddagi ish bir xil va juda charchatadigan bo'lishi mumkin."
+ },
+ "drearily": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "zerikarli",
+    "ma'yus",
+    "g'amgin tarzda"
+   ]
+  },
+  "easy": [
+   "sadly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "zerikarli, ma'yus tarzda",
+    "up": [
+     "dismally",
+     "tediously",
+     "bleakly"
+    ]
+   }
+  ],
+  "ex": "The rain fell drearily on the empty streets.",
+  "exuz": "Yomg'ir bo'm-bo'sh ko'chalarga ma'yus yog'ardi."
+ },
+ "sameness": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "bir xillik"
+   ]
+  },
+  "easy": [
+   "similarity"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "bir xillik",
+    "up": [
+     "uniformity",
+     "monotony",
+     "homogeneity"
+    ]
+   }
+  ],
+  "ex": "The sameness of the buildings made the city look dull.",
+  "exuz": "Binolarning bir xilligi shaharni zerikarli qilib ko'rsatardi."
+ },
+ "sulky": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "arazchi",
+    "qovog'i soliq",
+    "to'ng"
+   ]
+  },
+  "easy": [
+   "moody"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "arazlagan, qovog'i soliq",
+    "up": [
+     "sullen",
+     "petulant",
+     "morose"
+    ]
+   }
+  ],
+  "ex": "My brother gets sulky whenever he loses a game.",
+  "exuz": "Ukam har safar o'yinda yutqazsa, arazlab oladi."
+ },
+ "virtuously": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "fazilat bilan",
+    "odob-axloq bilan"
+   ]
+  },
+  "easy": [
+   "well"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "axloqan pok holda",
+    "up": [
+     "righteously",
+     "uprightly"
+    ]
+   }
+  ],
+  "ex": "The old book teaches people to live virtuously.",
+  "exuz": "Bu eski kitob odamlarga axloqan pok yashashni o'rgatadi."
+ },
+ "declining": {
+  "l": "B2",
+  "uz": {
+   "adj": [
+    "kamayib borayotgan",
+    "pasayayotgan"
+   ],
+   "n": [
+    "kamayish"
+   ]
+  },
+  "easy": [
+   "falling"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "kamayib borayotgan",
+    "up": [
+     "dwindling",
+     "waning",
+     "diminishing"
+    ]
+   }
+  ],
+  "ex": "The village school closed because of declining pupil numbers.",
+  "exuz": "O'quvchilar soni kamayib borgani uchun qishloq maktabi yopildi."
+ },
+ "obsolescent": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "eskirib borayotgan",
+    "iste'moldan chiqayotgan"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "eskirib borayotgan",
+    "up": [
+     "outmoded",
+     "moribund"
+    ]
+   }
+  ],
+  "ex": "The factory is replacing its obsolescent machines this year.",
+  "exuz": "Zavod bu yil eskirib borayotgan dastgohlarini almashtirmoqda."
+ },
+ "abash": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "uyaltirmoq",
+    "xijolat qilmoq"
+   ]
+  },
+  "easy": [
+   "embarrass"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "xijolat qilmoq",
+    "up": [
+     "discomfit",
+     "disconcert",
+     "mortify"
+    ]
+   }
+  ],
+  "ex": "Nothing could abash the confident young actor.",
+  "exuz": "Hech narsa o'ziga ishongan yosh aktyorni xijolat qila olmasdi."
+ },
+ "dappled": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "xol-xol",
+    "ola-bula",
+    "soya-yorug'li"
+   ]
+  },
+  "easy": [
+   "spotted"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "xol-xol, ola-bula",
+    "up": [
+     "mottled",
+     "speckled",
+     "variegated"
+    ]
+   }
+  ],
+  "ex": "We rested in the dappled shade of an old oak.",
+  "exuz": "Biz keksa emanning soya-yorug'li salqinida dam oldik."
+ },
+ "speckled": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "xoldor",
+    "mayda dog'li"
+   ]
+  },
+  "easy": [
+   "spotted"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "xoldor, mayda dog'li",
+    "up": [
+     "mottled",
+     "dappled",
+     "flecked"
+    ]
+   }
+  ],
+  "ex": "The nest held four speckled eggs.",
+  "exuz": "Uyada to'rtta xoldor tuxum bor edi."
+ },
+ "hillock": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "tepacha",
+    "do'nglik"
+   ]
+  },
+  "easy": [
+   "hill"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "tepacha, do'nglik",
+    "up": [
+     "knoll",
+     "hummock",
+     "mound"
+    ]
+   }
+  ],
+  "ex": "The children rolled down the grassy hillock.",
+  "exuz": "Bolalar o't bosgan tepachadan dumalab tushishdi."
+ },
+ "knoll": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "tepacha",
+    "do'nglik"
+   ]
+  },
+  "easy": [
+   "hill"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "tepacha, do'nglik",
+    "up": [
+     "hillock",
+     "hummock",
+     "mound"
+    ]
+   }
+  ],
+  "ex": "Their little house stood on a green knoll.",
+  "exuz": "Ularning kichkina uyi yashil tepachada joylashgan edi."
+ },
+ "doleful": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "g'amgin",
+    "mahzun",
+    "mungli"
+   ]
+  },
+  "easy": [
+   "sad"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "g'amgin, mahzun",
+    "up": [
+     "mournful",
+     "lugubrious",
+     "woebegone"
+    ]
+   }
+  ],
+  "ex": "The dog looked up at us with doleful eyes.",
+  "exuz": "It bizga mahzun ko'zlari bilan qaradi."
+ },
+ "bereavement": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "judolik",
+    "yaqin kishisidan ayrilish"
+   ]
+  },
+  "easy": [
+   "loss",
+   "death"
+  ],
+  "ex": "His colleagues supported him after his recent bereavement.",
+  "exuz": "Yaqin kishisidan ayrilgach, hamkasblari uni qo'llab-quvvatlashdi."
+ },
+ "migrate": {
+  "l": "B2",
+  "uz": {
+   "v": [
+    "ko'chmoq",
+    "ko'chib o'tmoq",
+    "uchib ketmoq (qushlar)"
+   ]
+  },
+  "easy": [
+   "move"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "ko'chib o'tmoq",
+    "up": [
+     "emigrate",
+     "relocate"
+    ]
+   }
+  ],
+  "ex": "Many birds migrate south before the winter comes.",
+  "exuz": "Ko'p qushlar qish kelishidan oldin janubga uchib ketadi."
+ },
+ "banal": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "siyqa",
+    "jo'n",
+    "odatiy"
+   ]
+  },
+  "easy": [
+   "boring",
+   "ordinary"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "siyqa, jo'n",
+    "up": [
+     "trite",
+     "hackneyed",
+     "platitudinous"
+    ]
+   }
+  ],
+  "ex": "The film was spoiled by its banal dialogue.",
+  "exuz": "Filmni siyqa dialoglari buzib qo'ydi."
+ },
+ "prosaic": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "oddiy",
+    "jo'n",
+    "zavqsiz"
+   ]
+  },
+  "easy": [
+   "ordinary",
+   "dull"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "oddiy, jo'n",
+    "up": [
+     "mundane",
+     "commonplace",
+     "pedestrian"
+    ]
+   }
+  ],
+  "ex": "The real reason for his absence was much more prosaic.",
+  "exuz": "U kelmaganining haqiqiy sababi ancha jo'n edi."
+ },
+ "homicide": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "qotillik",
+    "odam o'ldirish"
+   ]
+  },
+  "easy": [
+   "murder",
+   "killing"
+  ],
+  "ex": "Two detectives are investigating the homicide.",
+  "exuz": "Qotillikni ikki izquvar tergov qilmoqda."
+ },
+ "homicidal": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "qotillikka moyil",
+    "qonxo'r"
+   ]
+  },
+  "easy": [
+   "violent"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "qotillikka moyil",
+    "up": [
+     "murderous",
+     "bloodthirsty"
+    ]
+   }
+  ],
+  "ex": "In the film, a detective chases a homicidal criminal.",
+  "exuz": "Filmda izquvar qotillikka moyil jinoyatchini ta'qib qiladi."
+ },
+ "marshal": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "marshal",
+    "tartib nazoratchisi"
+   ],
+   "v": [
+    "tartibga solmoq",
+    "to'plamoq"
+   ]
+  },
+  "easy": [
+   "organize",
+   "gather"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "tartibga solmoq, to'plamoq",
+    "up": [
+     "muster",
+     "assemble",
+     "mobilize"
+    ]
+   }
+  ],
+  "ex": "She paused to marshal her thoughts before answering.",
+  "exuz": "U javob berishdan oldin fikrlarini jamlash uchun to'xtadi."
+ },
+ "variability": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "o'zgaruvchanlik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "o'zgaruvchanlik",
+    "up": [
+     "changeability",
+     "fluctuation",
+     "inconstancy"
+    ]
+   }
+  ],
+  "ex": "The variability of the weather makes farming difficult here.",
+  "exuz": "Ob-havoning o'zgaruvchanligi bu yerda dehqonchilikni qiyinlashtiradi."
+ },
+ "changeability": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "o'zgaruvchanlik",
+    "beqarorlik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "o'zgaruvchanlik, beqarorlik",
+    "up": [
+     "volatility",
+     "mutability",
+     "variability"
+    ]
+   }
+  ],
+  "ex": "British people often joke about the changeability of their weather.",
+  "exuz": "Britaniyaliklar ko'pincha ob-havosining o'zgaruvchanligi haqida hazil qilishadi."
+ },
+ "inconstancy": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "beqarorlik",
+    "o'zgaruvchanlik",
+    "bevafolik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "beqarorlik",
+    "up": [
+     "fickleness",
+     "capriciousness",
+     "mutability"
+    ]
+   }
+  ],
+  "ex": "The poem complains about the inconstancy of fortune.",
+  "exuz": "She'rda omadning beqarorligidan shikoyat qilinadi."
+ },
+ "protean": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "serqirra",
+    "tez o'zgaruvchan",
+    "ko'p qiyofali"
+   ]
+  },
+  "easy": [
+   "changeable"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "o'zgaruvchan, serqirra",
+    "up": [
+     "mutable",
+     "versatile",
+     "mercurial"
+    ]
+   }
+  ],
+  "ex": "The protean actor could play a king or a beggar.",
+  "exuz": "Serqirra aktyor shohni ham, gadoni ham o'ynay olardi."
+ },
+ "reciprocally": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "o'zaro",
+    "ikki tomonlama"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "o'zaro",
+    "up": [
+     "mutually",
+     "correspondingly"
+    ]
+   }
+  ],
+  "ex": "The two countries reciprocally reduced their taxes on imports.",
+  "exuz": "Ikki mamlakat import soliqlarini o'zaro kamaytirdi."
+ },
+ "transcendental": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "g'ayrioddiy",
+    "ruhiy jihatdan yuksak",
+    "transsendental"
+   ]
+  },
+  "easy": [
+   "spiritual"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "oddiy tajribadan yuksak",
+    "up": [
+     "transcendent",
+     "metaphysical",
+     "otherworldly"
+    ]
+   }
+  ],
+  "ex": "Listening to that music was an almost transcendental experience.",
+  "exuz": "O'sha musiqani tinglash deyarli g'ayrioddiy ruhiy kechinma edi."
+ },
+ "credulously": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "laqmalik bilan",
+    "ishonuvchanlik bilan"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "laqmalik bilan",
+    "up": [
+     "gullibly",
+     "naively"
+    ]
+   }
+  ],
+  "ex": "He credulously believed every promise in the advertisement.",
+  "exuz": "U reklamadagi har bir va'daga laqmalik bilan ishondi."
+ },
+ "gullibility": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "laqmalik",
+    "oson aldanuvchanlik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "laqmalik",
+    "up": [
+     "credulity",
+     "naivety",
+     "credulousness"
+    ]
+   }
+  ],
+  "ex": "Online thieves profit from people's gullibility.",
+  "exuz": "Internet o'g'rilari odamlarning laqmaligidan foyda ko'radi."
+ },
+ "credulity": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "ishonuvchanlik",
+    "laqmalik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "laqmalik, ishonuvchanlik",
+    "up": [
+     "gullibility",
+     "naivety",
+     "credulousness"
+    ]
+   }
+  ],
+  "ex": "The magician took advantage of the audience's credulity.",
+  "exuz": "Sehrgar tomoshabinlarning ishonuvchanligidan foydalandi."
+ },
+ "ingenuousness": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "soddadillik",
+    "samimiylik"
+   ]
+  },
+  "easy": [
+   "innocence"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "soddadillik, samimiylik",
+    "up": [
+     "artlessness",
+     "candour",
+     "guilelessness"
+    ]
+   }
+  ],
+  "ex": "The young man's ingenuousness charmed the whole family.",
+  "exuz": "Yigitning soddadilligi butun oilani maftun etdi."
+ },
+ "egotistical": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "xudbin",
+    "manman",
+    "o'ziga bino qo'ygan"
+   ]
+  },
+  "easy": [
+   "selfish"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "manman, xudbin",
+    "up": [
+     "egocentric",
+     "conceited",
+     "narcissistic"
+    ]
+   }
+  ],
+  "ex": "The egotistical singer talked only about himself.",
+  "exuz": "Manman xonanda faqat o'zi haqida gapirdi."
+ },
+ "self-absorbed": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "faqat o'zini o'ylaydigan",
+    "o'zi bilan ovora"
+   ]
+  },
+  "easy": [
+   "selfish"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "faqat o'zini o'ylaydigan",
+    "up": [
+     "egocentric",
+     "narcissistic",
+     "self-centred"
+    ]
+   }
+  ],
+  "ex": "He was too self-absorbed to notice that she was upset.",
+  "exuz": "U o'zi bilan shunchalik ovora ediki, qizning xafaligini payqamadi."
+ },
+ "emergent": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "paydo bo'layotgan",
+    "yangi rivojlanayotgan"
+   ]
+  },
+  "easy": [
+   "new",
+   "developing"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "paydo bo'layotgan",
+    "up": [
+     "nascent",
+     "burgeoning",
+     "incipient"
+    ]
+   }
+  ],
+  "ex": "Investors are interested in the region's emergent economies.",
+  "exuz": "Sarmoyadorlar mintaqaning yangi rivojlanayotgan iqtisodiyotlariga qiziqmoqda."
+ },
+ "unaffectedness": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "tabiiylik",
+    "samimiylik",
+    "soddalik"
+   ]
+  },
+  "easy": [
+   "naturalness"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "tabiiylik, samimiylik",
+    "up": [
+     "artlessness",
+     "ingenuousness",
+     "unpretentiousness"
+    ]
+   }
+  ],
+  "ex": "People admired the famous actress for her unaffectedness.",
+  "exuz": "Odamlar mashhur aktrisani samimiyligi uchun hurmat qilishardi."
+ },
+ "queasiness": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "ko'ngil aynishi",
+    "behuzurlik"
+   ]
+  },
+  "easy": [
+   "sickness"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "ko'ngil aynishi",
+    "up": [
+     "nausea",
+     "biliousness"
+    ]
+   }
+  ],
+  "ex": "A little queasiness is common on a rough sea.",
+  "exuz": "Dengiz notinch bo'lganda ko'ngil biroz aynishi odatiy hol."
+ },
+ "biliousness": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "ko'ngil aynishi",
+    "jizzakilik"
+   ]
+  },
+  "easy": [
+   "sickness"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "ko'ngil aynishi",
+    "up": [
+     "nausea",
+     "queasiness"
+    ]
+   },
+   {
+    "pos": "noun",
+    "uz": "jizzakilik",
+    "up": [
+     "irascibility",
+     "irritability"
+    ]
+   }
+  ],
+  "ex": "Fatty food always gives him a feeling of biliousness.",
+  "exuz": "Yog'li ovqatdan uning doim ko'ngli ayniydi."
+ },
+ "approaching": {
+  "l": "B1",
+  "uz": {
+   "adj": [
+    "yaqinlashib kelayotgan"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "yaqinlashib kelayotgan",
+    "up": [
+     "forthcoming",
+     "impending",
+     "imminent"
+    ]
+   }
+  ],
+  "ex": "We heard the sound of an approaching train.",
+  "exuz": "Biz yaqinlashib kelayotgan poyezd ovozini eshitdik."
+ },
+ "required": {
+  "l": "B1",
+  "uz": {
+   "adj": [
+    "zarur",
+    "talab qilinadigan",
+    "majburiy"
+   ]
+  },
+  "easy": [
+   "necessary"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "zarur, majburiy",
+    "up": [
+     "obligatory",
+     "mandatory",
+     "requisite"
+    ]
+   }
+  ],
+  "ex": "Please bring all the required documents to the interview.",
+  "exuz": "Iltimos, suhbatga barcha zarur hujjatlarni olib keling."
+ },
+ "necessitate": {
+  "l": "C1",
+  "uz": {
+   "v": [
+    "taqozo etmoq",
+    "talab qilmoq",
+    "zarur qilib qo'ymoq"
+   ]
+  },
+  "easy": [
+   "need",
+   "require"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "taqozo etmoq",
+    "up": [
+     "entail",
+     "dictate"
+    ]
+   }
+  ],
+  "ex": "The accident necessitated a change in our travel plans.",
+  "exuz": "Avariya sayohat rejalarimizni o'zgartirishni taqozo etdi."
+ },
+ "underprivileged": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "kam ta'minlangan",
+    "imkoniyatlari cheklangan"
+   ]
+  },
+  "easy": [
+   "poor"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "kam ta'minlangan",
+    "up": [
+     "disadvantaged",
+     "deprived",
+     "impoverished"
+    ]
+   }
+  ],
+  "ex": "The charity gives free books to underprivileged children.",
+  "exuz": "Xayriya tashkiloti kam ta'minlangan bolalarga bepul kitob beradi."
+ },
+ "inattentive": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "e'tiborsiz",
+    "parishonxotir",
+    "diqqatsiz"
+   ]
+  },
+  "easy": [
+   "careless"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "e'tiborsiz, parishonxotir",
+    "up": [
+     "heedless",
+     "distracted",
+     "unmindful"
+    ]
+   }
+  ],
+  "ex": "Inattentive drivers cause many accidents every year.",
+  "exuz": "E'tiborsiz haydovchilar har yili ko'p avariyalarga sabab bo'ladi."
+ },
+ "dereliction": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "burchni bajarmaslik",
+    "qarovsizlik"
+   ]
+  },
+  "easy": [
+   "neglect"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "burchni bajarmaslik",
+    "up": [
+     "negligence",
+     "remissness"
+    ]
+   }
+  ],
+  "ex": "The guard was dismissed for dereliction of duty.",
+  "exuz": "Qorovul o'z burchini bajarmagani uchun ishdan bo'shatildi."
+ },
+ "laxity": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "beparvolik",
+    "intizomsizlik",
+    "bo'shanglik"
+   ]
+  },
+  "easy": [
+   "carelessness"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "beparvolik, bo'shanglik",
+    "up": [
+     "laxness",
+     "negligence",
+     "slackness"
+    ]
+   }
+  ],
+  "ex": "The inspectors criticized the laxity of the airport security.",
+  "exuz": "Nazoratchilar aeroport xavfsizlik xizmatining bo'shangligini tanqid qilishdi."
+ },
+ "trifling": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "arzimas",
+    "ahamiyatsiz",
+    "mayda"
+   ]
+  },
+  "easy": [
+   "small",
+   "unimportant"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "arzimas, ahamiyatsiz",
+    "up": [
+     "negligible",
+     "paltry",
+     "inconsequential"
+    ]
+   }
+  ],
+  "ex": "They quarrelled over a trifling sum of money.",
+  "exuz": "Ular arzimas pul ustida janjallashib qolishdi."
+ },
+ "bordering": {
+  "l": "B2",
+  "uz": {
+   "adj": [
+    "chegaradosh",
+    "tutash"
+   ]
+  },
+  "easy": [
+   "neighbouring"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "chegaradosh, tutash",
+    "up": [
+     "adjoining",
+     "contiguous",
+     "abutting"
+    ]
+   }
+  ],
+  "ex": "Refugees crossed into the bordering countries.",
+  "exuz": "Qochqinlar chegaradosh mamlakatlarga o'tishdi."
+ },
+ "tyro": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "yangi boshlovchi",
+    "havaskor"
+   ]
+  },
+  "easy": [
+   "beginner"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "yangi boshlovchi",
+    "up": [
+     "novice",
+     "neophyte",
+     "fledgling"
+    ]
+   }
+  ],
+  "ex": "Even a tyro can learn to use this simple camera.",
+  "exuz": "Bu oddiy kamerani hatto yangi boshlovchi ham o'rgana oladi."
+ },
+ "counteract": {
+  "l": "C1",
+  "uz": {
+   "v": [
+    "qarshi ta'sir qilmoq",
+    "zararini kamaytirmoq"
+   ]
+  },
+  "easy": [
+   "reduce"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "qarshi ta'sir qilmoq",
+    "up": [
+     "neutralize",
+     "offset",
+     "counterbalance"
+    ]
+   }
+  ],
+  "ex": "Regular exercise helps to counteract the effects of stress.",
+  "exuz": "Muntazam mashq stress ta'sirini kamaytirishga yordam beradi."
+ },
+ "entrant": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "ishtirokchi (tanlovda)",
+    "yangi kelgan",
+    "abituriyent"
+   ]
+  },
+  "easy": [
+   "competitor"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "tanlov ishtirokchisi",
+    "up": [
+     "contestant",
+     "contender"
+    ]
+   }
+  ],
+  "ex": "Every entrant in the competition will receive a certificate.",
+  "exuz": "Tanlovning har bir ishtirokchisi sertifikat oladi."
+ },
+ "freshly": {
+  "l": "B2",
+  "uz": {
+   "adv": [
+    "yangigina",
+    "hozirgina"
+   ]
+  },
+  "easy": [
+   "newly",
+   "just"
+  ],
+  "ex": "The kitchen smelled of freshly baked bread.",
+  "exuz": "Oshxonadan yangi yopilgan non hidi kelardi."
+ },
+ "boisterously": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "shovqin-suron bilan",
+    "sho'x-shodon"
+   ]
+  },
+  "easy": [
+   "noisily"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "shovqin-suron bilan",
+    "up": [
+     "rowdily",
+     "exuberantly",
+     "uproariously"
+    ]
+   }
+  ],
+  "ex": "The boys played boisterously in the swimming pool.",
+  "exuz": "Bolalar basseynda shovqin-suron bilan o'ynashdi."
+ },
+ "vociferously": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "baland ovozda",
+    "qattiq turib"
+   ]
+  },
+  "easy": [
+   "loudly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "qattiq turib, baland ovozda",
+    "up": [
+     "clamorously",
+     "stridently",
+     "vehemently"
+    ]
+   }
+  ],
+  "ex": "Parents protested vociferously against closing the school.",
+  "exuz": "Ota-onalar maktab yopilishiga qattiq norozilik bildirishdi."
+ },
+ "clamorously": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "shovqin-suron bilan",
+    "qiy-chuv qilib"
+   ]
+  },
+  "easy": [
+   "loudly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "shovqin-suron bilan",
+    "up": [
+     "vociferously",
+     "obstreperously"
+    ]
+   }
+  ],
+  "ex": "The hungry birds called clamorously for food.",
+  "exuz": "Och qushlar qiy-chuv qilib yem so'rashdi."
+ },
+ "candidacy": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "nomzodlik"
+   ]
+  },
+  "ex": "She announced her candidacy for the post of mayor.",
+  "exuz": "U hokimlik lavozimiga nomzodini qo'yganini e'lon qildi."
+ },
+ "insouciant": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "beparvo",
+    "beg'am"
+   ]
+  },
+  "easy": [
+   "carefree"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "beparvo, beg'am",
+    "up": [
+     "nonchalant",
+     "unconcerned",
+     "blithe"
+    ]
+   }
+  ],
+  "ex": "He answered the angry crowd with an insouciant smile.",
+  "exuz": "U g'azablangan olomonga beg'am tabassum bilan javob berdi."
+ },
+ "unconcernedly": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "beparvo",
+    "xotirjam",
+    "befarqlik bilan"
+   ]
+  },
+  "easy": [
+   "calmly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "beparvo, befarqlik bilan",
+    "up": [
+     "nonchalantly",
+     "insouciantly",
+     "indifferently"
+    ]
+   }
+  ],
+  "ex": "The cat walked unconcernedly past the barking dog.",
+  "exuz": "Mushuk vovullayotgan it yonidan beparvo o'tib ketdi."
+ },
+ "featureless": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "yassi va bir xil",
+    "ajralib turadigan belgisi yo'q"
+   ]
+  },
+  "easy": [
+   "plain"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "ajralib turadigan belgisi yo'q",
+    "up": [
+     "nondescript",
+     "undistinguished"
+    ]
+   }
+  ],
+  "ex": "We drove for hours across a flat, featureless desert.",
+  "exuz": "Biz soatlab tekis va bir xil cho'l bo'ylab yurdik."
+ },
+ "undistinguished": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "oddiy",
+    "ko'zga tashlanmaydigan",
+    "o'rtamiyona"
+   ]
+  },
+  "easy": [
+   "ordinary"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "oddiy, o'rtamiyona",
+    "up": [
+     "unremarkable",
+     "mediocre",
+     "nondescript"
+    ]
+   }
+  ],
+  "ex": "After an undistinguished career, he retired to the countryside.",
+  "exuz": "Oddiygina xizmat yo'lidan so'ng u nafaqaga chiqib, qishloqqa ko'chdi."
+ },
+ "anathema": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "nafratli narsa",
+    "la'nat"
+   ]
+  },
+  "easy": [
+   "curse"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "nafratli narsa",
+    "up": [
+     "abomination",
+     "abhorrence"
+    ]
+   },
+   {
+    "pos": "noun",
+    "uz": "la'nat",
+    "up": [
+     "malediction",
+     "excommunication"
+    ]
+   }
+  ],
+  "ex": "Any kind of dishonesty was anathema to my grandfather.",
+  "exuz": "Har qanday insofsizlik bobom uchun nafratli edi."
+ },
+ "wistfulness": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "ma'yus sog'inch",
+    "o'ychan g'amginlik"
+   ]
+  },
+  "easy": [
+   "sadness"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "ma'yus sog'inch",
+    "up": [
+     "yearning",
+     "nostalgia",
+     "melancholy"
+    ]
+   }
+  ],
+  "ex": "She spoke of her childhood with a touch of wistfulness.",
+  "exuz": "U bolaligi haqida biroz ma'yus sog'inch bilan gapirdi."
+ },
+ "intrusive": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "suqiluvchan",
+    "bezovta qiluvchi",
+    "shaxsiy hayotga aralashadigan"
+   ]
+  },
+  "easy": [
+   "annoying"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "suqiluvchan, bezovta qiluvchi",
+    "up": [
+     "obtrusive",
+     "meddlesome",
+     "officious"
+    ]
+   }
+  ],
+  "ex": "The reporter's intrusive questions made the actress uncomfortable.",
+  "exuz": "Muxbirning shaxsiy hayotga aralashadigan savollari aktrisani noqulay ahvolga soldi."
+ },
+ "zero": {
+  "l": "A2",
+  "uz": {
+   "num": [
+    "nol"
+   ],
+   "n": [
+    "nol",
+    "hech narsa"
+   ]
+  },
+  "easy": [
+   "nothing"
+  ],
+  "ex": "The temperature fell to zero last night.",
+  "exuz": "Kecha tunda harorat nolgacha tushdi."
+ },
+ "nonexistence": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "mavjud emaslik",
+    "yo'qlik"
+   ]
+  },
+  "easy": [
+   "absence"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "mavjud emaslik",
+    "up": [
+     "nothingness",
+     "nonbeing"
+    ]
+   }
+  ],
+  "ex": "It is hard to prove the nonexistence of something.",
+  "exuz": "Biror narsaning mavjud emasligini isbotlash qiyin."
+ },
+ "apprise": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "xabardor qilmoq",
+    "ma'lum qilmoq"
+   ]
+  },
+  "easy": [
+   "inform",
+   "tell"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "xabardor qilmoq",
+    "up": [
+     "notify",
+     "acquaint"
+    ]
+   }
+  ],
+  "ex": "The lawyer apprised them of their legal rights.",
+  "exuz": "Advokat ularni qonuniy huquqlaridan xabardor qildi."
+ },
+ "infamy": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "sharmandalik",
+    "badnomlik",
+    "razolat"
+   ]
+  },
+  "easy": [
+   "shame"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "badnomlik, sharmandalik",
+    "up": [
+     "notoriety",
+     "ignominy",
+     "disrepute"
+    ]
+   }
+  ],
+  "ex": "The traitor's name will live in infamy.",
+  "exuz": "Xoinning nomi badnomlikda qoladi."
+ },
+ "disrepute": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "obro'sizlik",
+    "yomon nom"
+   ]
+  },
+  "easy": [
+   "shame"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "obro'sizlik",
+    "up": [
+     "discredit",
+     "infamy",
+     "ignominy"
+    ]
+   }
+  ],
+  "ex": "His behaviour brought the whole team into disrepute.",
+  "exuz": "Uning xulqi butun jamoaning obro'sini tushirdi."
+ },
+ "insensible": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "hushsiz",
+    "sezmaydigan",
+    "bexabar"
+   ]
+  },
+  "easy": [
+   "unconscious"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "sezmaydigan, bexabar",
+    "up": [
+     "oblivious",
+     "impervious"
+    ]
+   }
+  ],
+  "ex": "He was found lying insensible on the floor.",
+  "exuz": "Uni polda hushsiz yotgan holda topishdi."
+ },
+ "obligate": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "majbur qilmoq",
+    "zimmasiga yuklamoq"
+   ]
+  },
+  "easy": [
+   "force",
+   "oblige"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "majbur qilmoq",
+    "up": [
+     "compel",
+     "constrain"
+    ]
+   }
+  ],
+  "ex": "The contract obligates the company to repair the road.",
+  "exuz": "Shartnoma kompaniyani yo'lni ta'mirlashga majbur qiladi."
+ },
+ "slanting": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "qiya",
+    "og'ma"
+   ]
+  },
+  "easy": [
+   "sloping"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "qiya, og'ma",
+    "up": [
+     "oblique",
+     "inclined"
+    ]
+   }
+  ],
+  "ex": "The attic has a slanting roof and one small window.",
+  "exuz": "Chordoqning qiya tomi va bitta kichik derazasi bor."
+ },
+ "diagonal": {
+  "l": "B2",
+  "uz": {
+   "adj": [
+    "diagonal",
+    "qiyalama"
+   ],
+   "n": [
+    "diagonal"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "qiyalama",
+    "up": [
+     "oblique",
+     "slanting"
+    ]
+   }
+  ],
+  "ex": "Draw a diagonal line from one corner to the other.",
+  "exuz": "Bir burchakdan ikkinchisiga diagonal chiziq torting."
+ },
+ "unmindful": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "e'tiborsiz",
+    "parvo qilmaydigan",
+    "bexabar"
+   ]
+  },
+  "easy": [
+   "unaware"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "e'tiborsiz, parvosiz",
+    "up": [
+     "heedless",
+     "oblivious"
+    ]
+   }
+  ],
+  "ex": "Unmindful of the rain, the children kept playing.",
+  "exuz": "Yomg'irga parvo qilmay, bolalar o'ynashda davom etishdi."
+ },
+ "infatuation": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "telbalarcha mahliyolik",
+    "o'tkinchi ishqibozlik"
+   ]
+  },
+  "easy": [
+   "crush"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "mahliyolik",
+    "up": [
+     "obsession",
+     "fixation"
+    ]
+   }
+  ],
+  "ex": "His infatuation with fast cars lasted only one summer.",
+  "exuz": "Uning tezyurar mashinalarga mahliyoligi atigi bir yoz davom etdi."
+ },
+ "intransigent": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "murosasiz",
+    "qaysar"
+   ]
+  },
+  "easy": [
+   "stubborn"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "murosasiz, qaysar",
+    "up": [
+     "uncompromising",
+     "obdurate",
+     "intractable"
+    ]
+   }
+  ],
+  "ex": "Both sides remained intransigent, so the talks failed.",
+  "exuz": "Ikkala tomon ham murosasiz qoldi va muzokaralar barbod bo'ldi."
+ },
+ "intermittently": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "uzilishlar bilan",
+    "vaqti-vaqti bilan"
+   ]
+  },
+  "easy": [
+   "occasionally"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "uzilishlar bilan, vaqti-vaqti bilan",
+    "up": [
+     "sporadically",
+     "periodically",
+     "fitfully"
+    ]
+   }
+  ],
+  "ex": "It rained intermittently throughout the whole weekend.",
+  "exuz": "Dam olish kunlari davomida yomg'ir vaqti-vaqti bilan yog'ib turdi."
+ },
+ "aggrieve": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "xafa qilmoq",
+    "ranjitmoq",
+    "nohaq jabrlamoq"
+   ]
+  },
+  "easy": [
+   "upset",
+   "hurt"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "ranjitmoq",
+    "up": [
+     "distress",
+     "afflict"
+    ]
+   }
+  ],
+  "ex": "It aggrieved him that nobody had asked his opinion.",
+  "exuz": "Hech kim fikrini so'ramagani uni ranjitdi."
+ },
+ "routinely": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "muntazam",
+    "odatdagidek",
+    "doimiy ravishda"
+   ]
+  },
+  "easy": [
+   "regularly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "muntazam, doimiy ravishda",
+    "up": [
+     "habitually",
+     "customarily"
+    ]
+   }
+  ],
+  "ex": "The machines are routinely checked every Monday.",
+  "exuz": "Dastgohlar har dushanba muntazam tekshiriladi."
+ },
+ "oleaginous": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "yog'li",
+    "yaltoqi"
+   ]
+  },
+  "easy": [
+   "oily",
+   "greasy"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "yaltoqi, soxta xushmuomala",
+    "up": [
+     "unctuous",
+     "obsequious",
+     "sycophantic"
+    ]
+   }
+  ],
+  "ex": "The oleaginous host praised every guest without end.",
+  "exuz": "Yaltoqi mezbon har bir mehmonni tinimsiz maqtardi."
+ },
+ "earlier": {
+  "l": "A2",
+  "uz": {
+   "adv": [
+    "oldinroq",
+    "ertaroq",
+    "avval"
+   ],
+   "adj": [
+    "oldingi",
+    "avvalgi"
+   ]
+  },
+  "easy": [
+   "before"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "avval, oldinroq",
+    "up": [
+     "previously",
+     "formerly"
+    ]
+   },
+   {
+    "pos": "adj",
+    "uz": "oldingi, avvalgi",
+    "up": [
+     "previous",
+     "prior",
+     "preceding"
+    ]
+   }
+  ],
+  "ex": "I saw your brother earlier today at the library.",
+  "exuz": "Bugun avvalroq akangizni kutubxonada ko'rdim."
+ },
+ "portent": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "alomat",
+    "yomonlik belgisi",
+    "bashorat"
+   ]
+  },
+  "easy": [
+   "sign"
+  ],
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "alomat, belgi",
+    "up": [
+     "omen",
+     "harbinger",
+     "presage"
+    ]
+   }
+  ],
+  "ex": "People once saw comets as a portent of war.",
+  "exuz": "Odamlar bir vaqtlar kometalarni urush alomati deb bilishgan."
+ },
+ "skewed": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "buzib ko'rsatilgan",
+    "bir tomonlama",
+    "qiyshiq"
+   ]
+  },
+  "easy": [
+   "unfair"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "buzib ko'rsatilgan, bir tomonlama",
+    "up": [
+     "distorted",
+     "biased",
+     "slanted"
+    ]
+   }
+  ],
+  "ex": "The survey results were skewed because only men answered.",
+  "exuz": "Faqat erkaklar javob bergani uchun so'rov natijalari bir tomonlama chiqdi."
+ },
+ "sustained": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "uzluksiz",
+    "barqaror",
+    "uzoq davom etgan"
+   ]
+  },
+  "easy": [
+   "continuous"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "uzluksiz, barqaror",
+    "up": [
+     "prolonged",
+     "unremitting",
+     "unbroken"
+    ]
+   }
+  ],
+  "ex": "Learning a language requires sustained effort over many years.",
+  "exuz": "Til o'rganish ko'p yillik uzluksiz mehnatni talab qiladi."
+ },
+ "unceasing": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "to'xtovsiz",
+    "tinimsiz"
+   ]
+  },
+  "easy": [
+   "constant",
+   "endless"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "to'xtovsiz, tinimsiz",
+    "up": [
+     "incessant",
+     "ceaseless",
+     "unremitting"
+    ]
+   }
+  ],
+  "ex": "We were grateful for the nurses' unceasing care.",
+  "exuz": "Hamshiralarning tinimsiz g'amxo'rligidan minnatdor edik."
+ },
+ "impenetrability": {
+  "l": "C2",
+  "uz": {
+   "n": [
+    "o'tib bo'lmaslik",
+    "tushunib bo'lmaslik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "tushunib bo'lmaslik",
+    "up": [
+     "incomprehensibility",
+     "inscrutability",
+     "abstruseness"
+    ]
+   }
+  ],
+  "ex": "The fortress was famous for the impenetrability of its walls.",
+  "exuz": "Qal'a devorlaridan o'tib bo'lmasligi bilan mashhur edi."
+ },
+ "functioning": {
+  "l": "B2",
+  "uz": {
+   "adj": [
+    "ishlab turgan",
+    "faoliyat yurituvchi"
+   ],
+   "n": [
+    "ishlash",
+    "faoliyat"
+   ]
+  },
+  "easy": [
+   "working"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "ishlab turgan",
+    "up": [
+     "operational",
+     "operative"
+    ]
+   }
+  ],
+  "ex": "It is the oldest functioning clock in the country.",
+  "exuz": "Bu mamlakatdagi ishlab turgan eng qadimiy soatdir."
+ },
+ "tyrannize": {
+  "l": "C2",
+  "uz": {
+   "v": [
+    "zulm qilmoq",
+    "jabr o'tkazmoq"
+   ]
+  },
+  "easy": [
+   "oppress"
+  ],
+  "up": [
+   {
+    "pos": "verb",
+    "uz": "zulm qilmoq",
+    "up": [
+     "subjugate",
+     "persecute",
+     "terrorize"
+    ]
+   }
+  ],
+  "ex": "The cruel king tyrannized his people for thirty years.",
+  "exuz": "Zolim shoh o'ttiz yil xalqiga zulm qildi."
+ },
+ "downtrodden": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "ezilgan",
+    "mazlum",
+    "tahqirlangan"
+   ]
+  },
+  "easy": [
+   "oppressed"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "ezilgan, mazlum",
+    "up": [
+     "subjugated",
+     "persecuted",
+     "exploited"
+    ]
+   }
+  ],
+  "ex": "The novelist wrote about poor and downtrodden workers.",
+  "exuz": "Yozuvchi kambag'al va ezilgan ishchilar haqida yozgan."
+ },
+ "hopefulness": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "umidvorlik",
+    "umid"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "umidvorlik",
+    "up": [
+     "optimism",
+     "positivity"
+    ]
+   }
+  ],
+  "ex": "There was a feeling of hopefulness at the start of the year.",
+  "exuz": "Yil boshida umidvorlik kayfiyati hukm surardi."
+ },
+ "positivity": {
+  "l": "C1",
+  "uz": {
+   "n": [
+    "ijobiylik",
+    "nekbinlik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "noun",
+    "uz": "nekbinlik, ijobiylik",
+    "up": [
+     "optimism",
+     "buoyancy"
+    ]
+   }
+  ],
+  "ex": "Her positivity helps the whole team in difficult moments.",
+  "exuz": "Uning nekbinligi qiyin damlarda butun jamoaga yordam beradi."
+ },
+ "palatial": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "saroydek",
+    "hashamatli"
+   ]
+  },
+  "easy": [
+   "luxurious",
+   "grand"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "saroydek, hashamatli",
+    "up": [
+     "opulent",
+     "sumptuous",
+     "stately"
+    ]
+   }
+  ],
+  "ex": "The banker lives in a palatial house by the lake.",
+  "exuz": "Bankir ko'l bo'yidagi saroydek uyda yashaydi."
+ },
+ "sumptuously": {
+  "l": "C2",
+  "uz": {
+   "adv": [
+    "dabdabali",
+    "hashamatli tarzda"
+   ]
+  },
+  "easy": [
+   "richly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "dabdabali, hashamatli tarzda",
+    "up": [
+     "lavishly",
+     "opulently"
+    ]
+   }
+  ],
+  "ex": "The wedding hall was sumptuously decorated with white roses.",
+  "exuz": "To'yxona oq atirgullar bilan hashamatli bezatilgan edi."
+ },
+ "luxuriously": {
+  "l": "C1",
+  "uz": {
+   "adv": [
+    "hashamatli",
+    "dabdabali tarzda"
+   ]
+  },
+  "easy": [
+   "richly"
+  ],
+  "up": [
+   {
+    "pos": "adv",
+    "uz": "hashamatli tarzda",
+    "up": [
+     "lavishly",
+     "opulently",
+     "sumptuously"
+    ]
+   }
+  ],
+  "ex": "The rooms are luxuriously furnished and overlook the sea.",
+  "exuz": "Xonalar hashamatli jihozlangan va dengizga qaragan."
+ },
+ "logistical": {
+  "l": "C1",
+  "uz": {
+   "adj": [
+    "tashkiliy",
+    "ta'minot bilan bog'liq",
+    "logistik"
+   ]
+  },
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "tashkiliy",
+    "up": [
+     "organizational",
+     "operational"
+    ]
+   }
+  ],
+  "ex": "Moving a whole hospital was a logistical nightmare.",
+  "exuz": "Butun bir shifoxonani ko'chirish tashkiliy jihatdan juda mushkul ish edi."
+ },
+ "planner": {
+  "l": "B2",
+  "uz": {
+   "n": [
+    "rejalashtiruvchi",
+    "kundalik reja daftari"
+   ]
+  },
+  "easy": [
+   "organizer"
+  ],
+  "ex": "City planners want to build more parks and cycle paths.",
+  "exuz": "Shaharsozlar ko'proq bog' va velosiped yo'laklari qurmoqchi."
+ },
+ "embellished": {
+  "l": "C2",
+  "uz": {
+   "adj": [
+    "bezatilgan",
+    "bo'rttirilgan (hikoya)"
+   ]
+  },
+  "easy": [
+   "decorated"
+  ],
+  "up": [
+   {
+    "pos": "adj",
+    "uz": "bezatilgan",
+    "up": [
+     "ornate",
+     "adorned",
+     "ornamented"
+    ]
+   }
+  ],
+  "ex": "She wore a coat embellished with gold thread.",
+  "exuz": "U zar ip bilan bezatilgan palto kiygan edi."
+ }
+}

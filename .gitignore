@@ -1,0 +1,21 @@
+node_modules/
+dist/
+release/
+test-output/
+.cache/
+# imzo kaliti va paroli — hech qachon repoga kirmaydi
+android/key/
+*.jks
+*.keystore
+android/tools/
+android/assets/
+android/korinish/
+*.apk
+*.idsig
+# lug'at: xom manbalar va yig'ilgan bazalar (ooqi.db Releases orqali beriladi)
+lugat-data/raw/
+lugat-data/build/
+lugat-data/upx-work/
+lugat-data/*.db
+*.tmp
+.env*
