@@ -22,6 +22,9 @@ Ilova kerak bo'lmay qolsa: Sozlamalar → ilova nomi → **O'chirish**. Rasmlari
 
 **Nega ogohlantirish chiqadi?** Dasturga pullik raqamli imzo qo'yilmagan, shuning uchun Windows uni tanimaydi. Faylni faqat shu sahifadan yuklab oling.
 
+### Telefon (Android): faqat ooqi
+`ooqi.apk` faylini telefonga yuklab oching. Telefon noma'lum manbadan o'rnatishga ruxsat so'rasa, ruxsat bering. Internet kerak emas.
+
 ## Yangilash
 noor'ning yangi faylini yuklab, xuddi shunday o'rnating. Ilovaning o'zi ham yangilangan bo'lsa, kartasida **Yangilash** tugmasi chiqadi. Kutubxonangiz va saqlangan so'zlaringiz joyida qoladi.
 
