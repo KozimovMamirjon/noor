@@ -59,6 +59,6 @@ jobs:
       contents: write
     steps:
       - uses: actions/download-artifact@v4
-        with: { path: files, merge-multiple: true }
+        with: { name: noor-windows, path: files }
       - run: gh release create "$TAG" files/* --repo "${{ github.repository }}" --title "noor $TAG" --generate-notes --latest
         env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ github.ref_name }}" }

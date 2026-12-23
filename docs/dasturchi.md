@@ -24,7 +24,7 @@ noor o'rnatuvchisida faqat hub va ilovalarning yengil kodi bor. Og'ir qismi (ooq
 - Paket yig'ish: `npm run packs -- ooqi` (faqat o'zgargan ilova). `packs.json` yangilanadi, uni commit qiling.
 - Yuklash: `gh release upload ilovalar release/packs/<fayl>.zip`. Eski zip'larni o'chirmang: eski noor o'shalarni so'raydi.
 - Tartib muhim: avval paket yuklanadi, keyin noor relizi chiqadi.
-- Telefon: APK imzo kaliti faqat shu kompyuterda, shuning uchun relizdan keyin qo'lda qo'shiladi: `gh release upload v<versiya> android/ooqi.apk`.
+- Telefon: APK imzo kaliti faqat shu kompyuterda, shuning uchun relizdan keyin qo'lda qo'shiladi: `gh release upload v<versiya> android/ooqi.apk LICENSE-DATA.md`.
 - Yangi ilova paketi: `scripts/build-packs.cjs` dagi `FILL`.
 
 ## Tuzilma
