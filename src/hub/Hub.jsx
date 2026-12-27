@@ -11,6 +11,7 @@ export default function Hub() {
   const [showSettings, setShowSettings] = useState(false);
   const [showExt, setShowExt] = useState(false);
   const [progress, setProgress] = useState({}); // { ilova: 0..1 }
+  const yangi = useYangilash();
   const toast = useToast();
 
   const refresh = () => {
@@ -27,6 +28,12 @@ export default function Hub() {
     return () => off.forEach((f) => f());
   }, []);
 
+  // orool oyna ochmaydi: ekran tepasida yoqiladi yoki o'chiriladi
+  const toggle = async (a) => {
+    const on = await window.nur.orool.toggle(!a.on);
+    toast(on ? "orool yoqildi. Sichqonchani ekran tepasining o'rtasiga olib boring" : "orool o'chirildi", { ms: 4000 });
+    refresh();
+  };
   const open = (a) => {
     window.nur.openApp(a.id);
     toast(a.name + " ochilmoqda…", { ms: 1400 });
@@ -56,6 +63,15 @@ export default function Hub() {
       meta: mb(a.size) + " yuklanadi",
       action: <button className="btn btn-accent btn-sm" onClick={() => install(a)}>O'rnatish</button>,
     };
+    if (a.id === "orool") return {
+      meta: a.on ? "Yoqilgan" : `Versiya ${a.version}`,
+      action: (
+        <span className="app-actions">
+          {a.update && <button className="btn btn-sm" onClick={() => install(a)}>Yangilash</button>}
+          <button className={"btn btn-sm" + (a.on ? "" : " btn-primary")} onClick={() => toggle(a)}>{a.on ? "O'chirish" : "Yoqish"}</button>
+        </span>
+      ),
+    };
     return {
       meta: `Versiya ${a.version}${extra[a.id] || ""}`,
       action: (
@@ -74,9 +90,12 @@ export default function Hub() {
       <div className="hub-body">
         <header className="hub-head">
           <NurLogo size={22} />
-          <button className="btn btn-ghost no-drag" onClick={() => setShowSettings(true)}>
-            <Icon name="settings" size={15} /> Sozlamalar
-          </button>
+          <span className="hub-acts no-drag">
+            {yangi.s === "tayyor" && <button className="hub-yangi" onClick={() => window.nur.yangilash.ornat()}>{yangi.v} ga yangilash</button>}
+            <button className="btn btn-ghost" onClick={() => setShowSettings(true)}>
+              <Icon name="settings" size={15} /> Sozlamalar
+            </button>
+          </span>
         </header>
 
         <section className="hub-hero">
@@ -131,6 +150,26 @@ export default function Hub() {
   );
 }
 
+// noor o'zini yangilaydi: holati asosiy jarayondan keladi (electron/yangilash.cjs)
+function useYangilash() {
+  const [h, setH] = useState({ s: "" });
+  useEffect(() => { window.nur.yangilash.holat().then(setH); return window.nur.yangilash.onHolat(setH); }, []);
+  return h;
+}
+function Yangilanish({ versiya }) {
+  const h = useYangilash(), band = h.s === "qidirilmoqda" || h.s === "yuklanmoqda";
+  const hint = {
+    qidirilmoqda: "Tekshirilmoqda…", yangi: `Eng yangi versiya turibdi: ${versiya}.`, xato: "Tekshirib bo'lmadi. Internetni ko'rib, qayta bosing.",
+    yuklanmoqda: `${h.v} yuklanmoqda · ${Math.floor((h.p || 0) * 100)}%`, tayyor: `${h.v} tayyor. Kompyuter bo'sh turganda o'zi o'rnatiladi.`,
+  }[h.s] || "Yangi versiyani noor o'zi topib o'rnatadi.";
+  return (
+    <Row label="Yangilanish" hint={hint}>
+      {h.s === "tayyor" ? <button className="btn btn-sm btn-primary" onClick={() => window.nur.yangilash.ornat()}>Hozir yangilash</button>
+        : <button className="btn btn-sm" disabled={band} onClick={() => window.nur.yangilash.tekshir()}>Tekshirish</button>}
+    </Row>
+  );
+}
+
 const mb = (n) => Math.max(1, Math.round(n / 1e6)) + " MB";
 
 function AppCard({ icon, name, platform, description, meta, action, progress, onClick }) {
@@ -169,9 +208,9 @@ function Modal({ title, onClose, children, width = 520 }) {
       <div className="sheet modal" style={{ width }}>
         <div className="modal-head">
           <h3>{title}</h3>
-          <button className="btn btn-ghost btn-icon" onClick={onClose}><Icon name="close" /></button>
+          <button className="btn btn-ghost btn-icon" onClick={onClose} aria-label="Yopish"><Icon name="close" /></button>
         </div>
-        {children}
+        <div className="modal-body">{children}</div>
       </div>
     </div>
   );
@@ -191,21 +230,14 @@ function VideoTool() {
     setSt(await window.nur.tools.status());
   };
   return (
-    <div className="set-row">
-      <div>
-        <div className="set-label">Video yuklovchi</div>
-        <div className="set-hint">
-          YouTube, Instagram, Pinterest, TikTok videolarini asl sifatda saqlash uchun (yt-dlp ~18 MB va ffmpeg ~120 MB, rasmiy manbalaridan).
-          {st && st.ytdlp && !st.ffmpeg && " Eng yuqori sifat uchun ffmpeg yetishmayapti: O'rnatish'ni bosing."}
-        </div>
-        {err && <div className="set-hint" style={{ color: "#ff8a8e" }}>{err}</div>}
-      </div>
-      <div className="set-actions">
-        {st && st.ytdlp && st.ffmpeg ? <span className="set-ok">O'rnatilgan</span> : (
-          <button className="btn btn-sm btn-accent" disabled={busy || !st} onClick={install}>{busy ? "Yuklanmoqda…" : "O'rnatish"}</button>
-        )}
-      </div>
-    </div>
+    <Row label="Video yuklovchi" hint={<>
+      YouTube, Instagram, Pinterest va TikTok videolarini asl sifatda saqlaydi. {st && st.ytdlp && !st.ffmpeg ? "Eng yuqori sifat uchun ffmpeg (~120 MB) yetishmayapti." : !(st && st.ytdlp) && "yt-dlp (~18 MB) va ffmpeg (~120 MB) rasmiy manbadan yuklanadi."}
+      {err && <span className="set-err">{err}</span>}
+    </>}>
+      {st && st.ytdlp && st.ffmpeg ? <span className="set-ok">O'rnatilgan</span> : (
+        <button className="btn btn-sm" disabled={busy || !st} onClick={install}>{busy ? "Yuklanmoqda…" : "O'rnatish"}</button>
+      )}
+    </Row>
   );
 }
 
@@ -213,69 +245,112 @@ function Settings({ info, onClose, onChange }) {
   const [s, setS] = useState(info.settings);
   const [ask, setAsk] = useState(null); // o'chirishni tasdiqlash kutilayotgan ilova
   const toopla = info.apps.some((a) => a.id === "quti" && a.installed);
+  const [o, setO] = useState(info.orool);
+  const [auto, setAuto] = useState(info.autostart);
+  const hasOrool = info.apps.some((a) => a.id === "orool" && a.installed);
+  const setOrool = async (patch) => setO(await window.nur.orool.set(patch));
   const removable = info.apps.filter((a) => a.installed && a.managed);
   const pick = async () => {
     setS(await window.nur.pickLibrary());
     onChange();
   };
+  const KEEP = { quti: "Rasm va videolaringiz papkada qoladi.", orool: "Loyihalar va ish vaqtingiz qoladi.", ooqi: "Saqlangan so'zlaringiz qoladi." };
   return (
-    <Modal title="Sozlamalar" onClose={onClose}>
-      {toopla && <>
-      <div className="set-row">
-        <div>
-          <div className="set-label">toopla kutubxonasi</div>
-          <div className="set-hint">Rasm va videolar shu papkada saqlanadi</div>
-          <div className="set-path">{s.libraryDir}</div>
-        </div>
-        <div className="set-actions">
-          <button className="btn btn-sm" onClick={() => window.nur.openPath(s.libraryDir)}>Ochish</button>
-          <button className="btn btn-sm" onClick={pick}>O'zgartirish</button>
-        </div>
-      </div>
-      <div className="set-row">
-        <div>
-          <div className="set-label">AI tahlil</div>
-          <div className="set-hint">Rasmlardan teg taklif qiladi va ichidagi matnni o'qiydi (qidiruv uchun). Hammasi kompyuterning o'zida — rasmlar hech qayerga yuborilmaydi. Birinchi marta ~330 MB model yuklanadi.</div>
-        </div>
-        <div className="set-actions">
-          <button className={"btn btn-sm" + (s.ai ? " btn-accent" : "")} onClick={async () => { setS(await window.nur.setSettings({ ai: !s.ai })); }}>
-            {s.ai ? "Yoqilgan" : "O'chirilgan"}
-          </button>
-        </div>
-      </div>
-      <VideoTool />
-      </>}
-      {removable.map((a) => (
-        <div className="set-row" key={a.id}>
-          <div>
-            <div className="set-label">{a.name}</div>
-            <div className="set-hint">
-              {ask === a.id
-                ? (a.id === "quti" ? "Rasm va videolaringiz papkada qoladi." : "Saqlangan so'zlaringiz qoladi.") + " Keyin xohlasangiz qayta o'rnatasiz. noor yopilib, qayta ochiladi."
-                : "O'rnatilgan. Kerak bo'lmasa, diskda joy bo'shatish uchun o'chiring."}
-            </div>
-          </div>
-          <div className="set-actions">
-            {ask === a.id ? <>
-              <button className="btn btn-sm" onClick={() => setAsk(null)}>Qolsin</button>
-              <button className="btn btn-sm btn-danger" onClick={() => window.nur.removeApp(a.id)}>O'chirilsin</button>
-            </> : <button className="btn btn-sm" onClick={() => setAsk(a.id)}>O'chirish</button>}
-          </div>
-        </div>
-      ))}
-      <div className="set-row">
-        <div>
-          <div className="set-label">Versiya</div>
-          <div className="set-hint">noor apps {info.version}</div>
-        </div>
-      </div>
-      <div className="set-row">
-        <div>
-          <div className="set-label">Fonda ishlash</div>
-          <div className="set-hint">Oynani yopsangiz ham noor soat yonida ishlab turadi, brauzer kengaytmasi uchun kerak. Butunlay chiqish: soat yonidagi noor belgisi → Chiqish.</div>
-        </div>
-      </div>
+    <Modal title="Sozlamalar" onClose={onClose} width={560}>
+      <Group>
+        <Switch label="Kompyuter bilan birga ochilsin" hint="noor fonda ishga tushadi, oynasi chiqmaydi." on={auto} set={async (v) => setAuto(await window.nur.setAutostart(v))} />
+        <Yangilanish versiya={info.version} />
+      </Group>
+      {hasOrool && (
+        <Group app="orool" title="orool">
+          <Switch label="Namoz vaqti" hint="10 daqiqa oldin eslatadi, vaqti kirganda musiqa va taymerni to'xtatadi." on={o.prayer} set={(v) => setOrool({ prayer: v })} />
+          <Row label="Shahar" off={!o.prayer}>
+            <span className="set-select">
+              <select value={o.city} disabled={!o.prayer} aria-label="Shahar" onChange={(e) => setOrool({ city: e.target.value })}>{o.cities.map((c) => <option key={c}>{c}</option>)}</select>
+              <Icon name="chevD" size={13} />
+            </span>
+          </Row>
+          <Switch label="Katta oynada ingichka chiziq" hint="Oyna butun ekranga yoyilsa, orolcha varaqlarni to'smaydi." on={o.line} set={(v) => setOrool({ line: v })} />
+          <Switch label="Bildirishnomalar orolchada" hint="Windows burchakdagi oynachasini chiqarmaydi. orool o'chsa, hammasi avvalgidek qaytadi." on={o.note} set={(v) => setOrool({ note: v })} />
+          {o.claudeBor && <Switch label="Claude'ga orolchadan javob berish" hint={o.claudeErr || "Claude Code ruxsat so'rasa yoki savol bersa, javob tugmalari orolchada chiqadi. Buning uchun Claude sozlamasiga ikkita yozuv qo'shiladi."} on={o.claude} set={(v) => setOrool({ claude: v })} />}
+          <HideIn list={o.yoq} set={(yoq) => setOrool({ yoq })} />
+        </Group>
+      )}
+      {toopla && (
+        <Group app="quti" title="toopla">
+          <Row label="Kutubxona papkasi" hint={<span className="set-path" title={s.libraryDir}>{s.libraryDir}</span>}>
+            <button className="btn btn-sm" onClick={() => window.nur.openPath(s.libraryDir)}>Ochish</button>
+            <button className="btn btn-sm" onClick={pick}>O'zgartirish</button>
+          </Row>
+          <Switch label="AI tahlil" hint="Rasmlarga teg taklif qiladi, ichidagi matnni o'qiydi. Hammasi kompyuterning o'zida. Birinchi marta ~330 MB yuklanadi." on={s.ai} set={async (v) => setS(await window.nur.setSettings({ ai: v }))} />
+          <VideoTool />
+        </Group>
+      )}
+      {removable.length > 0 && (
+        <Group title="O'rnatilgan ilovalar">
+          {removable.map((a) => (
+            <Row key={a.id} icon={<AppIcon app={a.id} size={26} />} label={a.name} hint={ask === a.id && `${KEEP[a.id] || ""} noor yopilib, qayta ochiladi.`}>
+              {ask === a.id ? <>
+                <button className="btn btn-sm" onClick={() => setAsk(null)}>Qolsin</button>
+                <button className="btn btn-sm btn-danger" onClick={() => window.nur.removeApp(a.id)}>Olib tashlansin</button>
+              </> : <button className="btn btn-sm btn-ghost" onClick={() => setAsk(a.id)}>Olib tashlash</button>}
+            </Row>
+          ))}
+        </Group>
+      )}
+      <p className="set-foot">noor {info.version}. Oynani yopsangiz ham soat yonida ishlab turadi. Butunlay chiqish: soat yonidagi noor belgisi, keyin Chiqish.</p>
     </Modal>
+  );
+}
+
+// Sozlamalar: har ilova o'z guruhida, ichida qatorlar
+function Group({ app, title, children }) {
+  return (
+    <section className="set-group">
+      {title && <h4>{app && <AppIcon app={app} size={18} />}{title}</h4>}
+      <div className="set-card">{children}</div>
+    </section>
+  );
+}
+function Row({ icon, label, hint, off, children, as: Tag = "div" }) {
+  return (
+    <Tag className={"set-row" + (off ? " off" : "")}>
+      {icon}
+      <div className="set-text">
+        <div className="set-label">{label}</div>
+        {hint && <div className="set-hint">{hint}</div>}
+      </div>
+      <div className="set-actions">{children}</div>
+    </Tag>
+  );
+}
+// orool chiqmaydigan dasturlar: hozir ochiq turganlaridan tanlanadi
+function HideIn({ list, set }) {
+  const [open, setOpen] = useState([]);
+  const load = () => window.nur.orool.apps().then(setOpen);
+  useEffect(() => { load(); window.addEventListener("focus", load); return () => window.removeEventListener("focus", load); }, []);
+  const rest = open.filter((a) => !list.some((x) => x.exe === a.exe));
+  return (
+    <Row label="Chiqmaydigan dasturlar" hint={<>
+      To'liq ekrandagi video, o'yin va taqdimotda o'zi yashirinadi. Boshqa dasturni qo'shish uchun avval uni oching.
+      {list.length > 0 && <span className="set-chips">{list.map((a) => <button key={a.exe} className="set-chip" title="Ro'yxatdan olish" onClick={() => set(list.filter((x) => x !== a))}>{a.n}<Icon name="close" size={11} /></button>)}</span>}
+    </>}>
+      <span className="set-select">
+        <select value="" disabled={!rest.length} aria-label="Dastur qo'shish" onChange={(e) => set([...list, rest.find((a) => a.exe === e.target.value)])}>
+          <option value="" hidden>Qo'shish</option>
+          {rest.map((a) => <option key={a.exe} value={a.exe}>{a.n}</option>)}
+        </select>
+        <Icon name="chevD" size={13} />
+      </span>
+    </Row>
+  );
+}
+// Butun qator bosiladi
+function Switch({ label, hint, on, set }) {
+  return (
+    <Row as="label" label={label} hint={hint}>
+      <input type="checkbox" role="switch" className="set-switch" checked={!!on} onChange={(e) => set(e.target.checked)} />
+    </Row>
   );
 }
 

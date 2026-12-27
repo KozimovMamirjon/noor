@@ -58,6 +58,7 @@ const FILL = {
       } });
     }
   },
+  orool: (d) => { require("./orool/helper.cjs"); fs.copyFileSync(path.join(R, "release", "orool", "yordamchi.exe"), path.join(d, "yordamchi.exe")); },
   ooqi: (d) => { fs.copyFileSync(path.join(R, "lugat-data", "ooqi.db"), path.join(d, "ooqi.db")); license(d); },
 };
 const apps = { ...old.apps };

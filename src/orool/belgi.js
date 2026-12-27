@@ -1,0 +1,30 @@
+// Belgilar va qahramon (yuzcha)
+export const ic = (n, s = 18) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block">${I[n]}</svg>`;
+const fl = 'fill="currentColor" stroke-width="1.6"';
+const I = {
+  pause: `<rect x="6.500" y="5" width="3.600" height="14" rx="1.200" ${fl}/><rect x="13.900" y="5" width="3.600" height="14" rx="1.200" ${fl}/>`, play: `<path d="M8 5.200v13.600L19 12Z" ${fl}/>`,
+  next: `<path d="M3.500 7v10l8-5ZM12.500 7v10l8-5Z" ${fl}/>`, prev: `<path d="M20.500 7v10l-8-5ZM11.500 7v10l-8-5Z" ${fl}/>`,
+  ok: '<path d="m5 12.500 4.500 4.500L19 7.500"/>', plus: '<path d="M12 5.500v13M5.500 12h13"/>', x: '<path d="m6.500 6.500 11 11M17.500 6.500l-11 11"/>',
+  b10: '<path d="M4.500 9.500A8.500 8.500 0 1 1 3.500 13M4 5v4.700h4.700"/>', f10: '<path d="M19.500 9.500A8.500 8.500 0 1 0 20.500 13M20 5v4.700h-4.700"/>',
+  menu: `<g ${fl}><circle cx="7.500" cy="7.500" r="1.900"/><circle cx="16.500" cy="7.500" r="1.900"/><circle cx="7.500" cy="16.500" r="1.900"/><circle cx="16.500" cy="16.500" r="1.900"/></g>`,
+  work: '<circle cx="12" cy="13" r="7.500"/><path d="M12 9v4l2.500 1.500M9.500 2.500h5"/>', music: '<path d="M9 18V6l10-2v12"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="16.500" cy="16" r="2.500"/>',
+  files: '<path d="M3.500 7.500a2 2 0 0 1 2-2h3.600l2 2h7.400a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2Z"/>', clip: '<rect x="8.500" y="8.500" width="11.500" height="11.500" rx="3"/><path d="M15.500 5.500A2 2 0 0 0 13.500 4H6.500A2.500 2.500 0 0 0 4 6.500v7a2 2 0 0 0 1.500 2"/>',
+  color: '<path d="M12 3.500s6.500 6.300 6.500 10.700a6.500 6.500 0 0 1-13 0C5.500 9.800 12 3.500 12 3.500Z"/>', word: '<path d="m3.500 18 4.500-12 4.500 12M5 14h6"/><circle cx="17.200" cy="14.800" r="3.200"/><path d="M20.500 11.500V18"/>',
+  day: '<rect x="4" y="5.500" width="16" height="14.500" rx="3.500"/><path d="M4 10.500h16M8.500 3.500v3.500M15.500 3.500v3.500"/>', cmd: '<path d="m5 7.500 4.500 4.500L5 16.500M12.500 17H19"/>',
+  scan: '<path d="M4 8.500V6.500A2.500 2.500 0 0 1 6.500 4h2M15.500 4h2A2.500 2.500 0 0 1 20 6.500v2M20 15.500v2a2.500 2.500 0 0 1-2.500 2.500h-2M8.500 20h-2A2.500 2.500 0 0 1 4 17.500v-2M8.500 9.500h7M12 9.500V15"/>',
+  phone: '<rect x="7" y="3" width="10" height="18" rx="2.800"/><path d="M11 17.500h2"/>', app: '<rect x="4.500" y="4.500" width="15" height="15" rx="4.500"/>', bell: '<path d="M6.500 16.500V11a5.500 5.500 0 0 1 11 0v5.500M4.500 16.500h15M10.500 20h3"/>',
+  head: '<path d="M4.500 15v-3a7.500 7.500 0 0 1 15 0v3"/><rect x="3.500" y="13.500" width="4" height="6.500" rx="1.800"/><rect x="16.500" y="13.500" width="4" height="6.500" rx="1.800"/>', bolt: `<path d="M13 3 5.500 13.500H11L10.500 21 18.500 10.500H13Z" ${fl}/>`, caps: '<path d="M12 4.500 4.500 12H8.500v4h7v-4h4ZM8.500 19.500h7"/>',
+  net: '<path d="M3.500 9.500a12.500 12.500 0 0 1 17 0M6.500 13a8 8 0 0 1 11 0M9.500 16.300a3.700 3.700 0 0 1 5 0M12 19.300h.01"/>', nonet: '<path d="M3.500 9.500a12.500 12.500 0 0 1 4.300-2.700M12 6.300a12.500 12.500 0 0 1 8.500 3.200M6.500 13a8 8 0 0 1 3.500-2M9.500 16.300a3.700 3.700 0 0 1 5 0M12 19.300h.01M4.500 4l15 16"/>',
+  sun: '<circle cx="12" cy="12" r="3.8"/><path d="M12 3v1.800M12 19.200V21M3 12h1.800M19.200 12H21M5.640 5.640l1.270 1.270M17.090 17.090l1.270 1.270M18.360 5.640l-1.270 1.270M6.910 17.090l-1.270 1.270"/>',
+  plane: '<path d="M12 2.800c-1 0-1.600 1-1.600 2.400v4.300L3.500 14v2l6.900-2.100v4L8.300 19.600V21l3.700-1 3.700 1v-1.400l-2.100-1.700v-4l6.900 2.100v-2l-6.900-4.500V5.200c0-1.400-.6-2.400-1.600-2.400Z"/>',
+  mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/>', nomic: '<path d="M15 11V6a3 3 0 0 0-5.800-1M9 9v2a3 3 0 0 0 4.600 2.500M5.500 11.500a6.500 6.500 0 0 0 10.600 5M18.500 11.500a6.500 6.500 0 0 1-.6 2.700M12 18v3M4 4l16 16"/>',
+  vol: '<path d="M4.500 9.500v5h3l4.500 4v-13l-4.500 4ZM15.500 9.500a3.500 3.500 0 0 1 0 5M18 7a7 7 0 0 1 0 10"/>', mute: '<path d="M4.500 9.500v5h3l4.500 4v-13l-4.500 4ZM16 9.500l5 5M21 9.500l-5 5"/>', kb: '<rect x="3" y="6.500" width="18" height="11.500" rx="3"/><path d="M7 10.500h.01M11 10.500h.01M15 10.500h.01M8.500 14.500h7"/>',
+};
+let uid = 0;
+export function face(s, m = "open", hp) {
+  const i = "f" + uid++, k = "#1c1430", ar = (x, y, q) => `<path d="M${x - 3.4} ${y}q3.400 ${q} 6.800 0" stroke="${k}" stroke-width="2.300" fill="none" stroke-linecap="round"/>`;
+  const c = m === "calm" ? ["#ffe0a8", "#ffac86", "#c86f9e"] : ["#ffd3b0", "#c9a9ff", "#7c86ff"];
+  const E = m === "sleep" || m === "calm" ? ar(13.6, 18.4, 3.2) + ar(26.4, 18.4, 3.2) : m === "happy" ? ar(13.6, 20, -5) + ar(26.4, 20, -5) : `<g class="eyes"><g class="lid">${[13.6, 26.4].map((x) => `<rect x="${x - 2.6}" y="14.200" width="5.200" height="9" rx="2.600" fill="${k}"/><circle cx="${x + 0.7}" cy="16.600" r="1.100" fill="#fff"/>`).join("")}</g></g>`;
+  const M = m === "eat" ? `<ellipse cx="20" cy="27.600" rx="4" ry="4.400" fill="${k}"/>` : m === "open" || m === "sleep" ? "" : ar(20, 25.5, 3.4);
+  return `<svg width="${s}" height="${s}" viewBox="0 0 40 40" class="fc${hp ? " raqs" : ""}" style="display:block;flex:none;overflow:visible" aria-hidden="true"><defs><radialGradient id="${i}" cx=".34" cy=".22" r=".95"><stop stop-color="${c[0]}"/><stop offset=".5" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[2]}"/></radialGradient></defs><path d="M20 2.500c10.600 0 17.500 6.600 17.500 17.200S31 37.500 20 37.500 2.500 30.600 2.500 19.800 9.400 2.500 20 2.500Z" fill="url(#${i})"/><ellipse cx="14" cy="8.600" rx="6.500" ry="2.800" fill="#fff" opacity=".5" transform="rotate(-22 14 8.600)"/>${E}${M}${hp ? '<path d="M3.500 21C3.500 9 11 1.800 20 1.800S36.500 9 36.500 21" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round"/><rect x=".4" y="17" width="6.400" height="11" rx="3.200" fill="#fff"/><rect x="33.200" y="17" width="6.400" height="11" rx="3.200" fill="#fff"/>' : ""}</svg>`;
+}

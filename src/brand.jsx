@@ -30,6 +30,7 @@ const APP_THEMES = {
   quti: ["#4f7cff", "#2a2fb8"],
   hub: ["#2b2b30", "#18181b"],
   ooqi: ["#8a7cf6", "#4a2fa8"],
+  orool: ["#c052dc", "#642090"],
   soon: ["#26262b", "#1b1b1f"],
 };
 
@@ -49,6 +50,23 @@ const GLYPHS = {
       <path d="M32 21c-5-4.5-12-5.5-19-4v29c7-1.5 14-.5 19 4Z" fill="#fff" fillOpacity=".65" />
       <path d="M32 21c5-4.5 12-5.5 19-4v29c-7-1.5-14-.5-19 4Z" fill="#fff" />
       <path fill="#4a2fa8" d="M41.5 27C41.6 30 42.3 32.3 47.5 33C42.3 33.7 41.6 36 41.5 39C41.4 36 40.7 33.7 35.5 33C40.7 32.3 41.4 30 41.5 27Z" />
+    </g>
+  ),
+  // orool — nur sochayotgan orolcha: ichida ilhom yulduzi va xabar chizig'i
+  orool: (
+    <g transform="scale(.5)">
+      <rect x="9" y="16" width="46" height="32" rx="16" fill="#fff" fillOpacity=".4" />
+      <rect x="15" y="22" width="34" height="20" rx="10" fill="#fff" />
+      <path fill="#642090" transform="translate(25.500 32) scale(.827)" d="M0-7.500C.9-3 2-1.900 7.500 0C2 1.900 .9 3 0 7.500C-.9 3-2 1.900-7.500 0C-2-1.900-.9-3 0-7.500Z" />
+      <rect x="35" y="30" width="8" height="4" rx="2" fill="#642090" fillOpacity=".4" />
+    </g>
+  ),
+  // orool'ning 20 px va undan kichik ko'rinishi: chiziqcha bilinmaydi, faqat yulduz
+  "orool-kichik": (
+    <g transform="scale(.5)">
+      <rect x="7" y="14" width="50" height="36" rx="18" fill="#fff" fillOpacity=".4" />
+      <rect x="13" y="20" width="38" height="24" rx="12" fill="#fff" />
+      <path fill="#642090" transform="translate(32 32) scale(1.200)" d="M0-7.500C.9-3 2-1.900 7.500 0C2 1.900 .9 3 0 7.500C-.9 3-2 1.900-7.500 0C-2-1.900-.9-3 0-7.500Z" />
     </g>
   ),
   soon: (
@@ -77,7 +95,7 @@ export function AppIcon({ app = "quti", size = 30, radius }) {
       <rect width="32" height="32" rx={(r / size) * 32} fill={`url(#${id})`} />
       <rect width="32" height="32" rx={(r / size) * 32} fill={`url(#${id}-shine)`} />
       <rect x=".5" y=".5" width="31" height="31" rx={(r / size) * 32 - 0.5} fill="none" stroke="#fff" strokeOpacity=".12" />
-      {GLYPHS[app] || GLYPHS.soon}
+      {(size <= 20 && GLYPHS[`${app}-kichik`]) || GLYPHS[app] || GLYPHS.soon}
     </svg>
   );
 }

@@ -1,5 +1,5 @@
 // nur — asosiy jarayon: hub oynasi, ilova oynalari, kutubxona, kengaytma ko'prigi.
-const { app, BrowserWindow, ipcMain, protocol, dialog, shell, clipboard, nativeImage, Menu, Tray, net } = require("electron");
+const { app, BrowserWindow, ipcMain, protocol, dialog, shell, clipboard, nativeImage, Menu, Tray, net, powerMonitor } = require("electron");
 const path = require("path");
 const fs = require("fs");
 const { Readable } = require("stream");
@@ -9,6 +9,8 @@ const { PaletteIndexer } = require("./palette.cjs");
 const { AI } = require("./ai.cjs");
 const { Ooqi } = require("./ooqi.cjs");
 const { Apps } = require("./apps.cjs");
+const { Yangilash } = require("./yangilash.cjs");
+const { Orool } = require("./orool/orool.cjs");
 
 const DEV = !!process.env.NUR_DEV;
 const MAC = process.platform === "darwin";
@@ -16,6 +18,8 @@ const PLATFORM = (MAC ? "Mac" : "Windows") + " uchun ilova";
 // Sinov rejimi: alohida ma'lumotlar papkasi, foydalanuvchi kutubxonasiga tegmaydi.
 if (process.env.NUR_USERDATA) app.setPath("userData", process.env.NUR_USERDATA);
 const VERSION = app.getVersion();
+// Windows bilan birga ochilsa, hub oynasi ko'rinmaydi
+const LOGIN = { args: ["--fonda"] };
 
 // Ilovalar ro'yxati — yangi ilova qo'shish uchun shu yerga yoziladi.
 const APPS = [
@@ -32,6 +36,14 @@ const APPS = [
     name: "ooqi",
     platform: PLATFORM,
     description: "Internetsiz ingliz va rus tili lug'ati — ma'nolar, daraja, iboralar va o'zbekcha tarjima.",
+    version: VERSION,
+    ready: true,
+  },
+  {
+    id: "orool",
+    name: "orool",
+    platform: PLATFORM,
+    description: "Ekran tepasidagi orolcha. Musiqa, ish vaqti, fayllar, nusxalar va tarjima istalgan dastur ustida.",
     version: VERSION,
     ready: true,
   },
@@ -62,15 +74,41 @@ let library;
 let ai;
 let ooqi;
 let apps;
+let orool;
 const ROOT = path.join(__dirname, "..");
 // Ishlab chiqishda ilovalar "o'rnatilgan" hisoblanadi va fayllari loyihaning o'zidan olinadi
 const createApps = () => new Apps({
   root: path.join(app.getPath("userData"), "apps"),
   packs: require("./packs.json"),
-  devDirs: app.isPackaged || process.env.NOOR_PACKS_BASE ? null : { quti: __dirname, ooqi: path.join(ROOT, "lugat-data") },
+  devDirs: app.isPackaged || process.env.NOOR_PACKS_BASE ? null : { quti: __dirname, ooqi: path.join(ROOT, "lugat-data"), orool: path.join(ROOT, "release", "orool") },
   caches: { quti: ["models", "tessdata"].map((d) => path.join(app.getPath("userData"), d)) },
   fetch: (url) => net.fetch(url),
 });
+// noor'ning o'zini yangilashi (yangilash.cjs). Fayllar paketlar turgan repodan olinadi
+let yangi;
+const createYangi = () => new Yangilash({
+  dir: path.join(app.getPath("userData"), "yangilash"),
+  base: (process.env.NOOR_PACKS_BASE || require("./packs.json").base).replace(/\/download\/ilovalar$/, ""),
+  version: VERSION,
+  eski: path.join(process.env.LOCALAPPDATA || "", require("../package.json").name + "-updater", "installer.exe"),
+  apps,
+  fetch: (url, o) => net.fetch(url, o),
+  onState: (h) => broadcast("yangilash:holat", h),
+});
+const BOSH = +process.env.NOOR_BOSH_SEK || 300; // odam shuncha soniya kompyuterga tegmasa — jim yangilash vaqti
+function yangilanib(ochiq) { if (!yangi.ornat(process.execPath, ochiq)) return false; yop(); app.exit(0); return true; }
+function yangilashKuzat() {
+  if (!app.isPackaged || process.platform !== "win32" || process.env.NUR_TEST) return;
+  setTimeout(() => yangi.tekshir(), BOSH * 100);
+  setInterval(() => yangi.tekshir(), 6 * 3600e3);
+  setInterval(async () => {
+    if (!yangi.jimMumkin() && !yangi.qayta) return;
+    const jim = async () => powerMonitor.getSystemIdleTime() >= BOSH && !Object.keys(windows).length && !yangi.ish && !apps.jobs.size && !(await orool.band());
+    if (!(await jim())) return;
+    if (library) await library.idle(); // rasm va videolar saqlanib bo'lsin
+    if (await jim()) yangi.jimMumkin() ? yangilanib(false) : restart(["--fonda"]);
+  }, Math.min(BOSH * 1000, 60e3));
+}
 let palettes;
 const windows = {};
 let tray = null;
@@ -107,7 +145,7 @@ function createWindow(route, opts = {}) {
       spellcheck: false,
     },
   });
-  w.once("ready-to-show", () => w.show());
+  w.once("ready-to-show", () => (process.env.NUR_TEST ? w.showInactive() : w.show())); // sinov oynasi odamning ishini bo'lmasin
   const sendMax = () => !w.isDestroyed() && w.webContents.send("win:state", { max: w.isMaximized() || w.isFullScreen() });
   w.on("maximize", sendMax); w.on("unmaximize", sendMax); w.on("enter-full-screen", sendMax); w.on("leave-full-screen", sendMax);
   w.on("closed", () => delete windows[route]);
@@ -128,8 +166,18 @@ function createWindow(route, opts = {}) {
 }
 
 const openHub = () => createWindow("hub", { width: 1060, height: 700, minWidth: 820, minHeight: 560, title: "noor apps" });
+// orool oyna emas, yoqib qo'yiladigan orolcha: "Ochish" uni yoqadi va ko'rsatadi
+function setOrool(on) {
+  settings.orool = on;
+  saveSettings();
+  if (!on) return orool.stop();
+  const was = orool.on;
+  orool.start();
+  setTimeout(() => orool.send("open"), was ? 0 : 1200);
+}
 const openApp = (id) => {
   if (!apps.installed(id)) return openHub();
+  if (id === "orool") return setOrool(true);
   if (id === "quti") return createWindow("quti", { width: 1440, height: 900, minWidth: 820, minHeight: 560, title: "toopla", icon: path.join(__dirname, "..", "build", "quti.png") });
   if (id === "ooqi") return createWindow("ooqi", { width: 1180, height: 820, minWidth: 720, minHeight: 520, title: "ooqi", icon: path.join(__dirname, "..", "build", "ooqi.png") });
 };
@@ -203,16 +251,23 @@ async function getFfmpeg(dir) {
 // ---- IPC ----
 function registerIpc() {
   const notify = () => broadcast("library:changed");
-  ipcMain.handle("app:info", () => ({ version: VERSION, apps: APPS.map((a) => ({ ...a, ...apps.state(a.id) })), settings, bridgePort: BRIDGE_PORT, extensionDir: extensionDir() }));
+  ipcMain.handle("app:info", () => ({ version: VERSION, apps: APPS.map((a) => ({ ...a, ...apps.state(a.id), ...(a.id === "orool" && { on: orool.on }) })), settings, orool: orool.settings(), autostart: app.getLoginItemSettings(LOGIN).openAtLogin, bridgePort: BRIDGE_PORT, extensionDir: extensionDir() }));
   ipcMain.handle("app:open", (_e, id) => { openApp(id); return true; });
   ipcMain.handle("app:install", async (_e, id) => {
     const r = await apps.install(id, (progress) => broadcast("app:progress", { id, progress }));
     if (r.restart) return restart();
-    if (r.ok) { if (id === "quti") startToopla(); buildTray(); broadcast("app:changed"); }
+    if (r.ok) { if (id === "quti") startToopla(); if (id === "orool") setOrool(true); buildTray(); broadcast("app:changed"); }
     return r;
   });
   // Ilova fayllari band bo'lgani uchun o'chirish noor qayta ochilganda bajariladi
   ipcMain.handle("app:remove", (_e, id) => apps.remove(id) && restart());
+  ipcMain.handle("orool:toggle", (_e, on) => { setOrool(on); return orool.on; });
+  ipcMain.handle("orool:settings", (_e, patch) => orool.settings(patch));
+  ipcMain.handle("orool:ochiq", () => orool.openApps());
+  ipcMain.handle("app:autostart", (_e, on) => { app.setLoginItemSettings({ ...LOGIN, openAtLogin: on }); return app.getLoginItemSettings(LOGIN).openAtLogin; });
+  ipcMain.handle("yangilash:holat", () => yangi.holat);
+  ipcMain.handle("yangilash:tekshir", () => { yangi.tekshir(); return yangi.holat; });
+  ipcMain.handle("yangilash:ornat", () => yangilanib(true));
   ipcMain.handle("app:openHub", () => { openHub(); return true; });
 
   ipcMain.handle("settings:pickLibrary", async (e) => {
@@ -351,10 +406,10 @@ function registerIpc() {
 }
 
 // Noor'ni yopib, qayta ochadi (ilovani yangilash yoki o'chirishdan keyin)
-function restart() {
-  library && library.flush();
-  ai && ai.stop();
-  app.relaunch({ args: process.argv.slice(1).filter((a) => !a.startsWith("--open=")) });
+const yop = () => { library && library.flush(); ai && ai.stop(); orool && orool.stop(); };
+function restart(args = process.argv.slice(1).filter((a) => !a.startsWith("--open=") && a !== "--fonda")) {
+  yop();
+  app.relaunch({ args });
   app.exit(0);
 }
 
@@ -394,7 +449,7 @@ function createTray() {
 app.on("second-instance", (_e, argv) => {
   const target = argv.find((a) => a.startsWith("--open="));
   if (target) openApp(target.slice(7));
-  else openHub();
+  else if (!argv.includes("--fonda")) openHub();
 });
 
 // toopla'ning fon qismi: kutubxona, AI, ranglar va brauzer kengaytmasi bilan aloqa. Faqat toopla o'rnatilgan bo'lsa ishlaydi.
@@ -404,8 +459,8 @@ function startToopla() {
     library = new Library(settings.libraryDir);
   } catch (e) {
     // Papka topilmadi (masalan, fleshka ulanmagan) — standart papkaga qaytamiz
-    const fallback = path.join(app.getPath("documents"), "quti");
-    dialog.showErrorBox("toopla kutubxonasi topilmadi", settings.libraryDir + "\n\n" + e.message + "\n\nVaqtincha standart papka ishlatiladi:\n" + fallback);
+    const fallback = process.env.NUR_LIBRARY || path.join(app.getPath("documents"), "quti"); // sinov hech qachon haqiqiy kutubxonaga o'tmasin
+    if (!process.env.NUR_TEST) dialog.showErrorBox("toopla kutubxonasi topilmadi", settings.libraryDir + "\n\n" + e.message + "\n\nVaqtincha standart papka ishlatiladi:\n" + fallback);
     library = new Library(fallback);
   }
   ai = new AI({ library, dir: apps.dir("quti"), userData: app.getPath("userData"), onStatus: (st) => broadcast("ai:status", st) });
@@ -426,16 +481,28 @@ if (GOT_LOCK) app.whenReady().then(() => {
   app.setAppUserModelId("app.nur");
   loadSettings();
   setBinDir(path.join(app.getPath("userData"), "bin"));
-  apps = createApps();
+  // Kompyuter yongan payt: tayyor turgan yangi versiya hamma narsa ochilishidan oldin o'rnatiladi
+  yangi = createYangi();
+  if (app.isPackaged && process.argv.includes("--fonda") && !process.env.NUR_TEST && yangi.jimMumkin() && yangilanib(false)) return;
+  apps = yangi.apps = createApps();
   ooqi = new Ooqi({ dbFile: process.env.OOQI_DB || path.join(apps.dir("ooqi"), "ooqi.db"), userFile: path.join(app.getPath("userData"), "ooqi-user.json") });
+  orool = new Orool({
+    userData: app.getPath("userData"),
+    helperDir: () => apps.dir("orool"),
+    load: (w, page) => (DEV ? w.loadURL("http://localhost:5173/" + page) : w.loadFile(path.join(ROOT, "dist", page))),
+    toopla: () => library && ((paths) => library.importPaths(paths)),
+    ooqi: () => (apps.installed("ooqi") ? ooqi : null),
+  });
   registerMediaProtocol();
   registerIpc();
   if (apps.installed("quti")) startToopla();
+  if (settings.orool && apps.installed("orool")) orool.start();
   createTray();
+  yangilashKuzat();
   const target = process.argv.find((a) => a.startsWith("--open="));
   if (target) openApp(target.slice(7));
-  else openHub();
-  if (process.env.NUR_TEST) require(path.resolve(process.env.NUR_TEST))({ app, windows, openApp, openHub, library: () => library });
+  else if (!process.argv.includes("--fonda")) openHub();
+  if (process.env.NUR_TEST) require(path.resolve(process.env.NUR_TEST))({ app, windows, openApp, openHub, library: () => library, orool });
 });
 
 // Mac: Dock'dagi belgi bosilganda oyna yo'q bo'lsa hub ochiladi
@@ -445,4 +512,4 @@ app.on("activate", () => { if (apps && !BrowserWindow.getAllWindows().length) op
 app.on("window-all-closed", () => {
   if (!tray) app.quit();
 });
-app.on("before-quit", () => { library && library.flush(); ai && ai.stop(); });
+app.on("before-quit", yop);

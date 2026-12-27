@@ -10,6 +10,11 @@
       "file": "ooqi-dee410e132.zip",
       "size": 51239827,
       "sha256": "dee410e1321549b8165bb4aa17766c4413bf9aaf8b14900fd1166cbe08c368bc"
+    },
+    "orool": {
+      "file": "orool-e55768e088.zip",
+      "size": 24933,
+      "sha256": "e55768e08898bd4fd408e62275fae530acc60ce0aaaa6b273c57ef740d1cddb3"
     }
   }
 }

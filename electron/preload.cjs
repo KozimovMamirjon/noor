@@ -14,6 +14,18 @@ contextBridge.exposeInMainWorld("nur", {
   onAppProgress: (fn) => on("app:progress", fn),
   onAppChanged: (fn) => on("app:changed", fn),
   openHub: () => ipcRenderer.invoke("app:openHub"),
+  yangilash: {
+    holat: () => ipcRenderer.invoke("yangilash:holat"),
+    tekshir: () => ipcRenderer.invoke("yangilash:tekshir"),
+    ornat: () => ipcRenderer.invoke("yangilash:ornat"),
+    onHolat: (fn) => on("yangilash:holat", fn),
+  },
+  orool: {
+    toggle: (on) => ipcRenderer.invoke("orool:toggle", on),
+    set: (patch) => ipcRenderer.invoke("orool:settings", patch),
+    apps: () => ipcRenderer.invoke("orool:ochiq"),
+  },
+  setAutostart: (on) => ipcRenderer.invoke("app:autostart", on),
   pickLibrary: () => ipcRenderer.invoke("settings:pickLibrary"),
   setSettings: (p) => ipcRenderer.invoke("settings:set", p),
   openExternal: (u) => ipcRenderer.invoke("shell:openExternal", u),

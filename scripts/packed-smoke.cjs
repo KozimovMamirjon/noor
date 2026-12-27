@@ -15,7 +15,7 @@ module.exports = async ({ app, windows, openApp }) => {
     const hub = windows.hub;
     let cards = 0;
     for (let i = 0; i < 40 && !cards; i++) { await wait(250); cards = await js(hub, `document.querySelectorAll('.app-card').length`); }
-    check("hub ochildi", cards === 3, cards + " ta karta (toopla, ooqi, keyingisi)");
+    check("hub ochildi", cards === 4, cards + " ta karta (toopla, ooqi, orool, keyingisi)");
     check("Inter shrifti ilova ichidan", await js(hub, `document.fonts.load("700 12px Inter").then((f) => f.length === 1 && f[0].status === "loaded")`));
     check("o'rnatilmagan ilova iz qoldirmaydi", !fs.existsSync(process.env.NUR_LIBRARY) && !openApp("ooqi").webContents.getURL().includes("ooqi"));
     const shot = async (n) => process.env.NOOR_SMOKE_SHOTS && fs.writeFileSync(path.join(process.env.NOOR_SMOKE_SHOTS, n + ".png"), (await hub.webContents.capturePage()).toPNG());
@@ -26,7 +26,7 @@ module.exports = async ({ app, windows, openApp }) => {
       for (let i = 0; i < 200; i++) {
         const b = await js(hub, card(name) + ".querySelector('button').textContent");
         if (b === "Kuting" && !shown) { shown = true; await wait(400); await shot("hub-yuklanmoqda-" + name); }
-        if (b === "Ochish") break;
+        if (b === "Ochish" || b === "O'chirish") break; // orool o'rnatilgach darrov yoqiladi
         if (b === "O'rnatish" && shown) break;
         await wait(250);
       }
@@ -35,6 +35,7 @@ module.exports = async ({ app, windows, openApp }) => {
     };
     await wait(300); await shot("hub-bosh");
     await install("ooqi");
+    await install("orool");
     await install("toopla");
     await wait(300); await shot("hub-tayyor");
     await js(hub, "document.querySelector('.hub-head button').click()"); await wait(300); await shot("hub-sozlamalar");

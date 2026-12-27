@@ -1,7 +1,7 @@
 {
   "name": "nur",
   "productName": "nur apps",
-  "version": "0.1.0",
+  "version": "0.2.1",
   "private": true,
   "description": "nur — shaxsiy ilovalar ekosistemasi (hub + quti)",
   "main": "electron/main.cjs",
@@ -13,7 +13,8 @@
     "icons": "electron scripts/make-icons.cjs",
     "test:packed": "node scripts/run-packed-smoke.cjs",
     "dist:win": "vite build && electron-builder --win --publish never",
-    "packs": "node scripts/build-packs.cjs"
+    "packs": "node scripts/build-packs.cjs",
+    "orool:helper": "node scripts/orool/helper.cjs"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.2",
@@ -44,6 +45,7 @@
       "package.json",
       "dist/**",
       "electron/**",
+      "!electron/orool/*.cs",
       "!electron/ai-worker.cjs",
       "src/ooqi/*.cjs",
       "build/*.png",

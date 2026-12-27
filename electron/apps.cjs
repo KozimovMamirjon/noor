@@ -10,6 +10,15 @@ const execFile = promisify(require("child_process").execFile);
 const BASE = process.env.NOOR_PACKS_BASE;
 const rm = (p) => { try { fs.rmSync(p, { recursive: true, force: true, maxRetries: 3, retryDelay: 200 }); } catch (e) { console.error("[apps]", e.message); } };
 
+// Papkani butunligicha chetga suradi. O'chirib ketaverilsa, bitta band fayl ilovani chala qoldirib yo'qotib qo'yadi.
+// noor yopilgach orool yordamchisi bir necha soniya ishlab turishi mumkin, shuning uchun biroz kutiladi
+function chetga(dir, ms = 6000) {
+  const t = Date.now();
+  while (fs.existsSync(dir)) {
+    try { fs.renameSync(dir, dir + ".old"); } catch (e) { if (Date.now() - t > ms) { console.error("[apps]", e.message); return false; } Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 200); }
+  }
+  return true;
+}
 class Apps {
   // caches: { id: [papkalar] } — ilova o'chirilganda birga ketadigan qayta yuklanadigan fayllar
   constructor({ root, packs, devDirs, caches = {}, fetch }) {
@@ -29,19 +38,21 @@ class Apps {
     for (const id of Object.keys(this.packs.apps)) {
       const dir = this.dir(id), del = dir + ".del", next = dir + ".new";
       if (fs.existsSync(del)) { rm(dir); (this.caches[id] || []).forEach(rm); if (!fs.existsSync(dir)) rm(del); }
-      if (fs.existsSync(path.join(next, "pack.json"))) { rm(dir); if (!fs.existsSync(dir)) fs.renameSync(next, dir); }
+      rm(dir + ".old");
+      if (fs.existsSync(path.join(next, "pack.json"))) { if (chetga(dir)) { fs.renameSync(next, dir); try { fs.rmSync(dir + ".old", { recursive: true, force: true }); } catch {} } } // .old band bo'lsa keyingi ochilishda o'chadi
       else rm(next);
       rm(dir + ".zip");
     }
   }
 
-  install(id, onProgress) {
+  // p: paket ma'lumoti; berilmasa shu noor bilan kelgani
+  install(id, onProgress, p = this.packs.apps[id]) {
     if (!this.packs.apps[id]) return Promise.resolve({ ok: false, error: "Bunday ilova yo'q" });
-    if (!this.jobs.has(id)) this.jobs.set(id, this._install(id, onProgress).catch((e) => ({ ok: false, error: e.message })).finally(() => this.jobs.delete(id)));
+    if (!this.jobs.has(id)) this.jobs.set(id, this._install(id, onProgress, p).catch((e) => ({ ok: false, error: e.message })).finally(() => this.jobs.delete(id)));
     return this.jobs.get(id);
   }
-  async _install(id, onProgress) {
-    const p = this.packs.apps[id], dir = this.dir(id), zip = dir + ".zip", next = dir + ".new";
+  async _install(id, onProgress, p) {
+    const dir = this.dir(id), zip = dir + ".zip", next = dir + ".new";
     fs.mkdirSync(this.root, { recursive: true });
     rm(next);
     try {

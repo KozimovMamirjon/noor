@@ -6,6 +6,7 @@ Kundalik ishlarni osonlashtiradigan ilovalar bitta joyda. Avval kichik noor o'rn
 
 - **toopla**: ilhom kutubxonasi. Rasm va videolarni saqlaydi, teg, rang va matn bo'yicha topadi.
 - **ooqi**: internetsiz lug'at. Ingliz va rus tilidan o'zbekchaga, darajalar, misollar va kuchliroq so'zlar bilan.
+- **orool**: ekran tepasidagi kichik orolcha. Musiqa, taymer, fayllar, nusxalar, tarjimon va bildirishnomalar joyidan turmasdan qo'l ostida. O'yin va to'liq ekrandagi videoda o'zi yashirinadi.
 
 ![ooqi](docs/rasm/ooqi.png)
 
@@ -26,7 +27,7 @@ Ilova kerak bo'lmay qolsa: Sozlamalar → ilova nomi → **O'chirish**. Rasmlari
 `ooqi.apk` faylini telefonga yuklab oching. Telefon noma'lum manbadan o'rnatishga ruxsat so'rasa, ruxsat bering. Internet kerak emas.
 
 ## Yangilash
-noor'ning yangi faylini yuklab, xuddi shunday o'rnating. Ilovaning o'zi ham yangilangan bo'lsa, kartasida **Yangilash** tugmasi chiqadi. Kutubxonangiz va saqlangan so'zlaringiz joyida qoladi.
+Hech narsa qilish shart emas: noor yangi versiyani o'zi topadi va kompyuter bo'sh turganda o'rnatadi. Kutmoqchi bo'lmasangiz, noor oynasining tepasidagi **yangilash** tugmasini bosing. Kutubxonangiz va saqlangan so'zlaringiz joyida qoladi.
 
 ## Bilib qo'ying
 - Oynani yopsangiz ham noor fonda ishlab turadi. Butunlay chiqish: soat yonidagi noor belgisi → **Chiqish**.
